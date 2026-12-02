@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Org Health · SF Lens</title>
+<meta name="description" content="See your org's limits, failed and scheduled jobs, security score, access risks and recent setup changes on one page, each finding with a fix.">
+<link rel="canonical" href="https://mohamed-k-farahat.github.io/sflens/docs/org-health.html">
+<meta property="og:title" content="Org Health · SF Lens">
+<meta property="og:description" content="See your org's limits, failed and scheduled jobs, security score, access risks and recent setup changes on one page, each finding with a fix.">
+<meta property="og:image" content="https://mohamed-k-farahat.github.io/sflens/assets/img/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5650e8">
+<link rel="icon" href="/sflens/assets/img/icon32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/sflens/assets/img/icon128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.60.0">
+<script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+</head>
+<body class="page-docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/sflens/" aria-label="SF Lens home"><img src="/sflens/assets/img/icon48.png" alt="" width="28" height="28"><span>SF Lens</span></a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/" aria-current="page">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+      <a class="btn btn-solid btn-sm" href="/sflens/install.html">Get SF Lens</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
+    <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+  </nav>
+</header>
+<main id="main">
+<div class="docs">
+    <button class="docs-nav-toggle" type="button" aria-expanded="false">All docs</button>
+    <nav class="docs-nav" aria-label="Documentation">
+    <div class="docs-search"><input type="search" placeholder="Search the docs" aria-label="Search the docs" autocomplete="off"><div class="docs-results" hidden></div></div>
+    <div class="docs-group"><p class="docs-group-name">Getting started</p><a href="/sflens/docs/">SF Lens documentation</a><a href="/sflens/docs/the-panel.html">The panel</a></div><div class="docs-group"><p class="docs-group-name">Records &amp; data</p><a href="/sflens/docs/record-inspector.html">Record Inspector</a><a href="/sflens/docs/soql-studio.html">SOQL Studio</a><a href="/sflens/docs/data-loader.html">Data Loader</a></div><div class="docs-group"><p class="docs-group-name">Automation</p><a href="/sflens/docs/automation.html">Automation</a><a href="/sflens/docs/flows.html">Flows</a><a href="/sflens/docs/event-monitor.html">Event Monitor</a></div><div class="docs-group"><p class="docs-group-name">Code &amp; debugging</p><a href="/sflens/docs/debug-logs.html">Debug Logs</a><a href="/sflens/docs/apex-console.html">Apex Console</a><a href="/sflens/docs/component-studio.html">Component Studio</a><a href="/sflens/docs/rest-explorer.html">REST Explorer</a><a href="/sflens/docs/code-review.html">Code Review</a></div><div class="docs-group"><p class="docs-group-name">Setup &amp; metadata</p><a href="/sflens/docs/metadata-search.html">Metadata Search</a><a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a><a href="/sflens/docs/field-creator.html">Field Creator</a><a href="/sflens/docs/formula-helper.html">Formula Helper</a><a href="/sflens/docs/where-used.html">Where Used</a><a href="/sflens/docs/org-compare.html">Org Compare</a></div><div class="docs-group"><p class="docs-group-name">Users &amp; security</p><a href="/sflens/docs/users.html">Users</a><a href="/sflens/docs/access-debugger.html">Access Debugger</a></div><div class="docs-group"><p class="docs-group-name">Org</p><a href="/sflens/docs/org-health.html" aria-current="page">Org Health</a></div><div class="docs-group"><p class="docs-group-name">More</p><a href="/sflens/docs/ai-assistant.html">AI assistant</a><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a><a href="/sflens/docs/settings.html">Settings</a><a href="/sflens/docs/shortcuts.html">Shortcuts and the command palette</a><a href="/sflens/docs/permissions-needed.html">Who can use what</a></div>
+  </nav>
+    <article class="docs-body">
+      <p class="docs-crumb">Org</p>
+      <h1>Org Health</h1>
+      <p class="docs-lede">See your org's limits, failed and scheduled jobs, security score, access risks and recent setup changes on one page, each finding with a fix.</p>
+      <p>Org Health is the check-up you run on Monday morning, or before a release. It shows how close the org is to its limits, which jobs failed, what runs on a schedule, how your security settings compare with Salesforce's baseline, who has powerful permissions, and who changed what in Setup. Each issue it finds comes with what to do about it.</p>
+<h2 id="open-it"><a class="anchor" href="#open-it" aria-hidden="true" tabindex="-1">#</a>Open it</h2>
+<p>Click <strong>Org Health</strong> in the sidebar under <strong>Org</strong>. It loads the first time you open it; click <strong>Refresh</strong> to read it again.</p>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/org-health.webp" aria-label="Enlarge: Org Health: the tiles at the top, and the issues found below"><img src="/sflens/assets/img/shots/org-health.webp" alt="Org Health: the tiles at the top, and the issues found below" loading="lazy" decoding="async"></button><figcaption>Org Health: the tiles at the top, and the issues found below</figcaption></figure>
+<h2 id="read-the-tiles"><a class="anchor" href="#read-the-tiles" aria-hidden="true" tabindex="-1">#</a>Read the tiles</h2>
+<p>The tiles at the top give the overview. Click one to see its details in the panel below. The <strong>Filter…</strong> box searches whatever that panel shows.</p>
+<div class="table-wrap"><table><thead><tr><th>Tile</th><th>What it shows</th></tr></thead><tbody><tr><td>Health</td><td>A score out of 100 and how many issues to fix</td></tr><tr><td>Security</td><td>Your Salesforce Security Health Check score</td></tr><tr><td>Top limit</td><td>The org limit closest to running out</td></tr><tr><td>Failed jobs</td><td>Apex jobs that failed in the last 7 days</td></tr><tr><td>Scheduled</td><td>Everything that runs on a schedule, and when the next one runs</td></tr><tr><td>Reports</td><td>Reports and dashboards to clean up</td></tr><tr><td>Access review</td><td>How many people have Modify All Data</td></tr><tr><td>What changed</td><td>New or changed metadata in the last 7 or 30 days</td></tr><tr><td>Setup changes</td><td>Setup Audit Trail entries in the last 7 days</td></tr></tbody></table></div>
+<p>Green means fine, amber means worth a look, and red needs action.</p>
+<h2 id="fix-the-issues-found"><a class="anchor" href="#fix-the-issues-found" aria-hidden="true" tabindex="-1">#</a>Fix the issues found</h2>
+<p>Click <strong>Health</strong> to see <strong>Issues found</strong>. Narrow them by area with the chips: Security, Limits, Licences, Jobs, Automation, Performance and Org. Each issue opens to show what's wrong, the records involved and how to fix it. Checks that passed are listed too.</p>
+<h2 id="check-your-security-settings"><a class="anchor" href="#check-your-security-settings" aria-hidden="true" tabindex="-1">#</a>Check your security settings</h2>
+<p>Click <strong>Security</strong>. SF Lens reads Salesforce's own Security Health Check and lists the risky settings, with your value and the recommended one. Reading it needs <strong>View Setup and Configuration</strong>.</p>
+<h2 id="watch-your-limits"><a class="anchor" href="#watch-your-limits" aria-hidden="true" tabindex="-1">#</a>Watch your limits</h2>
+<p>Click <strong>Top limit</strong> for <strong>Org limits</strong>: every limit, most used first. Over 100% means the org is past its allowance. Use the chips to see one group, such as Apex &amp; async, Storage, API or Email. Some groups add more:</p>
+<ul><li><strong>API calls by SF Lens</strong> (All and API): how many calls SF Lens itself made in this org since Chrome started, next to the whole org's daily API use. <strong>Reset</strong> starts counting again. SF Lens's calls show by name in Salesforce's API usage logs.</li><li><strong>Objects with the most records</strong> (Storage): what fills your data storage.</li><li><strong>Per-transaction Apex limits</strong> (Apex &amp; async): these reset for every transaction, so they can't be read org-wide. Open a debug log in Debug Logs to see what one transaction used.</li></ul>
+<aside class="callout tip"><p><strong>Tip:</strong> Turn on <strong>Org limit alerts</strong> in Settings → General, and the SF Lens toolbar icon shows a red count when a limit passes 90%.</p></aside>
+<h2 id="check-jobs-and-scheduled-automation"><a class="anchor" href="#check-jobs-and-scheduled-automation" aria-hidden="true" tabindex="-1">#</a>Check jobs and scheduled automation</h2>
+<ul><li><strong>Failed jobs</strong> shows the latest Apex jobs of any status, with the error for each one that failed.</li><li><strong>Scheduled</strong> lists everything that runs on a schedule, by when it runs next, with who it runs as. A warning lists jobs owned by inactive users, which can fail or stop. Another flags busy hours, when three or more jobs start together.</li></ul>
+<h2 id="clean-up-reports-and-dashboards"><a class="anchor" href="#clean-up-reports-and-dashboards" aria-hidden="true" tabindex="-1">#</a>Clean up reports and dashboards</h2>
+<p>Click <strong>Reports</strong> to see three lists: <strong>Not run in 6 months</strong>, <strong>Created by inactive users</strong> and <strong>Dashboards running as inactive users</strong>. A dashboard that runs as an inactive user stops refreshing.</p>
+<ol><li>Pick a list, and tick the items to remove (or <strong>Select all</strong>).</li><li>Click <strong>Excel</strong> if you want a record of them first.</li><li>Click <strong>Delete … selected</strong> and confirm. They go to the Recycle Bin. Dashboards that use a deleted report lose that component.</li></ol>
+<h2 id="review-who-can-do-what"><a class="anchor" href="#review-who-can-do-what" aria-hidden="true" tabindex="-1">#</a>Review who can do what</h2>
+<p>Click <strong>Access review</strong> for three lists:</p>
+<ul><li><strong>Powerful permissions</strong>: who has them, and through which profile or permission set. Integration and system users aren't counted.</li><li><strong>Unused licences</strong>: people who never logged in, or not in 90 days or more.</li><li><strong>Permission sets to clean up</strong>: custom permission sets no active user has. <strong>Duplicates and sets that add nothing</strong> compares every custom set with the others and with its users' profiles. It reads a lot, so it runs when you click <strong>Check again</strong>.</li></ul>
+<p>To change what a permission set gives, or see who has a permission, use <a href="/sflens/docs/access-debugger.html">Access Debugger</a>.</p>
+<h2 id="see-what-changed"><a class="anchor" href="#see-what-changed" aria-hidden="true" tabindex="-1">#</a>See what changed</h2>
+<p><strong>What changed</strong> shows the org's week, or the last 30 days: setup changes by area, new or changed metadata, deployments, failed or slow jobs, and users added or deactivated. Filter by object or by person, and click an item to open it.</p>
+<p><strong>Setup changes</strong> is the full Setup Audit Trail. Filter by area, by who changed it and by words, then export to <strong>Excel</strong>. To look further back, pick <strong>How far back</strong> and click <strong>Search</strong>. Salesforce keeps 180 days.</p>
+<h2 id="good-to-know"><a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Good to know</h2>
+<ul><li>Org Health needs <strong>View Setup and Configuration</strong>. Parts it can't read show &quot;Couldn't check&quot; with the reason, never a misleading zero.</li><li>It only reads, apart from deleting the reports and dashboards you pick. That asks first, with a red warning in production.</li></ul>
+<h2 id="related"><a class="anchor" href="#related" aria-hidden="true" tabindex="-1">#</a>Related</h2>
+<ul><li><a href="/sflens/docs/access-debugger.html">Access Debugger</a></li><li><a href="/sflens/docs/code-review.html">Code Review</a></li><li><a href="/sflens/docs/settings.html">Settings</a></li><li><a href="/sflens/docs/permissions-needed.html">Who can use what</a></li></ul>
+      <nav class="docs-pager" aria-label="Previous and next"><a class="prev" href="/sflens/docs/access-debugger.html"><span>Previous</span>Access Debugger</a><a class="next" href="/sflens/docs/ai-assistant.html"><span>Next</span>AI assistant</a></nav>
+    </article>
+    <aside class="docs-toc" aria-label="On this page"><p>On this page</p><a href="#open-it">Open it</a><a href="#read-the-tiles">Read the tiles</a><a href="#fix-the-issues-found">Fix the issues found</a><a href="#check-your-security-settings">Check your security settings</a><a href="#watch-your-limits">Watch your limits</a><a href="#check-jobs-and-scheduled-automation">Check jobs and scheduled automation</a><a href="#clean-up-reports-and-dashboards">Clean up reports and dashboards</a><a href="#review-who-can-do-what">Review who can do what</a><a href="#see-what-changed">See what changed</a><a href="#good-to-know">Good to know</a><a href="#related">Related</a></aside>
+  </div>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.60.0</span></div>
+    <nav aria-label="Footer">
+      <a href="/sflens/docs/">Docs</a>
+      <a href="/sflens/install.html">Install</a>
+      <a href="/sflens/whats-new.html">What's new</a>
+      <a href="/sflens/privacy.html">Privacy</a>
+      <a href="/sflens/faq.html">FAQ</a>
+      <a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <p class="footer-note">SF Lens is an independent tool. It isn’t made by or affiliated with Salesforce. Salesforce is a trademark of Salesforce, Inc.</p>
+  </div>
+</footer>
+<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
+<script src="/sflens/assets/js/site.js?v=2.60.0" defer></script>
+</body>
+</html>

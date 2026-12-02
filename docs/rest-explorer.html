@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>REST Explorer · SF Lens</title>
+<meta name="description" content="Call any Salesforce REST or Apex REST endpoint with your session and read the answer as a table or JSON.">
+<link rel="canonical" href="https://mohamed-k-farahat.github.io/sflens/docs/rest-explorer.html">
+<meta property="og:title" content="REST Explorer · SF Lens">
+<meta property="og:description" content="Call any Salesforce REST or Apex REST endpoint with your session and read the answer as a table or JSON.">
+<meta property="og:image" content="https://mohamed-k-farahat.github.io/sflens/assets/img/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5650e8">
+<link rel="icon" href="/sflens/assets/img/icon32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/sflens/assets/img/icon128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.60.0">
+<script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+</head>
+<body class="page-docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/sflens/" aria-label="SF Lens home"><img src="/sflens/assets/img/icon48.png" alt="" width="28" height="28"><span>SF Lens</span></a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/" aria-current="page">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+      <a class="btn btn-solid btn-sm" href="/sflens/install.html">Get SF Lens</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
+    <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+  </nav>
+</header>
+<main id="main">
+<div class="docs">
+    <button class="docs-nav-toggle" type="button" aria-expanded="false">All docs</button>
+    <nav class="docs-nav" aria-label="Documentation">
+    <div class="docs-search"><input type="search" placeholder="Search the docs" aria-label="Search the docs" autocomplete="off"><div class="docs-results" hidden></div></div>
+    <div class="docs-group"><p class="docs-group-name">Getting started</p><a href="/sflens/docs/">SF Lens documentation</a><a href="/sflens/docs/the-panel.html">The panel</a></div><div class="docs-group"><p class="docs-group-name">Records &amp; data</p><a href="/sflens/docs/record-inspector.html">Record Inspector</a><a href="/sflens/docs/soql-studio.html">SOQL Studio</a><a href="/sflens/docs/data-loader.html">Data Loader</a></div><div class="docs-group"><p class="docs-group-name">Automation</p><a href="/sflens/docs/automation.html">Automation</a><a href="/sflens/docs/flows.html">Flows</a><a href="/sflens/docs/event-monitor.html">Event Monitor</a></div><div class="docs-group"><p class="docs-group-name">Code &amp; debugging</p><a href="/sflens/docs/debug-logs.html">Debug Logs</a><a href="/sflens/docs/apex-console.html">Apex Console</a><a href="/sflens/docs/component-studio.html">Component Studio</a><a href="/sflens/docs/rest-explorer.html" aria-current="page">REST Explorer</a><a href="/sflens/docs/code-review.html">Code Review</a></div><div class="docs-group"><p class="docs-group-name">Setup &amp; metadata</p><a href="/sflens/docs/metadata-search.html">Metadata Search</a><a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a><a href="/sflens/docs/field-creator.html">Field Creator</a><a href="/sflens/docs/formula-helper.html">Formula Helper</a><a href="/sflens/docs/where-used.html">Where Used</a><a href="/sflens/docs/org-compare.html">Org Compare</a></div><div class="docs-group"><p class="docs-group-name">Users &amp; security</p><a href="/sflens/docs/users.html">Users</a><a href="/sflens/docs/access-debugger.html">Access Debugger</a></div><div class="docs-group"><p class="docs-group-name">Org</p><a href="/sflens/docs/org-health.html">Org Health</a></div><div class="docs-group"><p class="docs-group-name">More</p><a href="/sflens/docs/ai-assistant.html">AI assistant</a><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a><a href="/sflens/docs/settings.html">Settings</a><a href="/sflens/docs/shortcuts.html">Shortcuts and the command palette</a><a href="/sflens/docs/permissions-needed.html">Who can use what</a></div>
+  </nav>
+    <article class="docs-body">
+      <p class="docs-crumb">Code &amp; debugging</p>
+      <h1>REST Explorer</h1>
+      <p class="docs-lede">Call any Salesforce REST or Apex REST endpoint with your session and read the answer as a table or JSON.</p>
+      <p>REST Explorer sends requests to your org's REST API, or to your own Apex REST services, using the session you're already signed in with. Use it to check limits, look at an object's description, test an Apex REST endpoint or try a request before you build an integration.</p>
+<h2 id="open-it"><a class="anchor" href="#open-it" aria-hidden="true" tabindex="-1">#</a>Open it</h2>
+<ul><li>In the sidebar, open <strong>Code &amp; debugging</strong> and click <strong>REST Explorer</strong>.</li><li>Press <kbd>Ctrl</kbd>+<kbd>K</kbd> and type &quot;rest&quot;.</li></ul>
+<h2 id="send-a-request"><a class="anchor" href="#send-a-request" aria-hidden="true" tabindex="-1">#</a>Send a request</h2>
+<ol><li>Pick the method: GET, POST, PATCH, PUT, DELETE or HEAD.</li><li>Type the path, for example <code>/services/data/v66.0/limits/</code>. As you type, SF Lens suggests your saved and recent paths, the org's own endpoints, and object names once you reach <code>/sobjects/</code>.</li><li>For POST, PATCH and PUT, write the body under <strong>Body</strong> and pick its type: JSON, XML, CSV or Text.</li><li>To add headers, open <strong>Headers</strong> and write one <code>Name: value</code> per line, for example <code>Sforce-Auto-Assign: FALSE</code>.</li><li>Click <strong>Send</strong>, or press <kbd>Enter</kbd> in the path box.</li></ol>
+<p>Not sure where to start? <strong>Examples</strong> has org limits, all objects, current user info, recently viewed records, API versions and Apex REST.</p>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/rest.webp" aria-label="Enlarge: REST Explorer: a GET request to the limits endpoint with a 200 OK result shown as a table"><img src="/sflens/assets/img/shots/rest.webp" alt="REST Explorer: a GET request to the limits endpoint with a 200 OK result shown as a table" loading="lazy" decoding="async"></button><figcaption>REST Explorer: a GET request to the limits endpoint with a 200 OK result shown as a table</figcaption></figure>
+<h2 id="read-the-response"><a class="anchor" href="#read-the-response" aria-hidden="true" tabindex="-1">#</a>Read the response</h2>
+<p>The result shows the status, size and time. Query results, lists and single records show as a table; switch between <strong>Table</strong> and <strong>JSON</strong>. Any <code>/services/…</code> path inside a JSON response opens with one click.</p>
+<ul><li><strong>Headers</strong> shows what Salesforce sent back.</li><li><strong>Copy</strong> copies the response.</li><li><strong>Copy as cURL</strong> copies the request as a command, including your headers. The session token is left as a placeholder for you to fill in.</li><li><strong>Save</strong> keeps the request under a name. Open it again from <strong>Saved</strong>.</li></ul>
+<p><strong>Recent</strong> lists your last 30 requests with their status and time.</p>
+<h2 id="good-to-know"><a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Good to know</h2>
+<ul><li>REST Explorer needs only <strong>API Enabled</strong>. It works on the records and fields your user can see.</li><li>In production, SF Lens asks before it sends a POST, PATCH, PUT or DELETE.</li><li>The default path and the examples use your org's API version.</li><li>Saved requests follow your Chrome profile and are part of the settings backup.</li></ul>
+<h2 id="related"><a class="anchor" href="#related" aria-hidden="true" tabindex="-1">#</a>Related</h2>
+<ul><li><a href="/sflens/docs/soql-studio.html">SOQL Studio</a></li><li><a href="/sflens/docs/apex-console.html">Apex Console</a></li><li><a href="/sflens/docs/record-inspector.html">Record Inspector</a></li></ul>
+      <nav class="docs-pager" aria-label="Previous and next"><a class="prev" href="/sflens/docs/component-studio.html"><span>Previous</span>Component Studio</a><a class="next" href="/sflens/docs/code-review.html"><span>Next</span>Code Review</a></nav>
+    </article>
+    <aside class="docs-toc" aria-label="On this page"><p>On this page</p><a href="#open-it">Open it</a><a href="#send-a-request">Send a request</a><a href="#read-the-response">Read the response</a><a href="#good-to-know">Good to know</a><a href="#related">Related</a></aside>
+  </div>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.60.0</span></div>
+    <nav aria-label="Footer">
+      <a href="/sflens/docs/">Docs</a>
+      <a href="/sflens/install.html">Install</a>
+      <a href="/sflens/whats-new.html">What's new</a>
+      <a href="/sflens/privacy.html">Privacy</a>
+      <a href="/sflens/faq.html">FAQ</a>
+      <a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <p class="footer-note">SF Lens is an independent tool. It isn’t made by or affiliated with Salesforce. Salesforce is a trademark of Salesforce, Inc.</p>
+  </div>
+</footer>
+<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
+<script src="/sflens/assets/js/site.js?v=2.60.0" defer></script>
+</body>
+</html>

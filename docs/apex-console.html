@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apex Console · SF Lens</title>
+<meta name="description" content="Run anonymous Apex as yourself, see what it changed, run tests with coverage and start async jobs without writing code.">
+<link rel="canonical" href="https://mohamed-k-farahat.github.io/sflens/docs/apex-console.html">
+<meta property="og:title" content="Apex Console · SF Lens">
+<meta property="og:description" content="Run anonymous Apex as yourself, see what it changed, run tests with coverage and start async jobs without writing code.">
+<meta property="og:image" content="https://mohamed-k-farahat.github.io/sflens/assets/img/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5650e8">
+<link rel="icon" href="/sflens/assets/img/icon32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/sflens/assets/img/icon128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.60.0">
+<script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+</head>
+<body class="page-docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/sflens/" aria-label="SF Lens home"><img src="/sflens/assets/img/icon48.png" alt="" width="28" height="28"><span>SF Lens</span></a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/" aria-current="page">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+      <a class="btn btn-solid btn-sm" href="/sflens/install.html">Get SF Lens</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
+    <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+  </nav>
+</header>
+<main id="main">
+<div class="docs">
+    <button class="docs-nav-toggle" type="button" aria-expanded="false">All docs</button>
+    <nav class="docs-nav" aria-label="Documentation">
+    <div class="docs-search"><input type="search" placeholder="Search the docs" aria-label="Search the docs" autocomplete="off"><div class="docs-results" hidden></div></div>
+    <div class="docs-group"><p class="docs-group-name">Getting started</p><a href="/sflens/docs/">SF Lens documentation</a><a href="/sflens/docs/the-panel.html">The panel</a></div><div class="docs-group"><p class="docs-group-name">Records &amp; data</p><a href="/sflens/docs/record-inspector.html">Record Inspector</a><a href="/sflens/docs/soql-studio.html">SOQL Studio</a><a href="/sflens/docs/data-loader.html">Data Loader</a></div><div class="docs-group"><p class="docs-group-name">Automation</p><a href="/sflens/docs/automation.html">Automation</a><a href="/sflens/docs/flows.html">Flows</a><a href="/sflens/docs/event-monitor.html">Event Monitor</a></div><div class="docs-group"><p class="docs-group-name">Code &amp; debugging</p><a href="/sflens/docs/debug-logs.html">Debug Logs</a><a href="/sflens/docs/apex-console.html" aria-current="page">Apex Console</a><a href="/sflens/docs/component-studio.html">Component Studio</a><a href="/sflens/docs/rest-explorer.html">REST Explorer</a><a href="/sflens/docs/code-review.html">Code Review</a></div><div class="docs-group"><p class="docs-group-name">Setup &amp; metadata</p><a href="/sflens/docs/metadata-search.html">Metadata Search</a><a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a><a href="/sflens/docs/field-creator.html">Field Creator</a><a href="/sflens/docs/formula-helper.html">Formula Helper</a><a href="/sflens/docs/where-used.html">Where Used</a><a href="/sflens/docs/org-compare.html">Org Compare</a></div><div class="docs-group"><p class="docs-group-name">Users &amp; security</p><a href="/sflens/docs/users.html">Users</a><a href="/sflens/docs/access-debugger.html">Access Debugger</a></div><div class="docs-group"><p class="docs-group-name">Org</p><a href="/sflens/docs/org-health.html">Org Health</a></div><div class="docs-group"><p class="docs-group-name">More</p><a href="/sflens/docs/ai-assistant.html">AI assistant</a><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a><a href="/sflens/docs/settings.html">Settings</a><a href="/sflens/docs/shortcuts.html">Shortcuts and the command palette</a><a href="/sflens/docs/permissions-needed.html">Who can use what</a></div>
+  </nav>
+    <article class="docs-body">
+      <p class="docs-crumb">Code &amp; debugging</p>
+      <h1>Apex Console</h1>
+      <p class="docs-lede">Run anonymous Apex as yourself, see what it changed, run tests with coverage and start async jobs without writing code.</p>
+      <p>The Apex Console runs anonymous Apex as you, in the org you're on, and shows what it did: the records it changed, the triggers, flows and validation rules that ran because of it, the limits it used and its debug output. You can also try code with a dry run that saves nothing, run Apex tests with coverage, and start batch, queueable and schedulable classes.</p>
+<h2 id="open-it"><a class="anchor" href="#open-it" aria-hidden="true" tabindex="-1">#</a>Open it</h2>
+<ul><li>In the sidebar, open <strong>Code &amp; debugging</strong> and click <strong>Apex Console</strong>.</li><li>Press <kbd>Alt</kbd>+<kbd>7</kbd> from anywhere in SF Lens.</li><li>Press <kbd>Ctrl</kbd>+<kbd>K</kbd> and type &quot;apex&quot;. Typing &quot;dry run apex&quot; or &quot;test coverage&quot; opens those parts directly.</li></ul>
+<h2 id="write-and-run-apex"><a class="anchor" href="#write-and-run-apex" aria-hidden="true" tabindex="-1">#</a>Write and run Apex</h2>
+<ol><li>Type your code in the editor. Suggestions appear as you type: Apex keywords and types, system classes and their methods, methods on your variables, your org's objects and fields, and your own classes. Press <kbd>Ctrl</kbd>+<kbd>Space</kbd> to show them.</li><li>Watch for problems. A wavy line marks a missing <code>;</code>, unclosed brackets, double quotes or <code>=</code> where <code>==</code> was meant. A moment after you stop typing, Salesforce's own compiler checks the code without running it, and its errors show on your line numbers. Press <strong>Check it compiles</strong> to check right away.</li><li>Press <strong>Run</strong>, or <kbd>Ctrl</kbd>+<kbd>Enter</kbd>.</li></ol>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/apex.webp" aria-label="Enlarge: The Apex Console with a short anonymous Apex snippet, ready for Dry run or Run"><img src="/sflens/assets/img/shots/apex.webp" alt="The Apex Console with a short anonymous Apex snippet, ready for Dry run or Run" loading="lazy" decoding="async"></button><figcaption>The Apex Console with a short anonymous Apex snippet, ready for Dry run or Run</figcaption></figure>
+<p>The report under the editor has these tabs:</p>
+<ul><li><strong>Summary</strong>: what changed (for example &quot;Update Lead ×154 · line 5&quot;), what ran because of it, and the limits you used.</li><li><strong>Debug output</strong>: each <code>System.debug</code> line with the line it came from. Click one to jump there. Each debug line also shows its value at the end of the line in the editor.</li><li><strong>Queries</strong>: each query with its line and rows. Repeated queries are flagged &quot;in a loop?&quot;.</li><li><strong>Timeline</strong>, <strong>Errors</strong> and <strong>Raw log</strong> (search it or download it).</li><li><strong>Compare</strong>: put this run next to another one.</li></ul>
+<p><strong>Log detail</strong> under the editor sets how much the log records: <strong>Normal</strong> or <strong>Detailed</strong>. Choose Detailed for method-by-method timing in the Timeline.</p>
+<h2 id="try-it-first-with-a-dry-run"><a class="anchor" href="#try-it-first-with-a-dry-run" aria-hidden="true" tabindex="-1">#</a>Try it first with a dry run</h2>
+<p><strong>Dry run</strong> runs your code, shows what it would change, then rolls everything back. No records are saved, no emails are sent and no jobs are queued. Use it before any script that updates or deletes records.</p>
+<aside class="callout careful"><p><strong>Careful:</strong> Callouts to other systems and platform events can't be rolled back. SF Lens warns you before a dry run that would do either.</p></aside>
+<p><strong>Recent runs</strong> keeps your last 20 runs with their reports (the last 5 keep their full log). Open one again, or compare a dry run with the real run.</p>
+<h2 id="reuse-code-with-snippets"><a class="anchor" href="#reuse-code-with-snippets" aria-hidden="true" tabindex="-1">#</a>Reuse code with snippets</h2>
+<p>Click <strong>Snippets</strong> for ready-made recipes, such as counting accounts, checking governor limits, updating records that match a filter, sending an email or listing recent async jobs. Recipes contain «placeholders»: press <kbd>Tab</kbd> to jump to the next one. SF Lens won't run code while a placeholder is still unfilled.</p>
+<p>To keep your own code, choose <strong>Save current code as a snippet…</strong>. Write «Name» (or <code>{{Name}}</code>) for anything that changes each time, and SF Lens asks for those values when you use the snippet. Your snippets sync with your Chrome profile, show in the command palette, and can be shared with <strong>Export</strong> and <strong>Import…</strong>.</p>
+<p>If the AI assistant is on, <strong>Ask</strong> writes Apex from a plain description. It puts the code in the editor for you to read; it never runs it.</p>
+<h2 id="run-tests-and-async-jobs"><a class="anchor" href="#run-tests-and-async-jobs" aria-hidden="true" tabindex="-1">#</a>Run tests and async jobs</h2>
+<p>Open <strong>Run Apex tests</strong> under the editor:</p>
+<ol><li>Filter the list and tick the test classes you want.</li><li>Click <strong>Run selected</strong>, or <strong>Run all local tests</strong>.</li><li>Read the results: failures with their stack traces, then <strong>Code coverage</strong> per class, lowest first. Salesforce needs 75% to deploy.</li></ol>
+<p>Open <strong>Run a batch, queueable or schedulable job</strong> to start a job without writing code. Pick the class, set the <strong>Batch size</strong> (for batch classes) or the <strong>Cron</strong> expression (for schedulable classes), then click <strong>Run</strong>. SF Lens uses the class's no-argument constructor. Watch progress in Org Health.</p>
+<h2 id="good-to-know"><a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Good to know</h2>
+<ul><li>The Apex Console needs the <strong>Author Apex</strong> permission.</li><li>Code runs as you, with your access, and changes are real. In production, SF Lens asks before every run, because there's no undo. Use <strong>Dry run</strong> first.</li><li><strong>Run all local tests</strong> can take a while in big orgs and counts against the daily test limit.</li><li>Once you edit the code, the last result folds to one dimmed line. Click <strong>Show anyway</strong> to see it again.</li></ul>
+<h2 id="related"><a class="anchor" href="#related" aria-hidden="true" tabindex="-1">#</a>Related</h2>
+<ul><li><a href="/sflens/docs/debug-logs.html">Debug Logs</a></li><li><a href="/sflens/docs/soql-studio.html">SOQL Studio</a></li><li><a href="/sflens/docs/code-review.html">Code Review</a></li><li><a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a></li><li><a href="/sflens/docs/ai-assistant.html">AI assistant</a></li></ul>
+      <nav class="docs-pager" aria-label="Previous and next"><a class="prev" href="/sflens/docs/debug-logs.html"><span>Previous</span>Debug Logs</a><a class="next" href="/sflens/docs/component-studio.html"><span>Next</span>Component Studio</a></nav>
+    </article>
+    <aside class="docs-toc" aria-label="On this page"><p>On this page</p><a href="#open-it">Open it</a><a href="#write-and-run-apex">Write and run Apex</a><a href="#try-it-first-with-a-dry-run">Try it first with a dry run</a><a href="#reuse-code-with-snippets">Reuse code with snippets</a><a href="#run-tests-and-async-jobs">Run tests and async jobs</a><a href="#good-to-know">Good to know</a><a href="#related">Related</a></aside>
+  </div>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.60.0</span></div>
+    <nav aria-label="Footer">
+      <a href="/sflens/docs/">Docs</a>
+      <a href="/sflens/install.html">Install</a>
+      <a href="/sflens/whats-new.html">What's new</a>
+      <a href="/sflens/privacy.html">Privacy</a>
+      <a href="/sflens/faq.html">FAQ</a>
+      <a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <p class="footer-note">SF Lens is an independent tool. It isn’t made by or affiliated with Salesforce. Salesforce is a trademark of Salesforce, Inc.</p>
+  </div>
+</footer>
+<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
+<script src="/sflens/assets/js/site.js?v=2.60.0" defer></script>
+</body>
+</html>

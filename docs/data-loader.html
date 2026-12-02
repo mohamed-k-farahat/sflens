@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Loader · SF Lens</title>
+<meta name="description" content="Create, update, upsert, delete or restore many records at once from an Excel or CSV file, pasted rows or query results.">
+<link rel="canonical" href="https://mohamed-k-farahat.github.io/sflens/docs/data-loader.html">
+<meta property="og:title" content="Data Loader · SF Lens">
+<meta property="og:description" content="Create, update, upsert, delete or restore many records at once from an Excel or CSV file, pasted rows or query results.">
+<meta property="og:image" content="https://mohamed-k-farahat.github.io/sflens/assets/img/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5650e8">
+<link rel="icon" href="/sflens/assets/img/icon32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/sflens/assets/img/icon128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.60.0">
+<script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+</head>
+<body class="page-docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/sflens/" aria-label="SF Lens home"><img src="/sflens/assets/img/icon48.png" alt="" width="28" height="28"><span>SF Lens</span></a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/" aria-current="page">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+      <a class="btn btn-solid btn-sm" href="/sflens/install.html">Get SF Lens</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
+    <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+  </nav>
+</header>
+<main id="main">
+<div class="docs">
+    <button class="docs-nav-toggle" type="button" aria-expanded="false">All docs</button>
+    <nav class="docs-nav" aria-label="Documentation">
+    <div class="docs-search"><input type="search" placeholder="Search the docs" aria-label="Search the docs" autocomplete="off"><div class="docs-results" hidden></div></div>
+    <div class="docs-group"><p class="docs-group-name">Getting started</p><a href="/sflens/docs/">SF Lens documentation</a><a href="/sflens/docs/the-panel.html">The panel</a></div><div class="docs-group"><p class="docs-group-name">Records &amp; data</p><a href="/sflens/docs/record-inspector.html">Record Inspector</a><a href="/sflens/docs/soql-studio.html">SOQL Studio</a><a href="/sflens/docs/data-loader.html" aria-current="page">Data Loader</a></div><div class="docs-group"><p class="docs-group-name">Automation</p><a href="/sflens/docs/automation.html">Automation</a><a href="/sflens/docs/flows.html">Flows</a><a href="/sflens/docs/event-monitor.html">Event Monitor</a></div><div class="docs-group"><p class="docs-group-name">Code &amp; debugging</p><a href="/sflens/docs/debug-logs.html">Debug Logs</a><a href="/sflens/docs/apex-console.html">Apex Console</a><a href="/sflens/docs/component-studio.html">Component Studio</a><a href="/sflens/docs/rest-explorer.html">REST Explorer</a><a href="/sflens/docs/code-review.html">Code Review</a></div><div class="docs-group"><p class="docs-group-name">Setup &amp; metadata</p><a href="/sflens/docs/metadata-search.html">Metadata Search</a><a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a><a href="/sflens/docs/field-creator.html">Field Creator</a><a href="/sflens/docs/formula-helper.html">Formula Helper</a><a href="/sflens/docs/where-used.html">Where Used</a><a href="/sflens/docs/org-compare.html">Org Compare</a></div><div class="docs-group"><p class="docs-group-name">Users &amp; security</p><a href="/sflens/docs/users.html">Users</a><a href="/sflens/docs/access-debugger.html">Access Debugger</a></div><div class="docs-group"><p class="docs-group-name">Org</p><a href="/sflens/docs/org-health.html">Org Health</a></div><div class="docs-group"><p class="docs-group-name">More</p><a href="/sflens/docs/ai-assistant.html">AI assistant</a><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a><a href="/sflens/docs/settings.html">Settings</a><a href="/sflens/docs/shortcuts.html">Shortcuts and the command palette</a><a href="/sflens/docs/permissions-needed.html">Who can use what</a></div>
+  </nav>
+    <article class="docs-body">
+      <p class="docs-crumb">Records &amp; data</p>
+      <h1>Data Loader</h1>
+      <p class="docs-lede">Create, update, upsert, delete or restore many records at once from an Excel or CSV file, pasted rows or query results.</p>
+      <p>Use the Data Loader when one record at a time is too slow: load new leads, fix a field on thousands of accounts, or clean out test data. It works in three numbered steps and can try the whole job first without saving anything.</p>
+<h2 id="open-it"><a class="anchor" href="#open-it" aria-hidden="true" tabindex="-1">#</a>Open it</h2>
+<ul><li>Click <strong>Data Loader</strong> under <strong>Records &amp; data</strong> in the sidebar, or press <kbd>Alt</kbd>+<kbd>3</kbd>.</li><li>In SOQL Studio, run a query and click <strong>Data Loader</strong> above the results to send those records here.</li><li>Press <kbd>Ctrl</kbd>+<kbd>K</kbd> and type &quot;Data Loader&quot;.</li></ul>
+<h2 id="update-records-from-a-file"><a class="anchor" href="#update-records-from-a-file" aria-hidden="true" tabindex="-1">#</a>Update records from a file</h2>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/dataloader.webp" aria-label="Enlarge: Step 1 of the Data Loader with Update picked"><img src="/sflens/assets/img/shots/dataloader.webp" alt="Step 1 of the Data Loader with Update picked" loading="lazy" decoding="async"></button><figcaption>Step 1 of the Data Loader with Update picked</figcaption></figure>
+<ol><li>Under <strong>What do you want to do?</strong>, pick <strong>Update</strong> and type the object, such as Account.</li><li>Under <strong>Add your data</strong>, drop an Excel (.xlsx), CSV, tab-separated or JSON file on the box, or click <strong>browse</strong>. For an Excel file with several sheets, pick one under <strong>Sheet</strong>. The first row must be column headers. If you leave the object empty, SF Lens works it out from the IDs in your file.</li><li>Check the <strong>Staging table</strong>. You can edit any cell or add a <strong>Row</strong>.</li><li>Under <strong>Map fields &amp; run</strong>, check that each column goes to the right Salesforce field. SF Lens maps them for you; fix any that are wrong, or click <strong>Match with AI</strong>.</li><li>SF Lens checks the data before it runs, for example that every row has an Id. Fix anything it lists.</li><li>Click <strong>Dry run</strong> to try it first (see below), then <strong>Run Data Loader</strong> and confirm.</li><li>Watch the progress, then download <strong>Results (.xlsx)</strong> or <strong>Failed rows (.csv)</strong>.</li></ol>
+<aside class="callout tip"><p><strong>Tip:</strong> Click <strong>Save mapping</strong> after step 4. The next time you load a file for the same object, SF Lens uses your mapping.</p></aside>
+<p>You don't need a file. Click <strong>Paste / Raw CSV</strong> to paste rows straight from Excel or Google Sheets and click <strong>Load into table</strong>, or click <strong>Use SOQL results</strong>: SF Lens opens SOQL Studio, where you run a query and click <strong>Data Loader</strong> above the results.</p>
+<h2 id="pick-the-right-operation"><a class="anchor" href="#pick-the-right-operation" aria-hidden="true" tabindex="-1">#</a>Pick the right operation</h2>
+<div class="table-wrap"><table><thead><tr><th>Operation</th><th>What it does</th><th>What your data needs</th></tr></thead><tbody><tr><td>Insert</td><td>Creates new records</td><td>The fields to fill in</td></tr><tr><td>Update</td><td>Changes records by Id</td><td>An Id column</td></tr><tr><td>Upsert</td><td>Creates or updates, matched on an external ID</td><td>A column for the field you pick under <strong>Match on external ID</strong></td></tr><tr><td>Delete</td><td>Moves records to the Recycle Bin</td><td>An Id column</td></tr><tr><td>Undelete</td><td>Restores records from the Recycle Bin</td><td>An Id column</td></tr></tbody></table></div>
+<p>Under <strong>Advanced options</strong>, <strong>All or none</strong> rolls back a whole batch if any row in it fails. <strong>Tooling API (setup objects)</strong> lets you update setup objects such as flows or validation rules in bulk.</p>
+<p>Custom Metadata records (<code>__mdt</code>) work too. They're saved together as one deployment: if one fails, none are saved.</p>
+<h2 id="try-it-first-with-dry-run"><a class="anchor" href="#try-it-first-with-dry-run" aria-hidden="true" tabindex="-1">#</a>Try it first with Dry run</h2>
+<p><strong>Dry run</strong> saves every row for real, so your triggers, flows and validation rules all run. Then it rolls everything back: nothing is saved. Each row is marked <em>Would succeed</em> or <em>Would fail</em>, and a summary groups the failures by reason, with their row numbers and what ran.</p>
+<p>It works for insert, update, delete and undelete, and the exports include each row's answer.</p>
+<h2 id="load-big-files-and-busy-objects"><a class="anchor" href="#load-big-files-and-busy-objects" aria-hidden="true" tabindex="-1">#</a>Load big files and busy objects</h2>
+<p>The <strong>Batches</strong> settings sit next to the run buttons:</p>
+<ul><li><strong>Records per batch</strong>: 1 to 200. 200 is the most Salesforce takes in one request.</li><li><strong>Threads</strong>: how many batches go at once. Faster, but if triggers or flows touch the same parent records, use 1 to avoid <code>UNABLE_TO_LOCK_ROW</code> errors.</li><li><strong>Pause between batches</strong> and <strong>Stop if a batch has errors</strong>.</li><li><strong>Bulk API 2.0 job</strong>: Salesforce processes the whole file in the background. SF Lens uses it by itself above 2,000 rows.</li><li><strong>Assignment rules</strong> for leads and cases, and <strong>Save even if duplicate rules warn</strong>. Rules that block still block.</li></ul>
+<p>A <strong>Suggested</strong> line gives a batch size and thread count for this file and object, with the reason; <strong>Use these</strong> fills them in. While it runs you see batches done and about how long is left, and <strong>Stop after this batch</strong> stops cleanly.</p>
+<h2 id="copy-records-to-another-org"><a class="anchor" href="#copy-records-to-another-org" aria-hidden="true" tabindex="-1">#</a>Copy records to another org</h2>
+<p>Open <strong>Copy records to another org</strong> at the bottom, for example to bring production data into a sandbox.</p>
+<ol><li>Type the object and pick the org under <strong>Copy into…</strong>.</li><li>Paste record IDs, one per line, or a filter such as <code>Industry = 'Energy'</code>.</li><li>Choose related lists to copy along, and leave <strong>Keep lookups</strong> on if the orgs share record IDs.</li><li>Click <strong>Copy records</strong>.</li></ol>
+<p>It copies up to 200 records, and up to 2,000 related records per related list. You must be logged in to the other org in this browser.</p>
+<h2 id="good-to-know"><a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Good to know</h2>
+<ul><li>You need <strong>API Enabled</strong>, and you can only change objects you can create, edit or delete. <strong>Dry run</strong> also needs <strong>Author Apex</strong>.</li><li><strong>Run Data Loader</strong> always asks first and shows how many records will change. In production the dialog is marked <strong>Production org</strong>. Copying into an org that looks like production warns you too.</li><li><strong>Delete</strong> moves records to the Recycle Bin, so <strong>Undelete</strong> can bring them back.</li></ul>
+<h2 id="related"><a class="anchor" href="#related" aria-hidden="true" tabindex="-1">#</a>Related</h2>
+<ul><li><a href="/sflens/docs/soql-studio.html">SOQL Studio</a></li><li><a href="/sflens/docs/automation.html">Automation</a></li><li><a href="/sflens/docs/ai-assistant.html">AI assistant</a></li><li><a href="/sflens/docs/debug-logs.html">Debug logs</a></li></ul>
+      <nav class="docs-pager" aria-label="Previous and next"><a class="prev" href="/sflens/docs/soql-studio.html"><span>Previous</span>SOQL Studio</a><a class="next" href="/sflens/docs/automation.html"><span>Next</span>Automation</a></nav>
+    </article>
+    <aside class="docs-toc" aria-label="On this page"><p>On this page</p><a href="#open-it">Open it</a><a href="#update-records-from-a-file">Update records from a file</a><a href="#pick-the-right-operation">Pick the right operation</a><a href="#try-it-first-with-dry-run">Try it first with Dry run</a><a href="#load-big-files-and-busy-objects">Load big files and busy objects</a><a href="#copy-records-to-another-org">Copy records to another org</a><a href="#good-to-know">Good to know</a><a href="#related">Related</a></aside>
+  </div>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.60.0</span></div>
+    <nav aria-label="Footer">
+      <a href="/sflens/docs/">Docs</a>
+      <a href="/sflens/install.html">Install</a>
+      <a href="/sflens/whats-new.html">What's new</a>
+      <a href="/sflens/privacy.html">Privacy</a>
+      <a href="/sflens/faq.html">FAQ</a>
+      <a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <p class="footer-note">SF Lens is an independent tool. It isn’t made by or affiliated with Salesforce. Salesforce is a trademark of Salesforce, Inc.</p>
+  </div>
+</footer>
+<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
+<script src="/sflens/assets/js/site.js?v=2.60.0" defer></script>
+</body>
+</html>

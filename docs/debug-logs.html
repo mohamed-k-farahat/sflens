@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Debug Logs · SF Lens</title>
+<meta name="description" content="Turn on logging in one click and read each debug log as limits, errors, slow queries, a timeline and your debug lines.">
+<link rel="canonical" href="https://mohamed-k-farahat.github.io/sflens/docs/debug-logs.html">
+<meta property="og:title" content="Debug Logs · SF Lens">
+<meta property="og:description" content="Turn on logging in one click and read each debug log as limits, errors, slow queries, a timeline and your debug lines.">
+<meta property="og:image" content="https://mohamed-k-farahat.github.io/sflens/assets/img/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5650e8">
+<link rel="icon" href="/sflens/assets/img/icon32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/sflens/assets/img/icon128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.60.0">
+<script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+</head>
+<body class="page-docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/sflens/" aria-label="SF Lens home"><img src="/sflens/assets/img/icon48.png" alt="" width="28" height="28"><span>SF Lens</span></a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/" aria-current="page">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+      <a class="btn btn-solid btn-sm" href="/sflens/install.html">Get SF Lens</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
+    <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+  </nav>
+</header>
+<main id="main">
+<div class="docs">
+    <button class="docs-nav-toggle" type="button" aria-expanded="false">All docs</button>
+    <nav class="docs-nav" aria-label="Documentation">
+    <div class="docs-search"><input type="search" placeholder="Search the docs" aria-label="Search the docs" autocomplete="off"><div class="docs-results" hidden></div></div>
+    <div class="docs-group"><p class="docs-group-name">Getting started</p><a href="/sflens/docs/">SF Lens documentation</a><a href="/sflens/docs/the-panel.html">The panel</a></div><div class="docs-group"><p class="docs-group-name">Records &amp; data</p><a href="/sflens/docs/record-inspector.html">Record Inspector</a><a href="/sflens/docs/soql-studio.html">SOQL Studio</a><a href="/sflens/docs/data-loader.html">Data Loader</a></div><div class="docs-group"><p class="docs-group-name">Automation</p><a href="/sflens/docs/automation.html">Automation</a><a href="/sflens/docs/flows.html">Flows</a><a href="/sflens/docs/event-monitor.html">Event Monitor</a></div><div class="docs-group"><p class="docs-group-name">Code &amp; debugging</p><a href="/sflens/docs/debug-logs.html" aria-current="page">Debug Logs</a><a href="/sflens/docs/apex-console.html">Apex Console</a><a href="/sflens/docs/component-studio.html">Component Studio</a><a href="/sflens/docs/rest-explorer.html">REST Explorer</a><a href="/sflens/docs/code-review.html">Code Review</a></div><div class="docs-group"><p class="docs-group-name">Setup &amp; metadata</p><a href="/sflens/docs/metadata-search.html">Metadata Search</a><a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a><a href="/sflens/docs/field-creator.html">Field Creator</a><a href="/sflens/docs/formula-helper.html">Formula Helper</a><a href="/sflens/docs/where-used.html">Where Used</a><a href="/sflens/docs/org-compare.html">Org Compare</a></div><div class="docs-group"><p class="docs-group-name">Users &amp; security</p><a href="/sflens/docs/users.html">Users</a><a href="/sflens/docs/access-debugger.html">Access Debugger</a></div><div class="docs-group"><p class="docs-group-name">Org</p><a href="/sflens/docs/org-health.html">Org Health</a></div><div class="docs-group"><p class="docs-group-name">More</p><a href="/sflens/docs/ai-assistant.html">AI assistant</a><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a><a href="/sflens/docs/settings.html">Settings</a><a href="/sflens/docs/shortcuts.html">Shortcuts and the command palette</a><a href="/sflens/docs/permissions-needed.html">Who can use what</a></div>
+  </nav>
+    <article class="docs-body">
+      <p class="docs-crumb">Code &amp; debugging</p>
+      <h1>Debug Logs</h1>
+      <p class="docs-lede">Turn on logging in one click and read each debug log as limits, errors, slow queries, a timeline and your debug lines.</p>
+      <p>Debug Logs turns raw Salesforce logs into something you can read in a minute. Pick a log and you see how long it took, what failed, how many queries ran, which governor limit came closest, where the time went and every <code>System.debug</code> line. You don't need to open Setup or scroll through thousands of lines.</p>
+<h2 id="open-it"><a class="anchor" href="#open-it" aria-hidden="true" tabindex="-1">#</a>Open it</h2>
+<ul><li>In the sidebar, open <strong>Code &amp; debugging</strong> and click <strong>Debug Logs</strong>.</li><li>Press <kbd>Alt</kbd>+<kbd>6</kbd> from anywhere in SF Lens.</li><li>Press <kbd>Ctrl</kbd>+<kbd>K</kbd> and type &quot;logs&quot;.</li></ul>
+<p>For a bigger view, use <strong>Open in full tab</strong>. In the side panel the log list sits above the analysis; in a wider window they sit side by side.</p>
+<h2 id="record-your-own-actions"><a class="anchor" href="#record-your-own-actions" aria-hidden="true" tabindex="-1">#</a>Record your own actions</h2>
+<p>Salesforce only writes a log while logging is on for a user. SF Lens turns it on for you.</p>
+<ol><li>Click <strong>Log my actions (30 min)</strong>. A message says logging is on and when it stops.</li><li>Do the thing you want to look at in Salesforce: save the record, run the flow, click the button.</li><li>Back in Debug Logs, click <strong>Refresh</strong>. The newest logs appear at the top of the list.</li></ol>
+<p>Each row in the list shows what ran, who ran it, how long ago, how long it took and the log size. A red dot marks a run that didn't succeed. Type in <strong>Filter logs…</strong> to narrow the list by operation, user or status.</p>
+<aside class="callout tip"><p><strong>Tip:</strong> To log someone else's actions, open them in Users and use <strong>Log their actions (30 min)</strong>.</p></aside>
+<h2 id="read-a-log"><a class="anchor" href="#read-a-log" aria-hidden="true" tabindex="-1">#</a>Read a log</h2>
+<p>Click a log in the list. SF Lens downloads it, reads it and shows the analysis.</p>
+<figure class="demo"><video controls preload="none" playsinline poster="/sflens/assets/video/debug-log.jpg"><source src="/sflens/assets/video/debug-log.mp4" type="video/mp4"></video><figcaption>Opening a debug log: limits, errors, slow queries and a timeline</figcaption></figure>
+<p>At the top are four tiles:</p>
+<div class="table-wrap"><table><thead><tr><th>Tile</th><th>What it tells you</th></tr></thead><tbody><tr><td><strong>Duration</strong></td><td>How long the transaction took, in milliseconds</td></tr><tr><td><strong>Errors</strong></td><td>Exceptions and fatal errors in the log</td></tr><tr><td><strong>Queries</strong></td><td>SOQL queries run, with the DML count and how many queries repeated</td></tr><tr><td><strong>Closest limit</strong></td><td>The governor limit you came nearest to, as a percentage</td></tr></tbody></table></div>
+<p>Under the tiles, the log is broken into sections:</p>
+<ul><li><strong>Errors</strong> lists each exception with its line number, type and message.</li><li><strong>Same query run in a loop</strong> appears when one query ran many times. It shows how often and how many rows came back. Move these queries outside the loop before you hit the 100-query limit.</li><li><strong>Governor limits</strong> shows every limit from the log as a meter, with used, maximum and percentage.</li><li><strong>Performance</strong> is a timeline of code units, methods, queries, DML, callouts and flows, each as a bar. Below it, <strong>Slowest</strong> lists the steps that spent the most time in themselves, with total time and how many times they ran.</li><li><strong>Debug output</strong> lists your <code>System.debug</code> lines with their time and line. Type in <strong>Filter debug lines…</strong> to find one.</li></ul>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/logs.webp" aria-label="Enlarge: A debug log opened: duration, errors, queries, closest limit, governor limits and the performance timeline"><img src="/sflens/assets/img/shots/logs.webp" alt="A debug log opened: duration, errors, queries, closest limit, governor limits and the performance timeline" loading="lazy" decoding="async"></button><figcaption>A debug log opened: duration, errors, queries, closest limit, governor limits and the performance timeline</figcaption></figure>
+<p>If the AI assistant is on, <strong>Summarise with AI</strong> gives a short summary of what happened and what went wrong.</p>
+<h2 id="clean-up"><a class="anchor" href="#clean-up" aria-hidden="true" tabindex="-1">#</a>Clean up</h2>
+<ul><li><strong>Delete all</strong> removes every debug log you can see in this org. SF Lens asks first, and this can't be undone.</li><li><strong>LWC debug mode</strong> turns on Salesforce's Lightning debug mode for you. Lightning components then load unminified, so browser debugging is easier, but pages are slower. Reload Salesforce pages after you switch it.</li></ul>
+<h2 id="good-to-know"><a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Good to know</h2>
+<ul><li>Debug Logs needs the <strong>View All Data</strong> permission, plus <strong>API Enabled</strong> like every tool. If you don't have it, the tool shows a grey or amber dot and says what's missing.</li><li>The list shows the 25 most recent logs. Click <strong>Refresh</strong> to see new ones.</li><li>A log with no limit summary block (Salesforce sometimes leaves it out) shows &quot;No limit summary&quot; on the Closest limit tile.</li><li><strong>Log my actions</strong> records for 30 minutes. If nothing appears, check that you did the action after turning it on, then click <strong>Refresh</strong>.</li><li>Apex you run in the <a href="/sflens/docs/apex-console.html">Apex Console</a> brings its own log back with a report, so you don't need to come here for that.</li></ul>
+<h2 id="related"><a class="anchor" href="#related" aria-hidden="true" tabindex="-1">#</a>Related</h2>
+<ul><li><a href="/sflens/docs/apex-console.html">Apex Console</a></li><li><a href="/sflens/docs/flows.html">Flows</a></li><li><a href="/sflens/docs/automation.html">Automation</a></li><li><a href="/sflens/docs/code-review.html">Code Review</a></li><li><a href="/sflens/docs/ai-assistant.html">AI assistant</a></li></ul>
+      <nav class="docs-pager" aria-label="Previous and next"><a class="prev" href="/sflens/docs/event-monitor.html"><span>Previous</span>Event Monitor</a><a class="next" href="/sflens/docs/apex-console.html"><span>Next</span>Apex Console</a></nav>
+    </article>
+    <aside class="docs-toc" aria-label="On this page"><p>On this page</p><a href="#open-it">Open it</a><a href="#record-your-own-actions">Record your own actions</a><a href="#read-a-log">Read a log</a><a href="#clean-up">Clean up</a><a href="#good-to-know">Good to know</a><a href="#related">Related</a></aside>
+  </div>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.60.0</span></div>
+    <nav aria-label="Footer">
+      <a href="/sflens/docs/">Docs</a>
+      <a href="/sflens/install.html">Install</a>
+      <a href="/sflens/whats-new.html">What's new</a>
+      <a href="/sflens/privacy.html">Privacy</a>
+      <a href="/sflens/faq.html">FAQ</a>
+      <a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <p class="footer-note">SF Lens is an independent tool. It isn’t made by or affiliated with Salesforce. Salesforce is a trademark of Salesforce, Inc.</p>
+  </div>
+</footer>
+<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
+<script src="/sflens/assets/js/site.js?v=2.60.0" defer></script>
+</body>
+</html>

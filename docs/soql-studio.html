@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOQL Studio · SF Lens</title>
+<meta name="description" content="Write and run SOQL, SOSL and GraphQL queries with suggestions from your org, then edit, filter and export the results.">
+<link rel="canonical" href="https://mohamed-k-farahat.github.io/sflens/docs/soql-studio.html">
+<meta property="og:title" content="SOQL Studio · SF Lens">
+<meta property="og:description" content="Write and run SOQL, SOSL and GraphQL queries with suggestions from your org, then edit, filter and export the results.">
+<meta property="og:image" content="https://mohamed-k-farahat.github.io/sflens/assets/img/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5650e8">
+<link rel="icon" href="/sflens/assets/img/icon32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/sflens/assets/img/icon128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.60.0">
+<script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+</head>
+<body class="page-docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/sflens/" aria-label="SF Lens home"><img src="/sflens/assets/img/icon48.png" alt="" width="28" height="28"><span>SF Lens</span></a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/" aria-current="page">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+      <a class="btn btn-solid btn-sm" href="/sflens/install.html">Get SF Lens</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
+    <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+  </nav>
+</header>
+<main id="main">
+<div class="docs">
+    <button class="docs-nav-toggle" type="button" aria-expanded="false">All docs</button>
+    <nav class="docs-nav" aria-label="Documentation">
+    <div class="docs-search"><input type="search" placeholder="Search the docs" aria-label="Search the docs" autocomplete="off"><div class="docs-results" hidden></div></div>
+    <div class="docs-group"><p class="docs-group-name">Getting started</p><a href="/sflens/docs/">SF Lens documentation</a><a href="/sflens/docs/the-panel.html">The panel</a></div><div class="docs-group"><p class="docs-group-name">Records &amp; data</p><a href="/sflens/docs/record-inspector.html">Record Inspector</a><a href="/sflens/docs/soql-studio.html" aria-current="page">SOQL Studio</a><a href="/sflens/docs/data-loader.html">Data Loader</a></div><div class="docs-group"><p class="docs-group-name">Automation</p><a href="/sflens/docs/automation.html">Automation</a><a href="/sflens/docs/flows.html">Flows</a><a href="/sflens/docs/event-monitor.html">Event Monitor</a></div><div class="docs-group"><p class="docs-group-name">Code &amp; debugging</p><a href="/sflens/docs/debug-logs.html">Debug Logs</a><a href="/sflens/docs/apex-console.html">Apex Console</a><a href="/sflens/docs/component-studio.html">Component Studio</a><a href="/sflens/docs/rest-explorer.html">REST Explorer</a><a href="/sflens/docs/code-review.html">Code Review</a></div><div class="docs-group"><p class="docs-group-name">Setup &amp; metadata</p><a href="/sflens/docs/metadata-search.html">Metadata Search</a><a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a><a href="/sflens/docs/field-creator.html">Field Creator</a><a href="/sflens/docs/formula-helper.html">Formula Helper</a><a href="/sflens/docs/where-used.html">Where Used</a><a href="/sflens/docs/org-compare.html">Org Compare</a></div><div class="docs-group"><p class="docs-group-name">Users &amp; security</p><a href="/sflens/docs/users.html">Users</a><a href="/sflens/docs/access-debugger.html">Access Debugger</a></div><div class="docs-group"><p class="docs-group-name">Org</p><a href="/sflens/docs/org-health.html">Org Health</a></div><div class="docs-group"><p class="docs-group-name">More</p><a href="/sflens/docs/ai-assistant.html">AI assistant</a><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a><a href="/sflens/docs/settings.html">Settings</a><a href="/sflens/docs/shortcuts.html">Shortcuts and the command palette</a><a href="/sflens/docs/permissions-needed.html">Who can use what</a></div>
+  </nav>
+    <article class="docs-body">
+      <p class="docs-crumb">Records &amp; data</p>
+      <h1>SOQL Studio</h1>
+      <p class="docs-lede">Write and run SOQL, SOSL and GraphQL queries with suggestions from your org, then edit, filter and export the results.</p>
+      <p>SOQL Studio is where you query the org. As you type it suggests objects, fields and the values your data really has, checks the query, and lets you fix or export what comes back.</p>
+<h2 id="open-it"><a class="anchor" href="#open-it" aria-hidden="true" tabindex="-1">#</a>Open it</h2>
+<ul><li>Click <strong>SOQL Studio</strong> under <strong>Records &amp; data</strong> in the sidebar, or press <kbd>Alt</kbd>+<kbd>2</kbd>.</li><li>In the Record Inspector, click <strong>Query</strong> to open a query of the current record with all its fields.</li><li>In the Record Inspector's <strong>Related</strong> tab, click a child count to query those records.</li><li>Press <kbd>Ctrl</kbd>+<kbd>K</kbd> and type &quot;SOQL&quot;.</li></ul>
+<h2 id="write-a-query"><a class="anchor" href="#write-a-query" aria-hidden="true" tabindex="-1">#</a>Write a query</h2>
+<ol><li>Type an object in the <strong>Object…</strong> box. If the editor is empty, SF Lens writes a starter query for it. If you already have a query, press <kbd>Enter</kbd> to open the starter query in a new tab.</li><li>Type in the editor. The suggestion list opens by itself after <code>SELECT</code>, a comma, <code>WHERE</code>, <code>AND</code>, <code>OR</code>, <code>ORDER BY</code> and <code>GROUP BY</code>. Press <kbd>Tab</kbd> to accept a suggestion, or <kbd>Ctrl</kbd>+<kbd>Space</kbd> to see them all.</li><li>Pick fields from the <strong>Add field</strong> menu if you prefer clicking.</li><li>Press <kbd>Ctrl</kbd>+<kbd>Enter</kbd>, or click <strong>Run</strong>.</li></ol>
+<p>Suggestions find fields the way you remember them: &quot;rev&quot; finds AnnualRevenue, by API name or by label. They follow relationships such as <code>Account.Owner.Name</code> and offer only the keywords that can come next. Point at a field in the editor to see its label, type, help text and picklist values.</p>
+<p>Click <strong>Builder</strong> to pick fields and conditions without typing, or <strong>Ask</strong> to describe the query in plain English and click <strong>Write SOQL</strong>. <strong>Templates</strong> has ready-made queries for the current object and the org.</p>
+<h2 id="filter-on-the-values-the-org-really-has"><a class="anchor" href="#filter-on-the-values-the-org-really-has" aria-hidden="true" tabindex="-1">#</a>Filter on the values the org really has</h2>
+<p>After a field in <code>WHERE</code>, SF Lens offers only the operators that fit its type. Then it shows the values that field actually has in the org, most common first, with how many records have each. Pick one and it's quoted for you.</p>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/soql.webp" aria-label="Enlarge: After WHERE Industry = ' SF Lens lists the industries the org uses, with record counts"><img src="/sflens/assets/img/shots/soql.webp" alt="After WHERE Industry = ' SF Lens lists the industries the org uses, with record counts" loading="lazy" decoding="async"></button><figcaption>After WHERE Industry = ' SF Lens lists the industries the org uses, with record counts</figcaption></figure>
+<figure class="demo"><video controls preload="none" playsinline poster="/sflens/assets/video/soql-values.jpg"><source src="/sflens/assets/video/soql-values.mp4" type="video/mp4"></video><figcaption>Typing a WHERE clause: SOQL Studio offers the values the org really has</figcaption></figure>
+<ul><li>Lookups show the related record's name, not its ID.</li><li>It works through relationships too, such as <code>Account.Industry</code>, <code>Owner.Name</code> or <code>RecordType.Name</code>.</li><li>If what you type isn't among the most common values, SF Lens looks up the values that contain it.</li><li>Date fields offer date literals such as <code>TODAY</code>, <code>THIS_QUARTER</code> or <code>LAST_N_DAYS:30</code>, each with what it means.</li><li>After a text field, pick &quot;contains&quot;, &quot;starts with&quot; or &quot;ends with&quot; and SF Lens writes the <code>LIKE</code> pattern for you.</li></ul>
+<pre class="code" data-lang="sql"><code>SELECT Id, Name, AnnualRevenue
+FROM Account
+WHERE Industry = 'Technology' AND CreatedDate = LAST_N_DAYS:30</code></pre>
+<h2 id="fix-mistakes-before-you-run"><a class="anchor" href="#fix-mistakes-before-you-run" aria-hidden="true" tabindex="-1">#</a>Fix mistakes before you run</h2>
+<p>SF Lens checks the query as you type. A wavy line marks the exact word that's wrong: a field that doesn't exist, <code>OwnerId.Name</code> instead of <code>Owner.Name</code>, or a missing <code>GROUP BY</code>. Point at it to see why, and press <kbd>Ctrl</kbd>+<kbd>.</kbd> to apply the suggested fix. The light bulb next to <strong>Run</strong> counts the suggestions for the whole query.</p>
+<p>Under the editor you'll also find:</p>
+<ul><li><strong>Format</strong> puts each clause on its own line.</li><li><strong>Explain plan</strong> shows how Salesforce will run the query: with an index or a full scan, and its cost.</li><li><strong>Copy as Apex</strong> copies the query as Apex code.</li><li><strong>Save</strong> adds the query to your <strong>Library</strong> (top right), next to your recent queries.</li></ul>
+<h2 id="work-with-the-results"><a class="anchor" href="#work-with-the-results" aria-hidden="true" tabindex="-1">#</a>Work with the results</h2>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/soql-results.webp" aria-label="Enlarge: Query results with the Columns, Data Loader and Export buttons"><img src="/sflens/assets/img/shots/soql-results.webp" alt="Query results with the Columns, Data Loader and Export buttons" loading="lazy" decoding="async"></button><figcaption>Query results with the Columns, Data Loader and Export buttons</figcaption></figure>
+<ul><li>Type in <strong>Filter rows</strong> to search the results. <strong>Columns</strong> adds a filter under every column: plain text, <code>=exact</code>, <code>!not</code>, <code>&gt;100</code>, <code>&lt;2026-01-01</code> or <code>empty</code>.</li><li>Click an ID to open it in the Record Inspector. <kbd>Ctrl</kbd>+click opens it in Salesforce.</li><li>Double-click a cell to edit it. The pencil in a column header sets that field on every row shown. Click <strong>Save</strong> (it shows how many changes are waiting) to write them, or <strong>Discard</strong>.</li><li>Tick rows and click <strong>Delete selected</strong>. SF Lens tries the delete first, tells you how many Salesforce accepts, then deletes only those to the Recycle Bin.</li><li><strong>Export</strong> saves to <strong>Excel (.xlsx)</strong> or a <strong>CSV file</strong>, or copies for Excel and Sheets or as JSON. Tick <strong>Times in my time zone</strong> to export times in your own time zone instead of UTC.</li><li><strong>Data Loader</strong> sends the records to the Data Loader for a mass update or delete.</li></ul>
+<h2 id="switch-language-or-query-setup-data"><a class="anchor" href="#switch-language-or-query-setup-data" aria-hidden="true" tabindex="-1">#</a>Switch language or query setup data</h2>
+<p>Use <strong>SOQL</strong>, <strong>SOSL</strong> and <strong>GraphQL</strong> to change language. Each query tab keeps one query per language, and SF Lens can convert your SOQL when you switch. Turn on <strong>Tooling API</strong> to query setup objects such as Apex classes, flows, fields and validation rules. Turn on <strong>Include deleted</strong> to include records in the Recycle Bin.</p>
+<h2 id="good-to-know"><a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Good to know</h2>
+<ul><li>You need <strong>API Enabled</strong>. Queries return only the records you can see. Tooling API queries need <strong>View Setup and Configuration</strong>.</li><li>Saving edits and deleting rows always ask first. In production the dialog is marked <strong>Production org</strong>.</li><li>Rows that fail to save show Salesforce's error under the row and keep your changes, so you can fix them and save again.</li></ul>
+<h2 id="related"><a class="anchor" href="#related" aria-hidden="true" tabindex="-1">#</a>Related</h2>
+<ul><li><a href="/sflens/docs/data-loader.html">Data Loader</a></li><li><a href="/sflens/docs/record-inspector.html">Record Inspector</a></li><li><a href="/sflens/docs/ai-assistant.html">AI assistant</a></li><li><a href="/sflens/docs/apex-console.html">Apex Console</a></li><li><a href="/sflens/docs/shortcuts.html">Keyboard shortcuts</a></li></ul>
+      <nav class="docs-pager" aria-label="Previous and next"><a class="prev" href="/sflens/docs/record-inspector.html"><span>Previous</span>Record Inspector</a><a class="next" href="/sflens/docs/data-loader.html"><span>Next</span>Data Loader</a></nav>
+    </article>
+    <aside class="docs-toc" aria-label="On this page"><p>On this page</p><a href="#open-it">Open it</a><a href="#write-a-query">Write a query</a><a href="#filter-on-the-values-the-org-really-has">Filter on the values the org really has</a><a href="#fix-mistakes-before-you-run">Fix mistakes before you run</a><a href="#work-with-the-results">Work with the results</a><a href="#switch-language-or-query-setup-data">Switch language or query setup data</a><a href="#good-to-know">Good to know</a><a href="#related">Related</a></aside>
+  </div>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.60.0</span></div>
+    <nav aria-label="Footer">
+      <a href="/sflens/docs/">Docs</a>
+      <a href="/sflens/install.html">Install</a>
+      <a href="/sflens/whats-new.html">What's new</a>
+      <a href="/sflens/privacy.html">Privacy</a>
+      <a href="/sflens/faq.html">FAQ</a>
+      <a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <p class="footer-note">SF Lens is an independent tool. It isn’t made by or affiliated with Salesforce. Salesforce is a trademark of Salesforce, Inc.</p>
+  </div>
+</footer>
+<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
+<script src="/sflens/assets/js/site.js?v=2.60.0" defer></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deploy &amp; Download · SF Lens</title>
+<meta name="description" content="Download metadata as a .zip with package.xml, validate or deploy a .zip, find what changed since a date, and document objects as PDF or Excel.">
+<link rel="canonical" href="https://mohamed-k-farahat.github.io/sflens/docs/deploy-download.html">
+<meta property="og:title" content="Deploy &amp; Download · SF Lens">
+<meta property="og:description" content="Download metadata as a .zip with package.xml, validate or deploy a .zip, find what changed since a date, and document objects as PDF or Excel.">
+<meta property="og:image" content="https://mohamed-k-farahat.github.io/sflens/assets/img/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5650e8">
+<link rel="icon" href="/sflens/assets/img/icon32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/sflens/assets/img/icon128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.60.0">
+<script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+</head>
+<body class="page-docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/sflens/" aria-label="SF Lens home"><img src="/sflens/assets/img/icon48.png" alt="" width="28" height="28"><span>SF Lens</span></a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/" aria-current="page">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+      <a class="btn btn-solid btn-sm" href="/sflens/install.html">Get SF Lens</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
+    <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+  </nav>
+</header>
+<main id="main">
+<div class="docs">
+    <button class="docs-nav-toggle" type="button" aria-expanded="false">All docs</button>
+    <nav class="docs-nav" aria-label="Documentation">
+    <div class="docs-search"><input type="search" placeholder="Search the docs" aria-label="Search the docs" autocomplete="off"><div class="docs-results" hidden></div></div>
+    <div class="docs-group"><p class="docs-group-name">Getting started</p><a href="/sflens/docs/">SF Lens documentation</a><a href="/sflens/docs/the-panel.html">The panel</a></div><div class="docs-group"><p class="docs-group-name">Records &amp; data</p><a href="/sflens/docs/record-inspector.html">Record Inspector</a><a href="/sflens/docs/soql-studio.html">SOQL Studio</a><a href="/sflens/docs/data-loader.html">Data Loader</a></div><div class="docs-group"><p class="docs-group-name">Automation</p><a href="/sflens/docs/automation.html">Automation</a><a href="/sflens/docs/flows.html">Flows</a><a href="/sflens/docs/event-monitor.html">Event Monitor</a></div><div class="docs-group"><p class="docs-group-name">Code &amp; debugging</p><a href="/sflens/docs/debug-logs.html">Debug Logs</a><a href="/sflens/docs/apex-console.html">Apex Console</a><a href="/sflens/docs/component-studio.html">Component Studio</a><a href="/sflens/docs/rest-explorer.html">REST Explorer</a><a href="/sflens/docs/code-review.html">Code Review</a></div><div class="docs-group"><p class="docs-group-name">Setup &amp; metadata</p><a href="/sflens/docs/metadata-search.html">Metadata Search</a><a href="/sflens/docs/deploy-download.html" aria-current="page">Deploy &amp; Download</a><a href="/sflens/docs/field-creator.html">Field Creator</a><a href="/sflens/docs/formula-helper.html">Formula Helper</a><a href="/sflens/docs/where-used.html">Where Used</a><a href="/sflens/docs/org-compare.html">Org Compare</a></div><div class="docs-group"><p class="docs-group-name">Users &amp; security</p><a href="/sflens/docs/users.html">Users</a><a href="/sflens/docs/access-debugger.html">Access Debugger</a></div><div class="docs-group"><p class="docs-group-name">Org</p><a href="/sflens/docs/org-health.html">Org Health</a></div><div class="docs-group"><p class="docs-group-name">More</p><a href="/sflens/docs/ai-assistant.html">AI assistant</a><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a><a href="/sflens/docs/settings.html">Settings</a><a href="/sflens/docs/shortcuts.html">Shortcuts and the command palette</a><a href="/sflens/docs/permissions-needed.html">Who can use what</a></div>
+  </nav>
+    <article class="docs-body">
+      <p class="docs-crumb">Setup &amp; metadata</p>
+      <h1>Deploy &amp; Download</h1>
+      <p class="docs-lede">Download metadata as a .zip with package.xml, validate or deploy a .zip, find what changed since a date, and document objects as PDF or Excel.</p>
+      <p>Deploy &amp; Download moves metadata in and out of your org without a command line. Download the components you pick as a .zip with its package.xml, find everything that changed since a date, then validate and deploy that .zip to another org. You see what a deployment adds, replaces and deletes before anything runs. It also writes a document of your objects for handovers and audits.</p>
+<h2 id="open-it"><a class="anchor" href="#open-it" aria-hidden="true" tabindex="-1">#</a>Open it</h2>
+<ul><li>In the sidebar, open <strong>Setup &amp; metadata</strong> and click <strong>Deploy &amp; Download</strong>.</li><li>Press <kbd>Ctrl</kbd>+<kbd>K</kbd> and type &quot;deploy&quot;, &quot;download&quot; or &quot;document objects&quot;.</li></ul>
+<p>The tool has three sections: <strong>Download</strong>, <strong>Deploy</strong> and <strong>Document objects</strong>.</p>
+<h2 id="download-metadata"><a class="anchor" href="#download-metadata" aria-hidden="true" tabindex="-1">#</a>Download metadata</h2>
+<p>In <strong>Download</strong>, pick how you want to choose what to download:</p>
+<ul><li><strong>Choose types</strong>: tick the types you want, such as Apex classes, flows or layouts. Each starts as <code>*</code> (everything of that type). Click <strong>Pick…</strong> to choose single items, with who changed each one last and when, then click <strong>Use selected</strong>.</li><li><strong>Paste package.xml</strong>: paste a package.xml you already have.</li><li><strong>Changed since…</strong>: pick a date and, if you like, a person under <strong>Changed by</strong>, then click <strong>Find changes</strong>. You get everything changed since then, ready to download.</li></ul>
+<p>Then click <strong>Download .zip</strong>. The .zip holds the files and their package.xml. <strong>Copy package.xml</strong> copies just the manifest.</p>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/deploy-download.webp" aria-label="Enlarge: The Download tab, picking metadata types to download"><img src="/sflens/assets/img/shots/deploy-download.webp" alt="The Download tab, picking metadata types to download" loading="lazy" decoding="async"></button><figcaption>The Download tab, picking metadata types to download</figcaption></figure>
+<aside class="callout tip"><p><strong>Tip:</strong> <strong>Changed since…</strong> is the quickest way to move a sandbox's recent work to another org: find the changes, download them, then deploy the .zip in the other org. Components from installed packages are left out.</p></aside>
+<h2 id="validate-and-deploy-a-zip"><a class="anchor" href="#validate-and-deploy-a-zip" aria-hidden="true" tabindex="-1">#</a>Validate and deploy a .zip</h2>
+<ol><li>Open the org you want to deploy to, then go to <strong>Deploy</strong>.</li><li>Drop the .zip on the box, or click it to choose the file.</li><li>Read the preview. It lists every component, marked <strong>new</strong> or <strong>replace existing</strong> (with who changed it last), and anything the deployment deletes, in red. It also flags problems, such as components listed in package.xml but missing from the .zip, Apex with no tests in production, or profiles that would overwrite permissions.</li><li>Pick the test level: <strong>No tests (sandbox, or no Apex)</strong>, <strong>Run local tests</strong>, <strong>Run specified tests</strong> (then list the test classes) or <strong>Run all tests</strong>. If the .zip has test classes, SF Lens suggests running just those.</li><li>Leave <strong>Validate only (no changes)</strong> ticked and click <strong>Validate</strong>. Salesforce checks everything without changing the org.</li><li>Read the result. Errors show the file and line and can be copied; failed tests open to their stack trace.</li></ol>
+<p>When the validation passes, deploy it:</p>
+<ul><li><strong>Quick deploy now</strong> deploys exactly what was validated, without running the tests again. It's offered for validations that ran tests, within 10 days.</li><li>Or untick <strong>Validate only</strong>, click <strong>Deploy</strong> and confirm.</li></ul>
+<aside class="callout careful"><p><strong>Careful:</strong> A deployment that deletes components shows them in red. Tick <strong>I understand this deletes these components</strong> before it can go on.</p></aside>
+<h2 id="document-objects"><a class="anchor" href="#document-objects" aria-hidden="true" tabindex="-1">#</a>Document objects</h2>
+<p>In <strong>Document objects</strong>, add one or more objects, then click <strong>PDF document</strong> or <strong>Excel</strong>. The document covers each object's fields (type, required, help text, description, formula and picklist values), its validation rules and what runs when a record is saved, in order. Tick <strong>How full each field is (slower)</strong> to add how many records fill in each field.</p>
+<h2 id="good-to-know"><a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Good to know</h2>
+<ul><li>Downloading needs <strong>Modify Metadata</strong>. Deploying needs <strong>Modify Metadata</strong> and <strong>Customize Application</strong>. Document objects needs only <strong>View Setup and Configuration</strong>.</li><li>Deploy starts with <strong>Validate only</strong> ticked, so the first click never changes the org. A real deploy always asks you to confirm and names the org and how many components change.</li><li>Production needs Apex tests when a deployment contains Apex. The preview shows this as an error, and the button stays off, until you pick a test level that runs tests.</li><li>A deploy keeps running in the org it started in, even if you switch tabs. Very long deployments can be followed in Setup → Deployment Status.</li><li>For folder-based types such as reports, list items as <code>Folder/Name</code>; <code>*</code> isn't supported there.</li></ul>
+<h2 id="related"><a class="anchor" href="#related" aria-hidden="true" tabindex="-1">#</a>Related</h2>
+<ul><li><a href="/sflens/docs/metadata-search.html">Metadata Search</a></li><li><a href="/sflens/docs/org-compare.html">Org Compare</a></li><li><a href="/sflens/docs/field-creator.html">Field Creator</a></li><li><a href="/sflens/docs/component-studio.html">Component Studio</a></li><li><a href="/sflens/docs/apex-console.html">Apex Console</a></li></ul>
+      <nav class="docs-pager" aria-label="Previous and next"><a class="prev" href="/sflens/docs/metadata-search.html"><span>Previous</span>Metadata Search</a><a class="next" href="/sflens/docs/field-creator.html"><span>Next</span>Field Creator</a></nav>
+    </article>
+    <aside class="docs-toc" aria-label="On this page"><p>On this page</p><a href="#open-it">Open it</a><a href="#download-metadata">Download metadata</a><a href="#validate-and-deploy-a-zip">Validate and deploy a .zip</a><a href="#document-objects">Document objects</a><a href="#good-to-know">Good to know</a><a href="#related">Related</a></aside>
+  </div>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.60.0</span></div>
+    <nav aria-label="Footer">
+      <a href="/sflens/docs/">Docs</a>
+      <a href="/sflens/install.html">Install</a>
+      <a href="/sflens/whats-new.html">What's new</a>
+      <a href="/sflens/privacy.html">Privacy</a>
+      <a href="/sflens/faq.html">FAQ</a>
+      <a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <p class="footer-note">SF Lens is an independent tool. It isn’t made by or affiliated with Salesforce. Salesforce is a trademark of Salesforce, Inc.</p>
+  </div>
+</footer>
+<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
+<script src="/sflens/assets/js/site.js?v=2.60.0" defer></script>
+</body>
+</html>

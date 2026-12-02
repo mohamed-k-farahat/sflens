@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Code Review · SF Lens</title>
+<meta name="description" content="Check your org's Apex classes and triggers for bad practices and retiring automation, with a score and a fix for each finding.">
+<link rel="canonical" href="https://mohamed-k-farahat.github.io/sflens/docs/code-review.html">
+<meta property="og:title" content="Code Review · SF Lens">
+<meta property="og:description" content="Check your org's Apex classes and triggers for bad practices and retiring automation, with a score and a fix for each finding.">
+<meta property="og:image" content="https://mohamed-k-farahat.github.io/sflens/assets/img/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5650e8">
+<link rel="icon" href="/sflens/assets/img/icon32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/sflens/assets/img/icon128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.60.0">
+<script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+</head>
+<body class="page-docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/sflens/" aria-label="SF Lens home"><img src="/sflens/assets/img/icon48.png" alt="" width="28" height="28"><span>SF Lens</span></a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/" aria-current="page">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+      <a class="btn btn-solid btn-sm" href="/sflens/install.html">Get SF Lens</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
+    <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+  </nav>
+</header>
+<main id="main">
+<div class="docs">
+    <button class="docs-nav-toggle" type="button" aria-expanded="false">All docs</button>
+    <nav class="docs-nav" aria-label="Documentation">
+    <div class="docs-search"><input type="search" placeholder="Search the docs" aria-label="Search the docs" autocomplete="off"><div class="docs-results" hidden></div></div>
+    <div class="docs-group"><p class="docs-group-name">Getting started</p><a href="/sflens/docs/">SF Lens documentation</a><a href="/sflens/docs/the-panel.html">The panel</a></div><div class="docs-group"><p class="docs-group-name">Records &amp; data</p><a href="/sflens/docs/record-inspector.html">Record Inspector</a><a href="/sflens/docs/soql-studio.html">SOQL Studio</a><a href="/sflens/docs/data-loader.html">Data Loader</a></div><div class="docs-group"><p class="docs-group-name">Automation</p><a href="/sflens/docs/automation.html">Automation</a><a href="/sflens/docs/flows.html">Flows</a><a href="/sflens/docs/event-monitor.html">Event Monitor</a></div><div class="docs-group"><p class="docs-group-name">Code &amp; debugging</p><a href="/sflens/docs/debug-logs.html">Debug Logs</a><a href="/sflens/docs/apex-console.html">Apex Console</a><a href="/sflens/docs/component-studio.html">Component Studio</a><a href="/sflens/docs/rest-explorer.html">REST Explorer</a><a href="/sflens/docs/code-review.html" aria-current="page">Code Review</a></div><div class="docs-group"><p class="docs-group-name">Setup &amp; metadata</p><a href="/sflens/docs/metadata-search.html">Metadata Search</a><a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a><a href="/sflens/docs/field-creator.html">Field Creator</a><a href="/sflens/docs/formula-helper.html">Formula Helper</a><a href="/sflens/docs/where-used.html">Where Used</a><a href="/sflens/docs/org-compare.html">Org Compare</a></div><div class="docs-group"><p class="docs-group-name">Users &amp; security</p><a href="/sflens/docs/users.html">Users</a><a href="/sflens/docs/access-debugger.html">Access Debugger</a></div><div class="docs-group"><p class="docs-group-name">Org</p><a href="/sflens/docs/org-health.html">Org Health</a></div><div class="docs-group"><p class="docs-group-name">More</p><a href="/sflens/docs/ai-assistant.html">AI assistant</a><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a><a href="/sflens/docs/settings.html">Settings</a><a href="/sflens/docs/shortcuts.html">Shortcuts and the command palette</a><a href="/sflens/docs/permissions-needed.html">Who can use what</a></div>
+  </nav>
+    <article class="docs-body">
+      <p class="docs-crumb">Code &amp; debugging</p>
+      <h1>Code Review</h1>
+      <p class="docs-lede">Check your org's Apex classes and triggers for bad practices and retiring automation, with a score and a fix for each finding.</p>
+      <p>Code Review reads your org's own Apex classes and triggers and points out code that will break at scale or cause trouble later: queries and saves inside loops, SOQL injection, missing sharing, hardcoded IDs and more. It also flags automation Salesforce is retiring and classes nothing seems to use. Each finding comes with the fix, and the whole org gets a score out of 100.</p>
+<h2 id="open-it"><a class="anchor" href="#open-it" aria-hidden="true" tabindex="-1">#</a>Open it</h2>
+<ul><li>In the sidebar, open <strong>Code &amp; debugging</strong> and click <strong>Code Review</strong>.</li><li>Press <kbd>Ctrl</kbd>+<kbd>K</kbd> and type &quot;code review&quot;.</li></ul>
+<h2 id="review-your-code"><a class="anchor" href="#review-your-code" aria-hidden="true" tabindex="-1">#</a>Review your code</h2>
+<ol><li>Click <strong>Review code</strong>. SF Lens reads your Apex classes and triggers and checks them in the browser. Nothing in the org changes.</li><li>Read the tiles at the top: <strong>Health score</strong> (out of 100), <strong>High</strong> (fix first), <strong>Medium</strong> (worth fixing) and <strong>Scanned</strong> (how many classes and triggers were read).</li><li>Open a finding. Each group shows its severity, what to do about it and the classes or triggers it found, with the line and the code involved.</li><li>Click a class or trigger name to read its code. If a group has many items, click <strong>Show … more</strong>.</li></ol>
+<p>High findings open on their own; medium and low ones are folded.</p>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/code-review.webp" aria-label="Enlarge: Code Review results: a health score of 78, with SOQL queries and DML inside loops"><img src="/sflens/assets/img/shots/code-review.webp" alt="Code Review results: a health score of 78, with SOQL queries and DML inside loops" loading="lazy" decoding="async"></button><figcaption>Code Review results: a health score of 78, with SOQL queries and DML inside loops</figcaption></figure>
+<h2 id="what-it-checks"><a class="anchor" href="#what-it-checks" aria-hidden="true" tabindex="-1">#</a>What it checks</h2>
+<div class="table-wrap"><table><thead><tr><th>Finding</th><th>Severity</th><th>The fix it suggests</th></tr></thead><tbody><tr><td>SOQL query inside a loop</td><td>High</td><td>Query once before the loop, using a Set of Ids and a Map</td></tr><tr><td>DML inside a loop</td><td>High</td><td>Collect records in a List and save it once after the loop</td></tr><tr><td>Possible SOQL injection</td><td>High</td><td>Use bind variables or <code>String.escapeSingleQuotes()</code></td></tr><tr><td>Hardcoded record ID</td><td>Medium</td><td>Look the record up by name, or use Custom Metadata or Custom Labels</td></tr><tr><td>No sharing keyword</td><td>Medium</td><td>Declare <code>with sharing</code> or <code>inherited sharing</code></td></tr><tr><td>Empty catch block</td><td>Medium</td><td>Log the error or rethrow it</td></tr><tr><td>Test uses SeeAllData=true</td><td>Medium</td><td>Create test data inside the test</td></tr><tr><td>Business logic inside a trigger</td><td>Medium</td><td>Keep triggers thin and call a handler class</td></tr><tr><td>Several triggers on one object</td><td>Medium</td><td>Use one trigger per object</td></tr><tr><td>Active Process Builder</td><td>Medium</td><td>Use Setup → Migrate to Flow</td></tr><tr><td>Test without assertions</td><td>Low</td><td>Add <code>System.assert</code> or <code>Assert.areEqual</code></td></tr><tr><td>Old API version</td><td>Low</td><td>Update the API version, then retest</td></tr><tr><td>&quot;without sharing&quot; class</td><td>Low</td><td>Make sure bypassing record access is intended</td></tr><tr><td>Active workflow rules</td><td>Low</td><td>Migrate them to flows</td></tr><tr><td>Apex classes nothing seems to use</td><td>Low</td><td>Check, then delete them</td></tr></tbody></table></div>
+<h2 id="how-the-score-works"><a class="anchor" href="#how-the-score-works" aria-hidden="true" tabindex="-1">#</a>How the score works</h2>
+<p>The score starts at 100. Each high finding takes off 4 points, each medium 2, and each low half a point. Fix the high findings first: they move the score most and are the ones most likely to hit governor limits.</p>
+<h2 id="good-to-know"><a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Good to know</h2>
+<ul><li>Code Review needs <strong>View Setup and Configuration</strong>.</li><li>It reviews your own code only. Classes from installed packages are left out.</li><li>The checks read the code itself, so treat each finding as a pointer, not a verdict. &quot;Apex classes nothing seems to use&quot; means no metadata references the class and it isn't a test or an entry point; check before you delete.</li><li>If Salesforce refuses to share part of what SF Lens needs, the results say what couldn't be checked and why.</li><li>For flow problems, use the Health view in <a href="/sflens/docs/flows.html">Flows</a>. Users who don't log in and who has Modify All Data are in Org Health → Access review.</li></ul>
+<h2 id="related"><a class="anchor" href="#related" aria-hidden="true" tabindex="-1">#</a>Related</h2>
+<ul><li><a href="/sflens/docs/debug-logs.html">Debug Logs</a></li><li><a href="/sflens/docs/apex-console.html">Apex Console</a></li><li><a href="/sflens/docs/flows.html">Flows</a></li><li><a href="/sflens/docs/metadata-search.html">Metadata Search</a></li><li><a href="/sflens/docs/where-used.html">Where Used</a></li></ul>
+      <nav class="docs-pager" aria-label="Previous and next"><a class="prev" href="/sflens/docs/rest-explorer.html"><span>Previous</span>REST Explorer</a><a class="next" href="/sflens/docs/metadata-search.html"><span>Next</span>Metadata Search</a></nav>
+    </article>
+    <aside class="docs-toc" aria-label="On this page"><p>On this page</p><a href="#open-it">Open it</a><a href="#review-your-code">Review your code</a><a href="#what-it-checks">What it checks</a><a href="#how-the-score-works">How the score works</a><a href="#good-to-know">Good to know</a><a href="#related">Related</a></aside>
+  </div>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.60.0</span></div>
+    <nav aria-label="Footer">
+      <a href="/sflens/docs/">Docs</a>
+      <a href="/sflens/install.html">Install</a>
+      <a href="/sflens/whats-new.html">What's new</a>
+      <a href="/sflens/privacy.html">Privacy</a>
+      <a href="/sflens/faq.html">FAQ</a>
+      <a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <p class="footer-note">SF Lens is an independent tool. It isn’t made by or affiliated with Salesforce. Salesforce is a trademark of Salesforce, Inc.</p>
+  </div>
+</footer>
+<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
+<script src="/sflens/assets/js/site.js?v=2.60.0" defer></script>
+</body>
+</html>

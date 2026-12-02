@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mohamed-k-farahat.github.io/sflens/sitemap.xml

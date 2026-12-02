@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SF Lens: see what’s underneath Salesforce</title>
+<meta name="description" content="SF Lens is a free Chrome extension for Salesforce admins and developers. It sits beside every Salesforce page so you can inspect records, query data, trace automation, debug access and code, and let Claude help.">
+<link rel="canonical" href="https://mohamed-k-farahat.github.io/sflens/">
+<meta property="og:title" content="SF Lens: see what’s underneath Salesforce">
+<meta property="og:description" content="SF Lens is a free Chrome extension for Salesforce admins and developers. It sits beside every Salesforce page so you can inspect records, query data, trace automation, debug access and code, and let Claude help.">
+<meta property="og:image" content="https://mohamed-k-farahat.github.io/sflens/assets/img/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5650e8">
+<link rel="icon" href="/sflens/assets/img/icon32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/sflens/assets/img/icon128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.60.0">
+<script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+</head>
+<body class="page-home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/sflens/" aria-label="SF Lens home"><img src="/sflens/assets/img/icon48.png" alt="" width="28" height="28"><span>SF Lens</span></a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="/sflens/index.html#features" aria-current="page">Features</a><a href="/sflens/docs/">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+      <a class="btn btn-solid btn-sm" href="/sflens/install.html">Get SF Lens</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
+    <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+  </nav>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <h1>See what’s underneath Salesforce.</h1>
+      <p class="hero-lede">SF Lens is a side panel for Salesforce admins and developers. Open any record or Setup page and see its fields, automation, access and code right beside it, without leaving the page.</p>
+      <div class="hero-actions">
+        <a class="btn btn-solid" href="/sflens/install.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>Get SF Lens 2.60.0</a>
+        <a class="btn" href="/sflens/docs/">Read the docs</a>
+      </div>
+      <p class="hero-meta">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Free</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Uses your own login</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No servers, no tracking</span>
+      </p>
+    </div>
+
+    <div class="stage" aria-label="A Salesforce account page. Under the lens, the same page shows each field's API name, type, your access and the automation that runs on it." role="img">
+      <div class="stage-layer stage-top" aria-hidden="true">
+        <div class="rec-head">
+          <span class="rec-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/></svg></span>
+          <span class="rec-title"><small>Account</small><strong>Acme Global Corp</strong></span>
+          <span class="rec-btns"><span>Edit</span><span>New Case</span><span>Follow</span></span>
+        </div>
+        <div class="rec-path"><span class="done">Prospect</span><span class="done">Qualified</span><span class="on">Customer</span><span>Renewal</span></div>
+        <div class="rec-grid">
+          <div class="rec-f"><label>Account Owner</label><span><a href="#" tabindex="-1">Ada Lovelace</a></span></div>
+          <div class="rec-f"><label>Industry</label><span>Technology</span></div>
+          <div class="rec-f"><label>Annual Revenue</label><span>$48,500,000</span></div>
+          <div class="rec-f"><label>Rating</label><span>Hot</span></div>
+          <div class="rec-f"><label>Customer Priority</label><span>High</span></div>
+          <div class="rec-f"><label>Billing Country</label><span>United Kingdom</span></div>
+          <div class="rec-f"><label>Health Score</label><span>82</span></div>
+          <div class="rec-f"><label>Parent Account</label><span><a href="#" tabindex="-1">Acme Holdings</a></span></div>
+        </div>
+        <div class="rec-related">
+          <div class="rec-card"><b>Contacts (12)</b><i>Grace Hopper, Alan Turing…</i></div>
+          <div class="rec-card"><b>Opportunities (5)</b><i>Renewal FY27 · $1.2M</i></div>
+        </div>
+        <div class="rec-auto"><b>Last modified</b> by Ada Lovelace, today at 09:41</div>
+      </div>
+
+      <div class="stage-layer stage-under" aria-hidden="true">
+        <div class="rec-head">
+          <span class="rec-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/></svg></span>
+          <span class="rec-title"><small style="font-family:var(--mono);color:#9b98e8">Account · 001Hs00002xKq9AIAS</small><strong style="color:#fff">Acme Global Corp</strong></span>
+          <span class="rec-btns"><span>3 flows</span><span>1 trigger</span><span>2 rules</span></span>
+        </div>
+        <div class="rec-path"><span>Prospect</span><span>Qualified</span><span class="on">Stage__c</span><span>Renewal</span></div>
+        <div class="rec-grid">
+          <div class="rec-f"><label>OwnerId</label><span>Lookup(User) <i class="tag tag-rw">edit</i></span></div>
+          <div class="rec-f"><label>Industry</label><span>Picklist <i class="tag tag-rw">edit</i></span></div>
+          <div class="rec-f"><label>AnnualRevenue</label><span>Currency(18,0) <i class="tag tag-ro">read only</i></span></div>
+          <div class="rec-f"><label>Rating</label><span>Picklist <i class="tag tag-flow">set by flow</i></span></div>
+          <div class="rec-f"><label>CustomerPriority__c</label><span>Picklist <i class="tag tag-rw">edit</i></span></div>
+          <div class="rec-f"><label>BillingCountry</label><span>Text(80) <i class="tag tag-type">address</i></span></div>
+          <div class="rec-f"><label>Health_Score__c</label><span>Formula(Number) <i class="tag tag-ro">read only</i></span></div>
+          <div class="rec-f"><label>ParentId</label><span>Lookup(Account) <i class="tag tag-rw">edit</i></span></div>
+        </div>
+        <div class="rec-related">
+          <div class="rec-card"><b>Contacts</b><i>Contact.AccountId · 12 rows</i></div>
+          <div class="rec-card"><b>Opportunities</b><i>Opportunity.AccountId · 5 rows</i></div>
+        </div>
+        <div class="rec-auto"><span class="tag tag-flow">Account_Set_Rating</span><span class="tag tag-flow">Before save</span><span class="tag tag-type">AccountTrigger</span><span class="tag tag-ro">Require_Billing_Country</span></div>
+      </div>
+      <div class="stage-ring" aria-hidden="true"></div>
+      <span class="stage-hint" aria-hidden="true">Move the lens</span>
+    </div>
+  </div>
+</section>
+
+<nav class="tools-strip" aria-label="Tools">
+  <div class="wrap">
+    <a href="/sflens/docs/record-inspector.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3.2"/></svg>Record Inspector</a>
+    <a href="/sflens/docs/soql-studio.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"/></svg>SOQL Studio</a>
+    <a href="/sflens/docs/automation.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>Automation</a>
+    <a href="/sflens/docs/access-debugger.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>Access Debugger</a>
+    <a href="/sflens/docs/debug-logs.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>Debug Logs</a>
+    <a href="/sflens/docs/component-studio.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>Component Studio</a>
+    <a href="/sflens/docs/org-health.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>Org Health</a>
+    <a href="/sflens/docs/">and 13 more</a>
+  </div>
+</nav>
+
+<section class="section" id="features">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Twenty tools, one panel, every Salesforce page.</h2>
+      <p>SF Lens reads the page you’re on and opens the right tool for it. A record opens its fields, a flow opens its outline, a user opens their access.</p>
+    </div>
+
+    <div class="features">
+      <article class="feature">
+        <div class="feature-text">
+          <div class="feature-tools"><span>Record Inspector</span><span>SOQL Studio</span><span>Data Loader</span></div>
+          <h3>Find any record, any value, any field</h3>
+          <p>Every field on the record you’re looking at, with its API name, type and value. Edit a value in place, follow a lookup, or jump into a query that’s already written for you.</p>
+          <ul>
+            <li>SOQL with suggestions for fields, relationships and the values your org really has</li>
+            <li>Filter, sort and export results to Excel or CSV</li>
+            <li>Import from Excel with a dry run that saves nothing</li>
+          </ul>
+          <a class="more" href="/sflens/docs/soql-studio.html">How SOQL Studio works</a>
+        </div>
+        <div class="feature-media">
+          <div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>SOQL Studio</span></div><video class="loop" autoplay muted loop playsinline preload="metadata" poster="/sflens/assets/video/soql-values.jpg" aria-label="SOQL Studio offering the values the org really has while a WHERE clause is typed, then running the query"><source src="/sflens/assets/video/soql-values.mp4" type="video/mp4"></video></div>
+        </div>
+      </article>
+
+      <article class="feature">
+        <div class="feature-text">
+          <div class="feature-tools"><span>Automation</span><span>Flows</span><span>Event Monitor</span></div>
+          <h3>Know what runs when a record saves</h3>
+          <p>Validation rules, flows, triggers, workflow and assignment rules for any object, in the order Salesforce runs them. When a save fails, SF Lens points to the rule that stopped it and quotes its condition.</p>
+          <ul>
+            <li>Flows drawn like Flow Builder, with versions and their differences</li>
+            <li>Flows on other objects that change this one</li>
+            <li>Platform events and Change Data Capture, live</li>
+          </ul>
+          <a class="more" href="/sflens/docs/automation.html">How Automation works</a>
+        </div>
+        <div class="feature-media">
+          <div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Automation</span></div><img src="/sflens/assets/img/shots/feat-automation.webp" alt="The Automation tool listing an object's validation rules, flows and triggers in the order they run" loading="lazy"></div>
+        </div>
+      </article>
+
+      <article class="feature">
+        <div class="feature-text">
+          <div class="feature-tools"><span>Access Debugger</span><span>Users</span></div>
+          <h3>Answer “why can’t they see it?” in a minute</h3>
+          <p>Pick a user and a record or field, and SF Lens explains the exact profile, permission set, sharing rule or role that decides it. Then compare permission sets side by side and fix them in one place.</p>
+          <ul>
+            <li>Fields, objects, system permissions, apps, tabs and Apex in one grid</li>
+            <li>Who has a permission, an object or an app, with how they got it</li>
+            <li>Every change you make is logged and can be undone</li>
+          </ul>
+          <a class="more" href="/sflens/docs/access-debugger.html">How Access Debugger works</a>
+        </div>
+        <div class="feature-media">
+          <div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Access Debugger · Permissions</span></div><video class="loop" autoplay muted loop playsinline preload="metadata" poster="/sflens/assets/video/access-why.jpg" aria-label="Access Debugger checking why Grace Hopper can’t see an account, step by step"><source src="/sflens/assets/video/access-why.mp4" type="video/mp4"></video></div>
+        </div>
+      </article>
+
+      <article class="feature">
+        <div class="feature-text">
+          <div class="feature-tools"><span>Debug Logs</span><span>Apex Console</span><span>Component Studio</span><span>REST Explorer</span></div>
+          <h3>Debug code without leaving the page</h3>
+          <p>Turn on logging in one click, then read each log as limits, errors, slow queries and a performance timeline. Run Apex with a dry run first, and build Lightning components and Visualforce pages with hover help for every field.</p>
+          <ul>
+            <li>Queries in loops and slow queries, found for you</li>
+            <li>Tests with coverage; start batch and queueable jobs without code</li>
+            <li>Preview a component on the real record page, then place it</li>
+          </ul>
+          <a class="more" href="/sflens/docs/debug-logs.html">How Debug Logs work</a>
+        </div>
+        <div class="feature-media">
+          <div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Component Studio</span></div><img src="/sflens/assets/img/shots/feat-component-studio.webp" alt="Component Studio showing a Visualforce page with hover help on a field inside a loop" loading="lazy"></div>
+        </div>
+      </article>
+
+      <article class="feature">
+        <div class="feature-text">
+          <div class="feature-tools"><span>Metadata Search</span><span>Deploy &amp; Download</span><span>Field Creator</span><span>Where Used</span><span>Org Compare</span></div>
+          <h3>Change setup with a safety net</h3>
+          <p>Find any class, flow, field or page by name. See where a field is used before you change it. Create fields in bulk, compare two orgs, and deploy with a validation first and a backup kept every time.</p>
+          <ul>
+            <li>Create many custom fields at once, pasted from a spreadsheet</li>
+            <li>What depends on a field, with a risk summary and a finder for unused fields</li>
+            <li>Deploys start as validate-only, and Apex in production asks which tests to run</li>
+          </ul>
+          <a class="more" href="/sflens/docs/where-used.html">How Where Used works</a>
+        </div>
+        <div class="feature-media">
+          <div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Where Used</span></div><img src="/sflens/assets/img/shots/feat-where-used.webp" alt="Where Used listing the flows, Apex classes and layouts that use a field" loading="lazy"></div>
+        </div>
+      </article>
+
+      <article class="feature">
+        <div class="feature-text">
+          <div class="feature-tools"><span>Org Health</span><span>Code Review</span></div>
+          <h3>Keep an eye on the whole org</h3>
+          <p>Limits, jobs, storage, security and licence checks in one view, each finding with a fix, and a warning on the toolbar icon when a limit passes 90%. Code Review reads your Apex in the browser and lists what to fix first.</p>
+          <ul>
+            <li>Limits checked every 15 minutes</li>
+            <li>Who has powerful permissions, and who doesn’t log in</li>
+            <li>What changed in the org in the last 7 or 30 days</li>
+          </ul>
+          <a class="more" href="/sflens/docs/org-health.html">How Org Health works</a>
+        </div>
+        <div class="feature-media">
+          <div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Org Health</span></div><img src="/sflens/assets/img/shots/feat-org-health.webp" alt="Org Health showing API usage, storage and limits with bars" loading="lazy"></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="band">
+      <div>
+        <h2>Your org stays yours.</h2>
+        <p>SF Lens has no servers. It talks to Salesforce with the login you already have, and to nothing else unless you turn on the AI assistant.</p>
+        <p style="font-size:16px"><a href="/sflens/privacy.html">Read the privacy policy</a></p>
+      </div>
+      <dl>
+        <div><dt>Your access, nothing more</dt><dd>SF Lens can only see and do what your Salesforce user can.</dd></div>
+        <div><dt>Every change asks first</dt><dd>Saves, deploys and Apex show you what will change. In production you confirm again.</dd></div>
+        <div><dt>Undo is built in</dt><dd>Access changes are logged with one-click undo. Deploys keep a backup.</dd></div>
+        <div><dt>AI is optional</dt><dd>Off until you turn it on. Keys stay in your browser, and you review every request.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="claude" style="padding-top:clamp(24px,4vw,48px)">
+  <div class="wrap claude-row">
+    <div class="feature-text">
+      <div class="feature-tools"><span>Claude connector</span><span>AI assistant</span></div>
+      <h3 style="font-size:clamp(30px,3.6vw,44px);font-weight:800;letter-spacing:-0.03em">Ask Claude about your org. Approve what it changes.</h3>
+      <p>Connect Claude (the desktop app or Claude Code) to SF Lens and ask in plain words: why a save failed, who can edit a field, what a flow does. Claude reads through SF Lens with your access. Anything that changes the org opens an approval window first, showing each change as it is now and as it will be.</p>
+      <ul>
+        <li>Over 40 tools: queries, records, automation, access, code, debug logs</li>
+        <li>Nothing changes until you click Approve; a declined change stays declined</li>
+        <li>Built-in AI assistant too, with Claude, ChatGPT, Gemini, Groq or a free provider</li>
+      </ul>
+      <a class="more" href="/sflens/docs/claude-connector.html">Connect SF Lens to Claude</a>
+    </div>
+    <div class="chat" aria-label="An example conversation with Claude using SF Lens">
+      <div class="chat-me">Why can’t Grace edit the Rating on Acme Global Corp?</div>
+      <div class="chat-tool"><b>check_user_access</b> Grace Hopper · Account.Rating</div>
+      <div class="chat-ai"><p>Grace can read Rating but not edit it: her profile <strong>Support User</strong> gives Read only, and none of her 3 permission sets give Edit. I can give Edit through the <strong>Account Editors</strong> permission set.</p></div>
+      <div class="approve">
+        <div class="approve-head">Approve this change? <em>Sandbox</em></div>
+        <table>
+          <tr><td>Account.Rating · Account Editors</td><td><del>Read</del> → <ins>Read, Edit</ins></td></tr>
+        </table>
+        <div class="approve-btns"><span>Decline</span><span>Approve</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="install" style="padding-top:clamp(24px,4vw,48px)">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Ready in two minutes.</h2>
+      <p>SF Lens installs from a download while it’s being tested. A Chrome Web Store listing comes later.</p>
+    </div>
+    <ol class="steps">
+      <li><h3>Download and unzip</h3><p>Get the latest SF Lens zip and unzip it into a folder you’ll keep, like Documents\SF Lens.</p></li>
+      <li><h3>Load it in Chrome</h3><p>Open <code>chrome://extensions</code>, turn on Developer mode, click Load unpacked and pick the folder.</p></li>
+      <li><h3>Open Salesforce</h3><p>Click the slim tab on the right edge of any Salesforce page, or press <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>L</kbd>.</p></li>
+    </ol>
+    <p style="margin-top:22px"><a class="more" href="/sflens/install.html" style="font-weight:600;text-decoration:none">The full install guide, with pictures</a></p>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Stop clicking through Setup.</h2>
+  <p>Free, for admins and developers, on Chrome and Edge. Works in sandboxes and production.</p>
+  <div class="hero-actions">
+    <a class="btn btn-solid" href="/sflens/install.html">Get SF Lens 2.60.0</a>
+    <a class="btn" href="/sflens/whats-new.html">See what’s new</a>
+  </div>
+</section>
+
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.60.0</span></div>
+    <nav aria-label="Footer">
+      <a href="/sflens/docs/">Docs</a>
+      <a href="/sflens/install.html">Install</a>
+      <a href="/sflens/whats-new.html">What's new</a>
+      <a href="/sflens/privacy.html">Privacy</a>
+      <a href="/sflens/faq.html">FAQ</a>
+      <a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <p class="footer-note">SF Lens is an independent tool. It isn’t made by or affiliated with Salesforce. Salesforce is a trademark of Salesforce, Inc.</p>
+  </div>
+</footer>
+<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
+<script src="/sflens/assets/js/site.js?v=2.60.0" defer></script>
+</body>
+</html>

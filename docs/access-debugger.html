@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Access Debugger · SF Lens</title>
+<meta name="description" content="Find out why someone can or can't see or edit something, who has a permission, what a permission set gives, and change permissions safely.">
+<link rel="canonical" href="https://mohamed-k-farahat.github.io/sflens/docs/access-debugger.html">
+<meta property="og:title" content="Access Debugger · SF Lens">
+<meta property="og:description" content="Find out why someone can or can't see or edit something, who has a permission, what a permission set gives, and change permissions safely.">
+<meta property="og:image" content="https://mohamed-k-farahat.github.io/sflens/assets/img/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5650e8">
+<link rel="icon" href="/sflens/assets/img/icon32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/sflens/assets/img/icon128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.60.0">
+<script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+</head>
+<body class="page-docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/sflens/" aria-label="SF Lens home"><img src="/sflens/assets/img/icon48.png" alt="" width="28" height="28"><span>SF Lens</span></a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/" aria-current="page">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+      <a class="btn btn-solid btn-sm" href="/sflens/install.html">Get SF Lens</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
+    <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+  </nav>
+</header>
+<main id="main">
+<div class="docs">
+    <button class="docs-nav-toggle" type="button" aria-expanded="false">All docs</button>
+    <nav class="docs-nav" aria-label="Documentation">
+    <div class="docs-search"><input type="search" placeholder="Search the docs" aria-label="Search the docs" autocomplete="off"><div class="docs-results" hidden></div></div>
+    <div class="docs-group"><p class="docs-group-name">Getting started</p><a href="/sflens/docs/">SF Lens documentation</a><a href="/sflens/docs/the-panel.html">The panel</a></div><div class="docs-group"><p class="docs-group-name">Records &amp; data</p><a href="/sflens/docs/record-inspector.html">Record Inspector</a><a href="/sflens/docs/soql-studio.html">SOQL Studio</a><a href="/sflens/docs/data-loader.html">Data Loader</a></div><div class="docs-group"><p class="docs-group-name">Automation</p><a href="/sflens/docs/automation.html">Automation</a><a href="/sflens/docs/flows.html">Flows</a><a href="/sflens/docs/event-monitor.html">Event Monitor</a></div><div class="docs-group"><p class="docs-group-name">Code &amp; debugging</p><a href="/sflens/docs/debug-logs.html">Debug Logs</a><a href="/sflens/docs/apex-console.html">Apex Console</a><a href="/sflens/docs/component-studio.html">Component Studio</a><a href="/sflens/docs/rest-explorer.html">REST Explorer</a><a href="/sflens/docs/code-review.html">Code Review</a></div><div class="docs-group"><p class="docs-group-name">Setup &amp; metadata</p><a href="/sflens/docs/metadata-search.html">Metadata Search</a><a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a><a href="/sflens/docs/field-creator.html">Field Creator</a><a href="/sflens/docs/formula-helper.html">Formula Helper</a><a href="/sflens/docs/where-used.html">Where Used</a><a href="/sflens/docs/org-compare.html">Org Compare</a></div><div class="docs-group"><p class="docs-group-name">Users &amp; security</p><a href="/sflens/docs/users.html">Users</a><a href="/sflens/docs/access-debugger.html" aria-current="page">Access Debugger</a></div><div class="docs-group"><p class="docs-group-name">Org</p><a href="/sflens/docs/org-health.html">Org Health</a></div><div class="docs-group"><p class="docs-group-name">More</p><a href="/sflens/docs/ai-assistant.html">AI assistant</a><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a><a href="/sflens/docs/settings.html">Settings</a><a href="/sflens/docs/shortcuts.html">Shortcuts and the command palette</a><a href="/sflens/docs/permissions-needed.html">Who can use what</a></div>
+  </nav>
+    <article class="docs-body">
+      <p class="docs-crumb">Users &amp; security</p>
+      <h1>Access Debugger</h1>
+      <p class="docs-lede">Find out why someone can or can't see or edit something, who has a permission, what a permission set gives, and change permissions safely.</p>
+      <p>Access Debugger answers the access questions you get every day. Why can't this user see this account? Who can delete opportunities? What does this permission set actually give? When you need to change something, you edit permission sets and profiles side by side, review every change, and can undo it later.</p>
+<p>It has four tabs: <strong>Why</strong>, <strong>Who has it</strong>, <strong>Permission sets</strong> and <strong>Permissions</strong>. SF Lens remembers the last one you used.</p>
+<h2 id="open-it"><a class="anchor" href="#open-it" aria-hidden="true" tabindex="-1">#</a>Open it</h2>
+<p>Click <strong>Access Debugger</strong> in the sidebar under <strong>Users &amp; security</strong>, or press <kbd>Alt</kbd>+<kbd>9</kbd>. On a user's card in <a href="/sflens/docs/users.html">Users</a>, <strong>Debug access</strong> opens it with that user filled in.</p>
+<h2 id="find-out-why-someone-cant-see-or-edit-a-record"><a class="anchor" href="#find-out-why-someone-cant-see-or-edit-a-record" aria-hidden="true" tabindex="-1">#</a>Find out why someone can't see or edit a record</h2>
+<p>Use the <strong>Why</strong> tab. It checks the same steps Salesforce does, in order, and tells you which one blocks the user.</p>
+<figure class="demo"><video controls preload="none" playsinline poster="/sflens/assets/video/access-why.jpg"><source src="/sflens/assets/video/access-why.mp4" type="video/mp4"></video><figcaption>Why can't Grace see this account? Access Debugger checks each step</figcaption></figure>
+<ol><li><strong>Who?</strong> Start typing a name, username or profile and pick the user.</li><li><strong>Which record or object?</strong> Paste a record ID, or click <strong>This page</strong> to use the record you have open. The object fills in from the ID. You can also give only an object.</li><li><strong>Which field?</strong> Optional. Leave it blank to check every field on the object.</li><li>Click <strong>Check access</strong>.</li></ol>
+<p>The verdict at the top says <strong>Full access</strong>, <strong>Read only</strong>, <strong>Blocked by object permissions</strong>, <strong>Blocked by record sharing</strong>, <strong>Blocked by field security</strong> or <strong>User is inactive</strong>, and <strong>How to fix</strong> says what to change. Below it, each step shows whether it passed:</p>
+<div class="table-wrap"><table><thead><tr><th>Step</th><th>What it checks</th></tr></thead><tbody><tr><td>1 · User account</td><td>Whether the user is active and can log in</td></tr><tr><td>2 · Object permissions</td><td>Read, Create, Edit and Delete on the object</td></tr><tr><td>3 · Record sharing</td><td>The org-wide default and the user's access to this record (needs a record ID)</td></tr><tr><td>4 · Field security</td><td>Whether they can read or edit the field, and which permission sets grant it</td></tr></tbody></table></div>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/why.webp" aria-label="Enlarge: Grace Hopper is blocked by record sharing. Each step shows what passed and what didn't"><img src="/sflens/assets/img/shots/why.webp" alt="Grace Hopper is blocked by record sharing. Each step shows what passed and what didn't" loading="lazy" decoding="async"></button><figcaption>Grace Hopper is blocked by record sharing. Each step shows what passed and what didn't</figcaption></figure>
+<p><strong>Copy</strong> puts the result on your clipboard as Markdown for a ticket. If the AI assistant is on, <strong>Explain</strong> puts it in plain words. To see why one person can and another can't, tick <strong>Compare with another user</strong>: SF Lens checks both and shows <strong>What's different</strong>.</p>
+<aside class="callout careful"><p><strong>Careful:</strong> If Salesforce refuses part of what SF Lens needs, a warning appears above the verdict, and the answer may say &quot;blocked&quot; when the user does have access. Fix what the warning lists, then check again.</p></aside>
+<h2 id="see-who-has-a-permission"><a class="anchor" href="#see-who-has-a-permission" aria-hidden="true" tabindex="-1">#</a>See who has a permission</h2>
+<p>The <strong>Who has it</strong> tab lists every user who has something, and where it comes from.</p>
+<ol><li>Pick <strong>System permission</strong> (such as Modify All Data), <strong>Object</strong> (with a level such as Delete), <strong>Field</strong> (Read or Edit), or <strong>Apps &amp; more</strong> (an app, tab, Apex class, Visualforce page, custom permission, flow or connected app).</li><li>Type the name and pick it from the list.</li><li>Click <strong>Find who has it</strong>.</li></ol>
+<p>You see how many users have it and how many are active. <strong>Where it comes from</strong> lists the profiles, permission sets and groups that give it, most users first. Click one to show only those users.</p>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/who-has.webp" aria-label="Enlarge: Three users have Modify All Data, and where each one gets it"><img src="/sflens/assets/img/shots/who-has.webp" alt="Three users have Modify All Data, and where each one gets it" loading="lazy" decoding="async"></button><figcaption>Three users have Modify All Data, and where each one gets it</figcaption></figure>
+<p>Tick <strong>Active users only</strong>, filter the table, or click <strong>Excel</strong> for the full list.</p>
+<aside class="callout tip"><p><strong>Tip:</strong> Apex classes count everyone with Author Apex, and Visualforce pages everyone with Customize Application, because those permissions open every class or page.</p></aside>
+<h2 id="understand-a-permission-set"><a class="anchor" href="#understand-a-permission-set" aria-hidden="true" tabindex="-1">#</a>Understand a permission set</h2>
+<p>In the <strong>Permission sets</strong> tab, search for a permission set, permission set group or profile. SF Lens explains what it gives in plain words: powerful permissions first, objects by how much they allow, field access per object, Apex classes, pages, custom permissions and apps, and how many active users have it, directly and through groups. Click an object to see and change its fields.</p>
+<p><strong>Open in Permissions</strong> opens it in the Permissions tab. For a profile, <strong>Next to System Administrator</strong> shows its system permissions next to the admin profile's, only where they differ.</p>
+<p>Under <strong>What would someone gain from it?</strong>, pick a user. SF Lens lists only what they don't have yet, and <strong>Give it to</strong> assigns it, with any permission set licence it needs first.</p>
+<h3 id="check-for-risky-access"><a class="anchor" href="#check-for-risky-access" aria-hidden="true" tabindex="-1">#</a>Check for risky access</h3>
+<p><strong>Risky access</strong> shows, for Modify All Data, View All Data, Manage Users, Author Apex and other powerful permissions, how many active users have each one: through their profile, or from a permission set or group. A separate section lists <strong>Profiles that aren't admin profiles but give high-level permissions</strong>.</p>
+<ul><li><strong>Turn off</strong> (a profile) and <strong>Turn off in it</strong> (a permission set) open the Permissions tab with the permission already unticked, for you to review.</li><li><strong>Take away</strong> removes the permission set or group from the users listed, one undoable change each.</li><li><strong>Excel</strong> exports the report.</li></ul>
+<h2 id="change-permissions-side-by-side"><a class="anchor" href="#change-permissions-side-by-side" aria-hidden="true" tabindex="-1">#</a>Change permissions side by side</h2>
+<p>The <strong>Permissions</strong> tab puts up to 6 permission sets, profiles or permission set groups next to each other.</p>
+<ol><li>Type in <strong>Add a permission set, profile or group</strong> and pick one. Add the others the same way.</li><li>Choose a view: <strong>Fields</strong>, <strong>Objects</strong>, <strong>System</strong> or <strong>Access</strong>. For Fields, also pick the object.</li><li>Click <strong>Show</strong>.</li></ol>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/permissions.webp" aria-label="Enlarge: Two permission sets and a profile side by side, field by field"><img src="/sflens/assets/img/shots/permissions.webp" alt="Two permission sets and a profile side by side, field by field" loading="lazy" decoding="async"></button><figcaption>Two permission sets and a profile side by side, field by field</figcaption></figure>
+<p>Each column shows its name, its kind and how many active users it reaches.</p>
+<div class="table-wrap"><table><thead><tr><th>View</th><th>What you change</th></tr></thead><tbody><tr><td>Fields</td><td>Each field's access: None, Read or Edit. <strong>All shown</strong> sets every field in a column at once</td></tr><tr><td>Objects</td><td>Each object's access in words, from No access to Modify all. Click a cell for a menu of levels</td></tr><tr><td>System</td><td>Powerful permissions first, as on and off switches, with what each allows</td></tr><tr><td>Access</td><td>Apps, tabs, Apex classes, Visualforce pages, custom permissions, flows, connected apps, custom settings and custom metadata types</td></tr></tbody></table></div>
+<p>In Objects, turning a level on adds what it needs (Delete brings Edit and Read), and turning Read off takes everything. In Access, tabs are Hidden, Available or Visible; record types show here but change in Setup.</p>
+<p>To narrow the table, use the filter box, <strong>Custom only</strong>, <strong>Only where they differ</strong>, <strong>Show all</strong> (adds rows nobody has yet) and <strong>Changed</strong>. Required and system fields aren't listed, because their access can't change.</p>
+<aside class="callout careful"><p><strong>Note that</strong> permission set groups are read only. A group gives what its permission sets give, minus its muting set, so change the sets instead.</p></aside>
+<p><strong>Make it match…</strong> under a column copies another column onto it, for the rows shown. Filters count, so you can match only custom fields, or only where they differ. <strong>Excel</strong> exports the table as shown, including unsaved changes.</p>
+<h3 id="review-and-save"><a class="anchor" href="#review-and-save" aria-hidden="true" tabindex="-1">#</a>Review and save</h3>
+<p>A bar counts your changes as you go. <strong>Discard</strong> drops them.</p>
+<ol><li>Click <strong>Review and save</strong>.</li><li>Read the list: each change and how many users it reaches.</li><li>Confirm. In production, more than 10 changes ask you to type the org's name.</li></ol>
+<p>Salesforce checks each change. Any it refuses come back with the reason, and the rest are saved. <strong>Undo</strong> right after saving puts everything back. <strong>Read again</strong> reloads from Salesforce, and asks first if you have unsaved changes.</p>
+<h2 id="undo-an-access-change-later"><a class="anchor" href="#undo-an-access-change-later" aria-hidden="true" tabindex="-1">#</a>Undo an access change later</h2>
+<p>Saves from Permissions, <strong>Give it to</strong> and <strong>Take away</strong> all go in <strong>Users → Change log</strong>, with who made them and what Salesforce answered. Click <strong>Undo</strong> there to put a change back exactly as it was.</p>
+<h2 id="good-to-know"><a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Good to know</h2>
+<ul><li>Access Debugger needs <strong>View Setup and Configuration</strong>. Saving changes also needs the Salesforce permissions to edit permission sets and profiles. Salesforce refuses anything you can't change, and SF Lens lists it.</li><li>Changes ask first. In production, a red warning shows, and more than 10 changes need the org's name typed.</li><li>When Salesforce won't let SF Lens read part of an answer, SF Lens says so and why, instead of showing &quot;none&quot;.</li></ul>
+<h2 id="related"><a class="anchor" href="#related" aria-hidden="true" tabindex="-1">#</a>Related</h2>
+<ul><li><a href="/sflens/docs/users.html">Users</a></li><li><a href="/sflens/docs/org-health.html">Org Health</a></li><li><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a></li><li><a href="/sflens/docs/permissions-needed.html">Who can use what</a></li></ul>
+      <nav class="docs-pager" aria-label="Previous and next"><a class="prev" href="/sflens/docs/users.html"><span>Previous</span>Users</a><a class="next" href="/sflens/docs/org-health.html"><span>Next</span>Org Health</a></nav>
+    </article>
+    <aside class="docs-toc" aria-label="On this page"><p>On this page</p><a href="#open-it">Open it</a><a href="#find-out-why-someone-cant-see-or-edit-a-record">Find out why someone can't see or edit a record</a><a href="#see-who-has-a-permission">See who has a permission</a><a href="#understand-a-permission-set">Understand a permission set</a><a href="#change-permissions-side-by-side">Change permissions side by side</a><a href="#undo-an-access-change-later">Undo an access change later</a><a href="#good-to-know">Good to know</a><a href="#related">Related</a></aside>
+  </div>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.60.0</span></div>
+    <nav aria-label="Footer">
+      <a href="/sflens/docs/">Docs</a>
+      <a href="/sflens/install.html">Install</a>
+      <a href="/sflens/whats-new.html">What's new</a>
+      <a href="/sflens/privacy.html">Privacy</a>
+      <a href="/sflens/faq.html">FAQ</a>
+      <a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <p class="footer-note">SF Lens is an independent tool. It isn’t made by or affiliated with Salesforce. Salesforce is a trademark of Salesforce, Inc.</p>
+  </div>
+</footer>
+<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
+<script src="/sflens/assets/js/site.js?v=2.60.0" defer></script>
+</body>
+</html>

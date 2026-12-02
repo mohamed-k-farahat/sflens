@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Questions · SF Lens</title>
+<meta name="description" content="Answers about SF Lens: cost, safety, privacy, production orgs, permissions, AI and Claude.">
+<link rel="canonical" href="https://mohamed-k-farahat.github.io/sflens/faq.html">
+<meta property="og:title" content="Questions · SF Lens">
+<meta property="og:description" content="Answers about SF Lens: cost, safety, privacy, production orgs, permissions, AI and Claude.">
+<meta property="og:image" content="https://mohamed-k-farahat.github.io/sflens/assets/img/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5650e8">
+<link rel="icon" href="/sflens/assets/img/icon32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/sflens/assets/img/icon128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.60.0">
+<script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/sflens/" aria-label="SF Lens home"><img src="/sflens/assets/img/icon48.png" alt="" width="28" height="28"><span>SF Lens</span></a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+      <a class="btn btn-solid btn-sm" href="/sflens/install.html">Get SF Lens</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
+    <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+  </nav>
+</header>
+<main id="main">
+<div class="page-head narrow">
+  <h1>Questions</h1>
+  <p>The things people ask before and after installing SF Lens.</p>
+</div>
+
+<div class="narrow faq" style="padding-bottom:80px">
+  <details open>
+    <summary>Is SF Lens free?</summary>
+    <div><p>Yes. There’s no account, no trial and no paid plan. The optional AI assistant can use free providers; Claude needs your own Anthropic key.</p></div>
+  </details>
+  <details>
+    <summary>Does it need anything installed in Salesforce?</summary>
+    <div><p>No. SF Lens is a browser extension that uses the Salesforce login you already have in Chrome. There’s no managed package, connected app or admin setup. Orgs that use API Access Control can connect with OAuth from Settings.</p></div>
+  </details>
+  <details>
+    <summary>Can it see or do more than I can?</summary>
+    <div><p>No. SF Lens acts as you, with your profile and permission sets. If you can’t read a field in Salesforce, SF Lens can’t either, and tools you don’t have the permission for show a grey dot. <a href="/sflens/docs/permissions-needed.html">See who can use what</a>.</p></div>
+  </details>
+  <details>
+    <summary>Is it safe to use in production?</summary>
+    <div><p>Reading is always safe. Anything that changes the org (saving a record, running Apex, deploying, changing access, loading data) asks you first, and in production asks again. Bigger changes in production ask you to type a name to confirm. Access changes are logged with Undo, and deploys keep a backup. Trying something new in a sandbox first is still a good habit.</p></div>
+  </details>
+  <details>
+    <summary>Where does my data go?</summary>
+    <div><p>Only between your browser and your Salesforce org. SF Lens has no servers, no analytics and no tracking. If you turn on the AI assistant, what you choose to send goes to the provider you picked, after you review it. <a href="/sflens/privacy.html">Read the privacy policy</a>.</p></div>
+  </details>
+  <details>
+    <summary>Why isn’t it in the Chrome Web Store?</summary>
+    <div><p>Not yet. While SF Lens is being tested it installs from a zip with Load unpacked. The <a href="/sflens/install.html">install guide</a> takes about two minutes, and updating is unzipping the new version over the old one.</p></div>
+  </details>
+  <details>
+    <summary>Does it work in Edge, Brave or Firefox?</summary>
+    <div><p>Chrome and Microsoft Edge are supported. Other Chromium browsers usually work the same way but aren’t tested. Firefox isn’t supported.</p></div>
+  </details>
+  <details>
+    <summary>Which Salesforce pages does it work on?</summary>
+    <div><p>Lightning Experience, Salesforce Classic and Setup, in production, sandboxes and scratch orgs, plus Visualforce pages. It also opens on Experience Cloud and Salesforce Sites pages. What each tool can do depends on the page you’re on: a record page opens its fields, a flow opens its outline, a user opens their access.</p></div>
+  </details>
+  <details>
+    <summary>What does the AI assistant send, and is it on by default?</summary>
+    <div><p>It’s off until you turn it on. Each request shows you exactly what will be sent before you click Send. By default SF Lens sends names of objects and fields, code and error text, and masks record Ids, emails and quoted values. <a href="/sflens/docs/ai-assistant.html">More about the AI assistant</a>.</p></div>
+  </details>
+  <details>
+    <summary>Can Claude change my org by itself?</summary>
+    <div><p>No. Claude reads through SF Lens with your access, and every change opens an approval window showing what will change. Nothing happens until you click Approve, and a declined change isn’t retried. <a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a>.</p></div>
+  </details>
+  <details>
+    <summary>I found a problem. Where do I tell you?</summary>
+    <div><p>Use <a href="/sflens/report.html">Report a problem</a>, or Settings → General → Report a problem inside SF Lens, which fills in the version and tool for you.</p></div>
+  </details>
+  <details>
+    <summary>Is SF Lens made by Salesforce?</summary>
+    <div><p>No. SF Lens is an independent tool and isn’t affiliated with or endorsed by Salesforce, Inc.</p></div>
+  </details>
+</div>
+
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.60.0</span></div>
+    <nav aria-label="Footer">
+      <a href="/sflens/docs/">Docs</a>
+      <a href="/sflens/install.html">Install</a>
+      <a href="/sflens/whats-new.html">What's new</a>
+      <a href="/sflens/privacy.html">Privacy</a>
+      <a href="/sflens/faq.html">FAQ</a>
+      <a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <p class="footer-note">SF Lens is an independent tool. It isn’t made by or affiliated with Salesforce. Salesforce is a trademark of Salesforce, Inc.</p>
+  </div>
+</footer>
+<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
+<script src="/sflens/assets/js/site.js?v=2.60.0" defer></script>
+</body>
+</html>

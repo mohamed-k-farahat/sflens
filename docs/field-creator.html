@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Field Creator · SF Lens</title>
+<meta name="description" content="Create many custom fields at once, typed in or pasted from a spreadsheet, and give the right profiles and permission sets access.">
+<link rel="canonical" href="https://mohamed-k-farahat.github.io/sflens/docs/field-creator.html">
+<meta property="og:title" content="Field Creator · SF Lens">
+<meta property="og:description" content="Create many custom fields at once, typed in or pasted from a spreadsheet, and give the right profiles and permission sets access.">
+<meta property="og:image" content="https://mohamed-k-farahat.github.io/sflens/assets/img/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5650e8">
+<link rel="icon" href="/sflens/assets/img/icon32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/sflens/assets/img/icon128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.60.0">
+<script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+</head>
+<body class="page-docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/sflens/" aria-label="SF Lens home"><img src="/sflens/assets/img/icon48.png" alt="" width="28" height="28"><span>SF Lens</span></a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/" aria-current="page">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+      <a class="btn btn-solid btn-sm" href="/sflens/install.html">Get SF Lens</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
+    <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+  </nav>
+</header>
+<main id="main">
+<div class="docs">
+    <button class="docs-nav-toggle" type="button" aria-expanded="false">All docs</button>
+    <nav class="docs-nav" aria-label="Documentation">
+    <div class="docs-search"><input type="search" placeholder="Search the docs" aria-label="Search the docs" autocomplete="off"><div class="docs-results" hidden></div></div>
+    <div class="docs-group"><p class="docs-group-name">Getting started</p><a href="/sflens/docs/">SF Lens documentation</a><a href="/sflens/docs/the-panel.html">The panel</a></div><div class="docs-group"><p class="docs-group-name">Records &amp; data</p><a href="/sflens/docs/record-inspector.html">Record Inspector</a><a href="/sflens/docs/soql-studio.html">SOQL Studio</a><a href="/sflens/docs/data-loader.html">Data Loader</a></div><div class="docs-group"><p class="docs-group-name">Automation</p><a href="/sflens/docs/automation.html">Automation</a><a href="/sflens/docs/flows.html">Flows</a><a href="/sflens/docs/event-monitor.html">Event Monitor</a></div><div class="docs-group"><p class="docs-group-name">Code &amp; debugging</p><a href="/sflens/docs/debug-logs.html">Debug Logs</a><a href="/sflens/docs/apex-console.html">Apex Console</a><a href="/sflens/docs/component-studio.html">Component Studio</a><a href="/sflens/docs/rest-explorer.html">REST Explorer</a><a href="/sflens/docs/code-review.html">Code Review</a></div><div class="docs-group"><p class="docs-group-name">Setup &amp; metadata</p><a href="/sflens/docs/metadata-search.html">Metadata Search</a><a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a><a href="/sflens/docs/field-creator.html" aria-current="page">Field Creator</a><a href="/sflens/docs/formula-helper.html">Formula Helper</a><a href="/sflens/docs/where-used.html">Where Used</a><a href="/sflens/docs/org-compare.html">Org Compare</a></div><div class="docs-group"><p class="docs-group-name">Users &amp; security</p><a href="/sflens/docs/users.html">Users</a><a href="/sflens/docs/access-debugger.html">Access Debugger</a></div><div class="docs-group"><p class="docs-group-name">Org</p><a href="/sflens/docs/org-health.html">Org Health</a></div><div class="docs-group"><p class="docs-group-name">More</p><a href="/sflens/docs/ai-assistant.html">AI assistant</a><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a><a href="/sflens/docs/settings.html">Settings</a><a href="/sflens/docs/shortcuts.html">Shortcuts and the command palette</a><a href="/sflens/docs/permissions-needed.html">Who can use what</a></div>
+  </nav>
+    <article class="docs-body">
+      <p class="docs-crumb">Setup &amp; metadata</p>
+      <h1>Field Creator</h1>
+      <p class="docs-lede">Create many custom fields at once, typed in or pasted from a spreadsheet, and give the right profiles and permission sets access.</p>
+      <p>Field Creator saves you from clicking through the Setup field wizard once per field. Add as many fields as you need on one screen, by hand, from a list of common fields, copied from another object or pasted from Excel. Choose who can see them, review, and SF Lens creates them all.</p>
+<h2 id="open-it"><a class="anchor" href="#open-it" aria-hidden="true" tabindex="-1">#</a>Open it</h2>
+<ul><li>In the sidebar, open <strong>Setup &amp; metadata</strong> and click <strong>Field Creator</strong>.</li><li>Press <kbd>Ctrl</kbd>+<kbd>K</kbd> and type &quot;field creator&quot;.</li></ul>
+<h2 id="add-fields"><a class="anchor" href="#add-fields" aria-hidden="true" tabindex="-1">#</a>Add fields</h2>
+<p>First, under <strong>Object</strong>, pick the object the new fields go on, for example <code>Account</code> or <code>Invoice__c</code>. Then add fields in any of these ways:</p>
+<ul><li><strong>Add field</strong> adds an empty card.</li><li><strong>Common fields</strong> adds ready-made ones, such as Status, Start Date, End Date or Amount.</li><li><strong>Copy from another object</strong> lists another object's fields. Tick the ones you want, or <strong>All custom fields</strong>, then click <strong>Add selected</strong>. Fields the target object already has are marked <strong>Already here</strong>.</li><li><strong>Paste from Excel</strong> takes one field per line, copied from Excel or Sheets (commas work too).</li></ul>
+<p>Fill in each card: the label, the type, the API name (made from the label, and editable) and the options for that type.</p>
+<p>Each card offers the options Setup offers for its type: length, digits and decimal places, default values, required, unique, case-sensitive, external ID, picklist values (restricted, sorted, first value as default), what happens when a lookup's record is deleted, master-detail sharing and reparenting, formula result type and blank handling, auto-number format and start, help text and description.</p>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/field-creator.webp" aria-label="Enlarge: Field Creator on Account, with several new fields ready to create"><img src="/sflens/assets/img/shots/field-creator.webp" alt="Field Creator on Account, with several new fields ready to create" loading="lazy" decoding="async"></button><figcaption>Field Creator on Account, with several new fields ready to create</figcaption></figure>
+<h2 id="paste-from-a-spreadsheet"><a class="anchor" href="#paste-from-a-spreadsheet" aria-hidden="true" tabindex="-1">#</a>Paste from a spreadsheet</h2>
+<p>The columns, in this order, are: Label, Type, Length / digits / values / object, Decimals, Description, Help text, Required. Only Label is needed; a line without a type becomes a text field. A header line is skipped. For example:</p>
+<pre class="code"><code>Label	Type	Length / digits / values / object
+Region	Text	80
+Tier	Picklist	Gold;Silver;Bronze
+Margin	Currency	16	2
+Account	Lookup	Account</code></pre>
+<p>Separate picklist values with <code>;</code>. For a lookup, the third column is the related object. Click <strong>Add rows</strong> to turn the lines into cards you can still edit.</p>
+<h2 id="choose-who-sees-them-and-create"><a class="anchor" href="#choose-who-sees-them-and-create" aria-hidden="true" tabindex="-1">#</a>Choose who sees them and create</h2>
+<ol><li>Open <strong>Who can see the new fields</strong>. By default it says &quot;Only admins for now&quot;.</li><li>Tick the profiles and permission sets that should see the fields. Use the filter, <strong>Select all shown</strong> or <strong>Clear</strong>. Tick <strong>Read only</strong> if they shouldn't edit them.</li><li>Check the bar at the bottom: it says how many fields are ready and what still needs fixing.</li><li>Click <strong>Create fields</strong>, read the list in the confirmation, and confirm.</li></ol>
+<p>SF Lens creates the fields one by one and marks each card as created or failed, with Salesforce's reason. A message says how many were created.</p>
+<h2 id="good-to-know"><a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Good to know</h2>
+<ul><li>Field Creator needs <strong>Modify Metadata</strong> and <strong>Customize Application</strong>.</li><li>New fields aren't added to page layouts. Add them in Setup afterwards.</li><li>Required and master-detail fields are visible to everyone. Formula and auto-number fields are always read only.</li><li>Test a formula in the <a href="/sflens/docs/formula-helper.html">Formula Helper</a> before you create a formula field.</li><li>On platform events and Custom Metadata types, only the field types they accept are offered, and there's no field access to set.</li><li>If one field fails, the others are still created. Fix the failed card and click <strong>Create fields</strong> again.</li><li>Creating fields keeps going in the org you started in, even if you switch tabs.</li></ul>
+<h2 id="related"><a class="anchor" href="#related" aria-hidden="true" tabindex="-1">#</a>Related</h2>
+<ul><li><a href="/sflens/docs/formula-helper.html">Formula Helper</a></li><li><a href="/sflens/docs/where-used.html">Where Used</a></li><li><a href="/sflens/docs/org-compare.html">Org Compare</a></li><li><a href="/sflens/docs/access-debugger.html">Access Debugger</a></li><li><a href="/sflens/docs/record-inspector.html">Record Inspector</a></li></ul>
+      <nav class="docs-pager" aria-label="Previous and next"><a class="prev" href="/sflens/docs/deploy-download.html"><span>Previous</span>Deploy &amp; Download</a><a class="next" href="/sflens/docs/formula-helper.html"><span>Next</span>Formula Helper</a></nav>
+    </article>
+    <aside class="docs-toc" aria-label="On this page"><p>On this page</p><a href="#open-it">Open it</a><a href="#add-fields">Add fields</a><a href="#paste-from-a-spreadsheet">Paste from a spreadsheet</a><a href="#choose-who-sees-them-and-create">Choose who sees them and create</a><a href="#good-to-know">Good to know</a><a href="#related">Related</a></aside>
+  </div>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.60.0</span></div>
+    <nav aria-label="Footer">
+      <a href="/sflens/docs/">Docs</a>
+      <a href="/sflens/install.html">Install</a>
+      <a href="/sflens/whats-new.html">What's new</a>
+      <a href="/sflens/privacy.html">Privacy</a>
+      <a href="/sflens/faq.html">FAQ</a>
+      <a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <p class="footer-note">SF Lens is an independent tool. It isn’t made by or affiliated with Salesforce. Salesforce is a trademark of Salesforce, Inc.</p>
+  </div>
+</footer>
+<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
+<script src="/sflens/assets/js/site.js?v=2.60.0" defer></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Event Monitor · SF Lens</title>
+<meta name="description" content="Watch platform events, Change Data Capture and PushTopic messages arrive live, and publish test events.">
+<link rel="canonical" href="https://mohamed-k-farahat.github.io/sflens/docs/event-monitor.html">
+<meta property="og:title" content="Event Monitor · SF Lens">
+<meta property="og:description" content="Watch platform events, Change Data Capture and PushTopic messages arrive live, and publish test events.">
+<meta property="og:image" content="https://mohamed-k-farahat.github.io/sflens/assets/img/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5650e8">
+<link rel="icon" href="/sflens/assets/img/icon32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/sflens/assets/img/icon128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.60.0">
+<script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+</head>
+<body class="page-docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/sflens/" aria-label="SF Lens home"><img src="/sflens/assets/img/icon48.png" alt="" width="28" height="28"><span>SF Lens</span></a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/" aria-current="page">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+      <a class="btn btn-solid btn-sm" href="/sflens/install.html">Get SF Lens</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
+    <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+  </nav>
+</header>
+<main id="main">
+<div class="docs">
+    <button class="docs-nav-toggle" type="button" aria-expanded="false">All docs</button>
+    <nav class="docs-nav" aria-label="Documentation">
+    <div class="docs-search"><input type="search" placeholder="Search the docs" aria-label="Search the docs" autocomplete="off"><div class="docs-results" hidden></div></div>
+    <div class="docs-group"><p class="docs-group-name">Getting started</p><a href="/sflens/docs/">SF Lens documentation</a><a href="/sflens/docs/the-panel.html">The panel</a></div><div class="docs-group"><p class="docs-group-name">Records &amp; data</p><a href="/sflens/docs/record-inspector.html">Record Inspector</a><a href="/sflens/docs/soql-studio.html">SOQL Studio</a><a href="/sflens/docs/data-loader.html">Data Loader</a></div><div class="docs-group"><p class="docs-group-name">Automation</p><a href="/sflens/docs/automation.html">Automation</a><a href="/sflens/docs/flows.html">Flows</a><a href="/sflens/docs/event-monitor.html" aria-current="page">Event Monitor</a></div><div class="docs-group"><p class="docs-group-name">Code &amp; debugging</p><a href="/sflens/docs/debug-logs.html">Debug Logs</a><a href="/sflens/docs/apex-console.html">Apex Console</a><a href="/sflens/docs/component-studio.html">Component Studio</a><a href="/sflens/docs/rest-explorer.html">REST Explorer</a><a href="/sflens/docs/code-review.html">Code Review</a></div><div class="docs-group"><p class="docs-group-name">Setup &amp; metadata</p><a href="/sflens/docs/metadata-search.html">Metadata Search</a><a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a><a href="/sflens/docs/field-creator.html">Field Creator</a><a href="/sflens/docs/formula-helper.html">Formula Helper</a><a href="/sflens/docs/where-used.html">Where Used</a><a href="/sflens/docs/org-compare.html">Org Compare</a></div><div class="docs-group"><p class="docs-group-name">Users &amp; security</p><a href="/sflens/docs/users.html">Users</a><a href="/sflens/docs/access-debugger.html">Access Debugger</a></div><div class="docs-group"><p class="docs-group-name">Org</p><a href="/sflens/docs/org-health.html">Org Health</a></div><div class="docs-group"><p class="docs-group-name">More</p><a href="/sflens/docs/ai-assistant.html">AI assistant</a><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a><a href="/sflens/docs/settings.html">Settings</a><a href="/sflens/docs/shortcuts.html">Shortcuts and the command palette</a><a href="/sflens/docs/permissions-needed.html">Who can use what</a></div>
+  </nav>
+    <article class="docs-body">
+      <p class="docs-crumb">Automation</p>
+      <h1>Event Monitor</h1>
+      <p class="docs-lede">Watch platform events, Change Data Capture and PushTopic messages arrive live, and publish test events.</p>
+      <p>Use Event Monitor when you build or debug anything that talks through events: a flow that publishes a platform event, an integration that listens for record changes, or a trigger on an event. You see each event as it arrives, with its full payload, and you can send a test event yourself.</p>
+<h2 id="open-it"><a class="anchor" href="#open-it" aria-hidden="true" tabindex="-1">#</a>Open it</h2>
+<ul><li>Click <strong>Event Monitor</strong> in the <strong>Automation</strong> group of the sidebar. It has no <kbd>Alt</kbd> shortcut, so pin it if you use it often.</li><li>Press <kbd>Ctrl</kbd>+<kbd>K</kbd> and type &quot;Event Monitor&quot;.</li></ul>
+<h2 id="watch-events-live"><a class="anchor" href="#watch-events-live" aria-hidden="true" tabindex="-1">#</a>Watch events live</h2>
+<ol><li>Pick what to listen to: <strong>Platform event</strong>, <strong>Change Data Capture</strong>, <strong>PushTopic</strong> or <strong>Custom channel</strong>.</li><li>Type the channel in the box, or pick it from the list of the org's own. For example, <code>Order_Placed__e</code> for a platform event, <code>AccountChangeEvent</code> for changes to accounts, or <strong>All change events</strong> for every object with Change Data Capture turned on.</li><li>Choose where to start: <strong>New events only</strong>, or <strong>Include stored events (last 72 h)</strong> to replay what Salesforce still holds.</li><li>Click <strong>Listen</strong>. The status line says <strong>Listening on</strong> and the channel name. Click <strong>Stop</strong> when you're done.</li></ol>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/events.webp" aria-label="Enlarge: Event Monitor listening to Order_Placed__e with 4 events received"><img src="/sflens/assets/img/shots/events.webp" alt="Event Monitor listening to Order_Placed__e with 4 events received" loading="lazy" decoding="async"></button><figcaption>Event Monitor listening to Order_Placed__e with 4 events received</figcaption></figure>
+<p>Each event shows the time it arrived, its channel, a short summary of its fields and its replay number. A change event's summary shows the kind of change, the object, the record IDs and the fields that changed. Click an event to see its full JSON, and <strong>Copy JSON</strong> to copy it.</p>
+<h2 id="read-and-save-what-came-in"><a class="anchor" href="#read-and-save-what-came-in" aria-hidden="true" tabindex="-1">#</a>Read and save what came in</h2>
+<ul><li><strong>List</strong> shows one expandable line per event. <strong>Table</strong> shows one row per event with its time, channel, replay number and every payload field as a column.</li><li>Type in <strong>Filter events…</strong> to find events by any value in them.</li><li><strong>Pause</strong> stops adding events while you read, and <strong>Resume</strong> starts again. Events that arrive while paused aren't kept. <strong>Clear</strong> empties the list.</li><li><strong>Export</strong> saves the events received, up to the latest 500, as a JSON file.</li></ul>
+<aside class="callout tip"><p><strong>Tip:</strong> Events live only in the open panel. Click <strong>Export</strong> before you close SF Lens if you want to keep them.</p></aside>
+<h2 id="publish-a-test-event"><a class="anchor" href="#publish-a-test-event" aria-hidden="true" tabindex="-1">#</a>Publish a test event</h2>
+<p>Send an event to check that your flows, triggers or integrations react to it.</p>
+<ol><li>Pick <strong>Platform event</strong> and type the event name. It must end in <code>__e</code>.</li><li>Open <strong>Publish a test event</strong> and type the event's fields as JSON, like the example below.</li><li>Click <strong>Publish</strong> and confirm.</li></ol>
+<pre class="code" data-lang="json"><code>{&quot;Order_Id__c&quot;: &quot;A-1001&quot;, &quot;Amount__c&quot;: 250}</code></pre>
+<p>If you're listening on the same channel, your event shows up in the list a moment later.</p>
+<aside class="callout careful"><p><strong>Careful:</strong> A test event is a real event. Every subscriber gets it: flows, Apex triggers and outside integrations. In production, publish only when you know what will react.</p></aside>
+<h2 id="keep-an-eye-on-event-limits"><a class="anchor" href="#keep-an-eye-on-event-limits" aria-hidden="true" tabindex="-1">#</a>Keep an eye on event limits</h2>
+<p>The chips next to the channel kinds show how much of the org's event allowance is used, such as <strong>Published this hour</strong> and <strong>Delivered today</strong>, as used against the maximum. They turn amber at 75% and red at 90%. Click the refresh button next to them to update the numbers during a busy test.</p>
+<h2 id="good-to-know"><a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Good to know</h2>
+<ul><li>You need <strong>API Enabled</strong>. Change Data Capture channels also need <strong>View All Data</strong>.</li><li>If SF Lens says a change event channel isn't found, the object isn't selected in Setup under <strong>Change Data Capture</strong>. Add it there first.</li><li>Publishing always asks first. In production the dialog is marked <strong>Production org</strong>.</li><li>When you switch the tab to another org, SF Lens stops listening, so events from two orgs never mix.</li><li>The list shows the newest 300 events. Use the filter or <strong>Export</strong> to work with more.</li></ul>
+<h2 id="related"><a class="anchor" href="#related" aria-hidden="true" tabindex="-1">#</a>Related</h2>
+<ul><li><a href="/sflens/docs/flows.html">Flows</a></li><li><a href="/sflens/docs/automation.html">Automation</a></li><li><a href="/sflens/docs/debug-logs.html">Debug logs</a></li><li><a href="/sflens/docs/apex-console.html">Apex Console</a></li></ul>
+      <nav class="docs-pager" aria-label="Previous and next"><a class="prev" href="/sflens/docs/flows.html"><span>Previous</span>Flows</a><a class="next" href="/sflens/docs/debug-logs.html"><span>Next</span>Debug Logs</a></nav>
+    </article>
+    <aside class="docs-toc" aria-label="On this page"><p>On this page</p><a href="#open-it">Open it</a><a href="#watch-events-live">Watch events live</a><a href="#read-and-save-what-came-in">Read and save what came in</a><a href="#publish-a-test-event">Publish a test event</a><a href="#keep-an-eye-on-event-limits">Keep an eye on event limits</a><a href="#good-to-know">Good to know</a><a href="#related">Related</a></aside>
+  </div>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.60.0</span></div>
+    <nav aria-label="Footer">
+      <a href="/sflens/docs/">Docs</a>
+      <a href="/sflens/install.html">Install</a>
+      <a href="/sflens/whats-new.html">What's new</a>
+      <a href="/sflens/privacy.html">Privacy</a>
+      <a href="/sflens/faq.html">FAQ</a>
+      <a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <p class="footer-note">SF Lens is an independent tool. It isn’t made by or affiliated with Salesforce. Salesforce is a trademark of Salesforce, Inc.</p>
+  </div>
+</footer>
+<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
+<script src="/sflens/assets/js/site.js?v=2.60.0" defer></script>
+</body>
+</html>

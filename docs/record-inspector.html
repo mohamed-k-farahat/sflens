@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Record Inspector · SF Lens</title>
+<meta name="description" content="See every field on a Salesforce record, edit values in place and check what changed after a save.">
+<link rel="canonical" href="https://mohamed-k-farahat.github.io/sflens/docs/record-inspector.html">
+<meta property="og:title" content="Record Inspector · SF Lens">
+<meta property="og:description" content="See every field on a Salesforce record, edit values in place and check what changed after a save.">
+<meta property="og:image" content="https://mohamed-k-farahat.github.io/sflens/assets/img/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5650e8">
+<link rel="icon" href="/sflens/assets/img/icon32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/sflens/assets/img/icon128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.60.0">
+<script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+</head>
+<body class="page-docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/sflens/" aria-label="SF Lens home"><img src="/sflens/assets/img/icon48.png" alt="" width="28" height="28"><span>SF Lens</span></a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/" aria-current="page">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+      <a class="btn btn-solid btn-sm" href="/sflens/install.html">Get SF Lens</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
+    <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+  </nav>
+</header>
+<main id="main">
+<div class="docs">
+    <button class="docs-nav-toggle" type="button" aria-expanded="false">All docs</button>
+    <nav class="docs-nav" aria-label="Documentation">
+    <div class="docs-search"><input type="search" placeholder="Search the docs" aria-label="Search the docs" autocomplete="off"><div class="docs-results" hidden></div></div>
+    <div class="docs-group"><p class="docs-group-name">Getting started</p><a href="/sflens/docs/">SF Lens documentation</a><a href="/sflens/docs/the-panel.html">The panel</a></div><div class="docs-group"><p class="docs-group-name">Records &amp; data</p><a href="/sflens/docs/record-inspector.html" aria-current="page">Record Inspector</a><a href="/sflens/docs/soql-studio.html">SOQL Studio</a><a href="/sflens/docs/data-loader.html">Data Loader</a></div><div class="docs-group"><p class="docs-group-name">Automation</p><a href="/sflens/docs/automation.html">Automation</a><a href="/sflens/docs/flows.html">Flows</a><a href="/sflens/docs/event-monitor.html">Event Monitor</a></div><div class="docs-group"><p class="docs-group-name">Code &amp; debugging</p><a href="/sflens/docs/debug-logs.html">Debug Logs</a><a href="/sflens/docs/apex-console.html">Apex Console</a><a href="/sflens/docs/component-studio.html">Component Studio</a><a href="/sflens/docs/rest-explorer.html">REST Explorer</a><a href="/sflens/docs/code-review.html">Code Review</a></div><div class="docs-group"><p class="docs-group-name">Setup &amp; metadata</p><a href="/sflens/docs/metadata-search.html">Metadata Search</a><a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a><a href="/sflens/docs/field-creator.html">Field Creator</a><a href="/sflens/docs/formula-helper.html">Formula Helper</a><a href="/sflens/docs/where-used.html">Where Used</a><a href="/sflens/docs/org-compare.html">Org Compare</a></div><div class="docs-group"><p class="docs-group-name">Users &amp; security</p><a href="/sflens/docs/users.html">Users</a><a href="/sflens/docs/access-debugger.html">Access Debugger</a></div><div class="docs-group"><p class="docs-group-name">Org</p><a href="/sflens/docs/org-health.html">Org Health</a></div><div class="docs-group"><p class="docs-group-name">More</p><a href="/sflens/docs/ai-assistant.html">AI assistant</a><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a><a href="/sflens/docs/settings.html">Settings</a><a href="/sflens/docs/shortcuts.html">Shortcuts and the command palette</a><a href="/sflens/docs/permissions-needed.html">Who can use what</a></div>
+  </nav>
+    <article class="docs-body">
+      <p class="docs-crumb">Records &amp; data</p>
+      <h1>Record Inspector</h1>
+      <p class="docs-lede">See every field on a Salesforce record, edit values in place and check what changed after a save.</p>
+      <p>Open a record in Salesforce and the Record Inspector shows every field on it, label first, with values you can read at a glance. Use it to find a value the page layout hides, fix a field in a few seconds, or see exactly what a save changed.</p>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/inspector.webp" aria-label="Enlarge: The Record Inspector on the Acme Global Corp account"><img src="/sflens/assets/img/shots/inspector.webp" alt="The Record Inspector on the Acme Global Corp account" loading="lazy" decoding="async"></button><figcaption>The Record Inspector on the Acme Global Corp account</figcaption></figure>
+<h2 id="open-it"><a class="anchor" href="#open-it" aria-hidden="true" tabindex="-1">#</a>Open it</h2>
+<ul><li>Open a record in Salesforce, then click <strong>Record Inspector</strong> under <strong>Records &amp; data</strong> in the sidebar, or press <kbd>Alt</kbd>+<kbd>1</kbd>. It loads the record you're on.</li><li>Paste a 15 or 18 character record ID into the box at the top. The record opens straight away.</li><li>Click <strong>This page</strong> to go back to the record open in your Salesforce tab.</li><li>Right-click a Salesforce page and choose <strong>SF Lens</strong>, then <strong>Inspect this record</strong>. On a selected ID or a link, choose <strong>Inspect the selected / linked ID</strong>.</li><li>Press <kbd>Ctrl</kbd>+<kbd>K</kbd> and paste an ID, or pick a recent record or a favourite.</li></ul>
+<p>The inspector follows you around the org: open another record and it reloads. With no record open, it lists your <strong>Recently inspected</strong> records.</p>
+<h2 id="find-a-field-and-its-value"><a class="anchor" href="#find-a-field-and-its-value" aria-hidden="true" tabindex="-1">#</a>Find a field and its value</h2>
+<p>The <strong>Fields</strong> tab lists every field you can see on the record.</p>
+<ul><li>Type in <strong>Filter fields</strong> (or press <kbd>/</kbd>) to find a field by its label or API name.</li><li>Use <strong>All</strong>, <strong>Filled</strong>, <strong>Editable</strong>, <strong>Formulas</strong> and <strong>Lookups</strong> to narrow the list.</li><li>Click a lookup value to open that related record. Breadcrumbs at the top take you back.</li><li>Point at a row to copy the value, edit it, or see where the field is used.</li></ul>
+<p>Values are easy to read: dates add &quot;3 days ago&quot;, picklists show as tags, False shows in red, and empty fields say &quot;empty&quot;. Click the star to add the record to your favourites, so it shows first on Home and in the command palette.</p>
+<h2 id="edit-a-value-in-place"><a class="anchor" href="#edit-a-value-in-place" aria-hidden="true" tabindex="-1">#</a>Edit a value in place</h2>
+<ol><li>Find the field. The <strong>Editable</strong> filter shows only the fields you can change.</li><li>Double-click the value, or point at the row and click the edit icon.</li><li>Type the new value, or pick one for a picklist or checkbox.</li><li>Press <kbd>Enter</kbd> to save, or <kbd>Esc</kbd> to cancel.</li></ol>
+<p>If Salesforce refuses the change, the message names the validation rule that blocked it and what ran before the save stopped.</p>
+<aside class="callout tip"><p><strong>Tip:</strong> Formula and system fields can't be edited. Use the <strong>Formulas</strong> filter to see which values are calculated.</p></aside>
+<h2 id="see-what-changed-after-a-save"><a class="anchor" href="#see-what-changed-after-a-save" aria-hidden="true" tabindex="-1">#</a>See what changed after a save</h2>
+<p>Use a snapshot when a flow, trigger or another user changes a record and you want to know exactly what moved.</p>
+<ol><li>Click <strong>Snapshot</strong> under the record header.</li><li>Change the record in Salesforce, or do whatever sets off the automation.</li><li>Click <strong>Diff vs snapshot</strong>. SF Lens reloads the record and lists each field that changed, with its old and new value.</li></ol>
+<p>Snapshots live only in the open panel. If you close SF Lens, take a new one.</p>
+<p>To compare two different records, click <strong>Compare</strong>, paste the second record's ID and click <strong>Compare</strong>. The two show side by side.</p>
+<h2 id="look-around-the-record"><a class="anchor" href="#look-around-the-record" aria-hidden="true" tabindex="-1">#</a>Look around the record</h2>
+<p>The tabs above the field list show more about the record:</p>
+<div class="table-wrap"><table><thead><tr><th>Tab</th><th>What it shows</th></tr></thead><tbody><tr><td>Fields</td><td>Every field and its value</td></tr><tr><td>History</td><td>Tracked field changes: who changed what, from which value to which</td></tr><tr><td>Related</td><td>Child records with their counts. Click one to open those records in SOQL Studio</td></tr><tr><td>Field usage</td><td>How many records fill each field, emptiest first, with CSV export</td></tr></tbody></table></div>
+<p>The row of actions under the record takes you to the next step:</p>
+<ul><li><strong>Automation</strong> opens the flows, triggers and validation rules for this object.</li><li><strong>Who can see it</strong> opens the Access Debugger with this record filled in. Pick the user to check.</li><li><strong>Query</strong> opens SOQL Studio with a query of this record and all its fields.</li><li><strong>Components</strong> lists the Lightning components built for this object.</li><li><strong>Object Manager</strong> opens the object in Setup, and <strong>Open</strong> opens the record in Salesforce.</li><li><strong>Copy as</strong> copies the record as JSON, an Apex test factory, a SOQL query with all fields, or a Markdown field table.</li></ul>
+<h2 id="inspect-setup-pages-too"><a class="anchor" href="#inspect-setup-pages-too" aria-hidden="true" tabindex="-1">#</a>Inspect setup pages too</h2>
+<p>The inspector also understands pages that aren't records. Open a report, dashboard, flow, Apex class or trigger, field, validation rule, object, list view, profile or permission set, and it shows a summary card instead. For example, a flow shows when it runs and what it changes, and a list view shows the query behind it.</p>
+<h2 id="good-to-know"><a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Good to know</h2>
+<ul><li>You need the <strong>API Enabled</strong> permission. The inspector shows only the records and fields you can see, and edits need edit access to the record and field.</li><li>Summary cards for setup pages need <strong>View Setup and Configuration</strong>.</li><li>In production, SF Lens asks you to confirm each edit before it saves, and the dialog is marked <strong>Production org</strong>. You control this with <strong>Confirm changes in production</strong> in <strong>Settings</strong>, under <strong>General</strong>. It's on by default.</li><li>The <strong>History</strong> tab is empty unless field history tracking is turned on for the object in Object Manager.</li></ul>
+<h2 id="related"><a class="anchor" href="#related" aria-hidden="true" tabindex="-1">#</a>Related</h2>
+<ul><li><a href="/sflens/docs/soql-studio.html">SOQL Studio</a></li><li><a href="/sflens/docs/automation.html">Automation</a></li><li><a href="/sflens/docs/access-debugger.html">Access Debugger</a></li><li><a href="/sflens/docs/where-used.html">Where Used</a></li><li><a href="/sflens/docs/shortcuts.html">Keyboard shortcuts</a></li></ul>
+      <nav class="docs-pager" aria-label="Previous and next"><a class="prev" href="/sflens/docs/the-panel.html"><span>Previous</span>The panel</a><a class="next" href="/sflens/docs/soql-studio.html"><span>Next</span>SOQL Studio</a></nav>
+    </article>
+    <aside class="docs-toc" aria-label="On this page"><p>On this page</p><a href="#open-it">Open it</a><a href="#find-a-field-and-its-value">Find a field and its value</a><a href="#edit-a-value-in-place">Edit a value in place</a><a href="#see-what-changed-after-a-save">See what changed after a save</a><a href="#look-around-the-record">Look around the record</a><a href="#inspect-setup-pages-too">Inspect setup pages too</a><a href="#good-to-know">Good to know</a><a href="#related">Related</a></aside>
+  </div>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.60.0</span></div>
+    <nav aria-label="Footer">
+      <a href="/sflens/docs/">Docs</a>
+      <a href="/sflens/install.html">Install</a>
+      <a href="/sflens/whats-new.html">What's new</a>
+      <a href="/sflens/privacy.html">Privacy</a>
+      <a href="/sflens/faq.html">FAQ</a>
+      <a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <p class="footer-note">SF Lens is an independent tool. It isn’t made by or affiliated with Salesforce. Salesforce is a trademark of Salesforce, Inc.</p>
+  </div>
+</footer>
+<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
+<script src="/sflens/assets/js/site.js?v=2.60.0" defer></script>
+</body>
+</html>
