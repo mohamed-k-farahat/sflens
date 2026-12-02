@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compare a sandbox with production and move a change · SF Lens</title>
+<meta name="description" content="See what differs between a sandbox and production, download what changed, then validate and deploy it with a backup.">
+<link rel="canonical" href="https://mohamed-k-farahat.github.io/sflens/docs/guide-sandbox-vs-production.html">
+<meta property="og:title" content="Compare a sandbox with production and move a change · SF Lens">
+<meta property="og:description" content="See what differs between a sandbox and production, download what changed, then validate and deploy it with a backup.">
+<meta property="og:image" content="https://mohamed-k-farahat.github.io/sflens/assets/img/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5650e8">
+<link rel="icon" href="/sflens/assets/img/icon32.png" sizes="32x32">
+<link rel="alternate" type="application/atom+xml" title="SF Lens releases" href="https://github.com/mohamed-k-farahat/sflens/releases.atom">
+<link rel="apple-touch-icon" href="/sflens/assets/img/icon128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.61.0">
+<script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+</head>
+<body class="page-docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/sflens/" aria-label="SF Lens home"><img src="/sflens/assets/img/icon48.png" alt="" width="28" height="28"><span>SF Lens</span></a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/" aria-current="page">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="search-open" type="button" aria-label="Search the site" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="search-open-text">Search</span><kbd>Ctrl K</kbd></button>
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+      <a class="btn btn-solid btn-sm" href="/sflens/install.html">Get SF Lens</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
+    <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+  </nav>
+</header>
+<main id="main">
+<div class="docs">
+    <button class="docs-nav-toggle" type="button" aria-expanded="false">All docs</button>
+    <nav class="docs-nav" aria-label="Documentation">
+    <button class="docs-search search-open" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Search the docs</span><kbd>/</kbd></button>
+    <div class="docs-group"><p class="docs-group-name">Getting started</p><a href="/sflens/docs/">SF Lens documentation</a><a href="/sflens/docs/the-panel.html">The panel</a></div><div class="docs-group"><p class="docs-group-name">Guides</p><a href="/sflens/docs/guide-user-cant-see-record.html">A user can't see or edit a record or field</a><a href="/sflens/docs/guide-why-save-fails.html">A save fails or a field changes by itself</a><a href="/sflens/docs/guide-update-many-records.html">Update or import many records safely</a><a href="/sflens/docs/guide-before-deleting-a-field.html">Check what uses a field, class or flow before you change or delete it</a><a href="/sflens/docs/guide-debug-an-error.html">Debug an error a user hit</a><a href="/sflens/docs/guide-sandbox-vs-production.html" aria-current="page">Compare a sandbox with production and move a change</a></div><div class="docs-group"><p class="docs-group-name">Records &amp; data</p><a href="/sflens/docs/record-inspector.html">Record Inspector</a><a href="/sflens/docs/soql-studio.html">SOQL Studio</a><a href="/sflens/docs/data-loader.html">Data Loader</a></div><div class="docs-group"><p class="docs-group-name">Automation</p><a href="/sflens/docs/automation.html">Automation</a><a href="/sflens/docs/flows.html">Flows</a><a href="/sflens/docs/event-monitor.html">Event Monitor</a></div><div class="docs-group"><p class="docs-group-name">Code &amp; debugging</p><a href="/sflens/docs/debug-logs.html">Debug Logs</a><a href="/sflens/docs/apex-console.html">Apex Console</a><a href="/sflens/docs/component-studio.html">Component Studio</a><a href="/sflens/docs/rest-explorer.html">REST Explorer</a><a href="/sflens/docs/code-review.html">Code Review</a></div><div class="docs-group"><p class="docs-group-name">Setup &amp; metadata</p><a href="/sflens/docs/metadata-search.html">Metadata Search</a><a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a><a href="/sflens/docs/field-creator.html">Field Creator</a><a href="/sflens/docs/formula-helper.html">Formula Helper</a><a href="/sflens/docs/where-used.html">Where Used</a><a href="/sflens/docs/org-compare.html">Org Compare</a></div><div class="docs-group"><p class="docs-group-name">Users &amp; security</p><a href="/sflens/docs/users.html">Users</a><a href="/sflens/docs/access-debugger.html">Access Debugger</a></div><div class="docs-group"><p class="docs-group-name">Org</p><a href="/sflens/docs/org-health.html">Org Health</a></div><div class="docs-group"><p class="docs-group-name">More</p><a href="/sflens/docs/troubleshooting.html">Troubleshooting</a><a href="/sflens/docs/ai-assistant.html">AI assistant</a><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a><a href="/sflens/docs/settings.html">Settings</a><a href="/sflens/docs/shortcuts.html">Shortcuts and the command palette</a><a href="/sflens/docs/permissions-needed.html">Who can use what</a></div>
+  </nav>
+    <article class="docs-body">
+      <p class="docs-crumb">Guides</p>
+      <h1>Compare a sandbox with production and move a change</h1>
+      <p class="docs-lede">See what differs between a sandbox and production, download what changed, then validate and deploy it with a backup.</p>
+      <p>Use this guide when something works in the sandbox but not in production, or when you're ready to move a sandbox change to production.</p>
+<p>You'll save both orgs, compare them with <a href="/sflens/docs/org-compare.html">Org Compare</a>, and move the change with <a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a>. The first deploy click only validates, so nothing changes until you confirm.</p>
+<h2 id="save-both-orgs"><a class="anchor" href="#save-both-orgs" aria-hidden="true" tabindex="-1">#</a>Save both orgs</h2>
+<p>Org Compare and <strong>Jump org</strong> only work with saved orgs.</p>
+<ol><li>Log in to the sandbox and to production in this browser, each in its own tab.</li><li>Open <strong>Settings</strong> at the bottom of the sidebar and choose <strong>Orgs</strong>.</li><li>Under <strong>Saved orgs</strong>, click <strong>Add the orgs open in Chrome</strong>. Or open each org and click <strong>Add this org</strong>.</li><li>To choose the label yourself, type it, such as &quot;UAT&quot;, with the org's address, and click <strong>Add</strong>.</li></ol>
+<p>Now <strong>Jump org</strong> in the top bar opens the same page in the other org. Keep the <strong>Environment strip</strong> on in <strong>Settings → General</strong>, so production always has a red line at the top.</p>
+<h2 id="see-whats-different"><a class="anchor" href="#see-whats-different" aria-hidden="true" tabindex="-1">#</a>See what's different</h2>
+<ol><li>Go to the sandbox tab. SF Lens works in the org of the tab in front of you.</li><li>Open <strong>Org Compare</strong> under <strong>Setup &amp; metadata</strong>, or press <kbd>Ctrl</kbd>+<kbd>K</kbd> and type &quot;compare orgs&quot;.</li><li>Choose <strong>One object</strong>. Under <strong>Compare this org with</strong>, pick production.</li><li>Type the object, such as <code>Opportunity</code>, and click <strong>Compare</strong>.</li><li>Read the results: <strong>Fields only here</strong>, fields only in the other org, <strong>Fields that differ</strong>, <strong>Record type diffs</strong> and <strong>Validation rule diffs</strong>.</li><li>Choose <strong>All flows</strong> and click <strong>Compare</strong> to see flows that are active in only one org or differ. <strong>Show on diagram</strong> draws the other org's version against this one.</li><li>Click <strong>Copy report</strong> and paste it into your ticket.</li></ol>
+<p>A field marked &quot;hidden from your user&quot; exists, but your user can't see it. It isn't missing.</p>
+<h2 id="collect-the-change-in-the-sandbox"><a class="anchor" href="#collect-the-change-in-the-sandbox" aria-hidden="true" tabindex="-1">#</a>Collect the change in the sandbox</h2>
+<ol><li>Stay in the sandbox and open <strong>Deploy &amp; Download</strong>, then <strong>Download</strong>.</li><li>Pick <strong>Changed since…</strong> and the date you started. To see only your own work, type your name under <strong>Changed by</strong>.</li><li>Click <strong>Find changes</strong> and check the list. Components from installed packages are left out.</li><li>Click <strong>Download .zip</strong>, then <strong>Copy package.xml</strong>.</li></ol>
+<p>To pick items one by one instead, use <strong>Choose types</strong>, click <strong>Pick…</strong> next to a type, tick the items and click <strong>Use selected</strong>.</p>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/deploy-download.webp" aria-label="Enlarge: Download: pick what to take from the sandbox"><img src="/sflens/assets/img/shots/deploy-download.webp" alt="Download: pick what to take from the sandbox" loading="lazy" decoding="async"></button><figcaption>Download: pick what to take from the sandbox</figcaption></figure>
+<h2 id="back-up-production-first"><a class="anchor" href="#back-up-production-first" aria-hidden="true" tabindex="-1">#</a>Back up production first</h2>
+<p>Keep a copy of what you're about to replace, so you can put it back.</p>
+<ol><li>Switch to the production tab and open <strong>Deploy &amp; Download</strong>, then <strong>Download</strong>.</li><li>Pick <strong>Paste package.xml</strong> and paste the manifest you copied.</li><li>Click <strong>Download .zip</strong>. Keep this file with the ticket.</li></ol>
+<p>Components that exist only in the sandbox won't be in this backup, because production doesn't have them yet.</p>
+<h2 id="validate-in-production"><a class="anchor" href="#validate-in-production" aria-hidden="true" tabindex="-1">#</a>Validate in production</h2>
+<ol><li>Still in production, open <strong>Deploy</strong>.</li><li>Drop the sandbox .zip on the box.</li><li>Read the preview. Each component is marked <strong>new</strong> or <strong>replace existing</strong>, with who changed it last. Anything the deployment deletes shows in red.</li><li>Read the problems it flags, such as components missing from the .zip or profiles that would overwrite permissions.</li><li>Pick a test level. If the .zip has Apex, production needs tests: pick <strong>Run local tests</strong>, or <strong>Run specified tests</strong> and list the test classes.</li><li>Leave <strong>Validate only (no changes)</strong> ticked and click <strong>Validate</strong>.</li><li>Read the result. Errors show the file and line. Failed tests open to their stack trace.</li></ol>
+<p>Fix errors in the sandbox, download again and validate again until it passes.</p>
+<h2 id="deploy"><a class="anchor" href="#deploy" aria-hidden="true" tabindex="-1">#</a>Deploy</h2>
+<ul><li><strong>Quick deploy now</strong> deploys exactly what was validated, without running the tests again. It's offered within 10 days of a validation that ran tests.</li><li>Or untick <strong>Validate only</strong>, click <strong>Deploy</strong> and confirm. The confirmation names the org and how many components change.</li></ul>
+<aside class="callout careful"><p><strong>Careful:</strong> If the preview shows components in red, the deployment deletes them. Tick <strong>I understand this deletes these components</strong> only when that's what you mean.</p></aside>
+<h2 id="check-afterwards"><a class="anchor" href="#check-afterwards" aria-hidden="true" tabindex="-1">#</a>Check afterwards</h2>
+<ol><li>Run <strong>Org Compare</strong> again from the sandbox. The object or flows you moved should no longer show as different.</li><li>If something is wrong, deploy your production backup .zip the same way.</li><li>Very long deployments can be followed in Setup → Deployment Status.</li></ol>
+<h2 id="good-to-know"><a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Good to know</h2>
+<ul><li>Org Compare needs <strong>View Setup and Configuration</strong> in both orgs. Downloading needs <strong>Modify Metadata</strong>. Deploying needs <strong>Modify Metadata</strong> and <strong>Customize Application</strong>.</li><li>Both orgs are read fresh on every compare. If parts couldn't be read, the result says &quot;No differences in what could be read&quot; instead of &quot;In sync&quot;.</li><li>Labels aren't compared when your user language differs between the two orgs.</li><li>A deploy keeps running in the org it started in, even if you switch tabs.</li><li>Need test records too? The Data Loader's <strong>Copy records to another org</strong> copies up to 200 records with their related records. See <a href="/sflens/docs/data-loader.html">Data Loader</a>.</li></ul>
+<h2 id="related"><a class="anchor" href="#related" aria-hidden="true" tabindex="-1">#</a>Related</h2>
+<ul><li><a href="/sflens/docs/org-compare.html">Org Compare</a></li><li><a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a></li><li><a href="/sflens/docs/settings.html">Settings</a></li><li><a href="/sflens/docs/the-panel.html">The panel</a></li></ul>
+      <aside class="docs-feedback"><p><b>Something wrong or missing on this page?</b> Tell us what you looked for, and we'll fix the page.</p><a class="btn btn-ghost btn-sm" href="https://github.com/mohamed-k-farahat/sflens/issues/new?labels=docs&title=Docs%3A%20Compare%20a%20sandbox%20with%20production%20and%20move%20a%20change&body=Page%3A%20https%3A%2F%2Fmohamed-k-farahat.github.io%2Fsflens%2Fdocs%2Fguide-sandbox-vs-production.html%0A%0A**What's%20wrong%20or%20missing%3F**%0A%0A" rel="noopener">Suggest a fix</a></aside>
+      <nav class="docs-pager" aria-label="Previous and next"><a class="prev" href="/sflens/docs/guide-debug-an-error.html"><span>Previous</span>Debug an error a user hit</a><a class="next" href="/sflens/docs/record-inspector.html"><span>Next</span>Record Inspector</a></nav>
+    </article>
+    <aside class="docs-toc" aria-label="On this page"><p>On this page</p><a href="#save-both-orgs">Save both orgs</a><a href="#see-whats-different">See what's different</a><a href="#collect-the-change-in-the-sandbox">Collect the change in the sandbox</a><a href="#back-up-production-first">Back up production first</a><a href="#validate-in-production">Validate in production</a><a href="#deploy">Deploy</a><a href="#check-afterwards">Check afterwards</a><a href="#good-to-know">Good to know</a><a href="#related">Related</a></aside>
+  </div>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.61.0</span></div>
+    <nav aria-label="Footer">
+      <a href="/sflens/docs/">Docs</a>
+      <a href="/sflens/install.html">Install</a>
+      <a href="/sflens/whats-new.html">What's new</a>
+      <a href="/sflens/privacy.html">Privacy</a>
+      <a href="/sflens/faq.html">FAQ</a>
+      <a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <p class="footer-note">SF Lens is an independent tool. It isn’t made by or affiliated with Salesforce. Salesforce is a trademark of Salesforce, Inc.</p>
+  </div>
+</footer>
+<dialog class="search-dlg" aria-label="Search the site">
+  <div class="search-box"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" placeholder="Search the docs, install guide, questions and releases" aria-label="Search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list"><button class="search-close" type="button" aria-label="Close search">Esc</button></div>
+  <div id="search-results" class="search-results" role="listbox" aria-label="Results"></div>
+  <p class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></p>
+</dialog>
+<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
+<script src="/sflens/assets/js/site.js?v=2.61.0" defer></script>
+</body>
+</html>

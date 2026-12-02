@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Update or import many records safely · SF Lens</title>
+<meta name="description" content="Find the records, keep a copy, try the change with a dry run in a sandbox, then load it and check the results.">
+<link rel="canonical" href="https://mohamed-k-farahat.github.io/sflens/docs/guide-update-many-records.html">
+<meta property="og:title" content="Update or import many records safely · SF Lens">
+<meta property="og:description" content="Find the records, keep a copy, try the change with a dry run in a sandbox, then load it and check the results.">
+<meta property="og:image" content="https://mohamed-k-farahat.github.io/sflens/assets/img/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5650e8">
+<link rel="icon" href="/sflens/assets/img/icon32.png" sizes="32x32">
+<link rel="alternate" type="application/atom+xml" title="SF Lens releases" href="https://github.com/mohamed-k-farahat/sflens/releases.atom">
+<link rel="apple-touch-icon" href="/sflens/assets/img/icon128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.61.0">
+<script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+</head>
+<body class="page-docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/sflens/" aria-label="SF Lens home"><img src="/sflens/assets/img/icon48.png" alt="" width="28" height="28"><span>SF Lens</span></a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/" aria-current="page">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="search-open" type="button" aria-label="Search the site" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="search-open-text">Search</span><kbd>Ctrl K</kbd></button>
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+      <a class="btn btn-solid btn-sm" href="/sflens/install.html">Get SF Lens</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
+    <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+  </nav>
+</header>
+<main id="main">
+<div class="docs">
+    <button class="docs-nav-toggle" type="button" aria-expanded="false">All docs</button>
+    <nav class="docs-nav" aria-label="Documentation">
+    <button class="docs-search search-open" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Search the docs</span><kbd>/</kbd></button>
+    <div class="docs-group"><p class="docs-group-name">Getting started</p><a href="/sflens/docs/">SF Lens documentation</a><a href="/sflens/docs/the-panel.html">The panel</a></div><div class="docs-group"><p class="docs-group-name">Guides</p><a href="/sflens/docs/guide-user-cant-see-record.html">A user can't see or edit a record or field</a><a href="/sflens/docs/guide-why-save-fails.html">A save fails or a field changes by itself</a><a href="/sflens/docs/guide-update-many-records.html" aria-current="page">Update or import many records safely</a><a href="/sflens/docs/guide-before-deleting-a-field.html">Check what uses a field, class or flow before you change or delete it</a><a href="/sflens/docs/guide-debug-an-error.html">Debug an error a user hit</a><a href="/sflens/docs/guide-sandbox-vs-production.html">Compare a sandbox with production and move a change</a></div><div class="docs-group"><p class="docs-group-name">Records &amp; data</p><a href="/sflens/docs/record-inspector.html">Record Inspector</a><a href="/sflens/docs/soql-studio.html">SOQL Studio</a><a href="/sflens/docs/data-loader.html">Data Loader</a></div><div class="docs-group"><p class="docs-group-name">Automation</p><a href="/sflens/docs/automation.html">Automation</a><a href="/sflens/docs/flows.html">Flows</a><a href="/sflens/docs/event-monitor.html">Event Monitor</a></div><div class="docs-group"><p class="docs-group-name">Code &amp; debugging</p><a href="/sflens/docs/debug-logs.html">Debug Logs</a><a href="/sflens/docs/apex-console.html">Apex Console</a><a href="/sflens/docs/component-studio.html">Component Studio</a><a href="/sflens/docs/rest-explorer.html">REST Explorer</a><a href="/sflens/docs/code-review.html">Code Review</a></div><div class="docs-group"><p class="docs-group-name">Setup &amp; metadata</p><a href="/sflens/docs/metadata-search.html">Metadata Search</a><a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a><a href="/sflens/docs/field-creator.html">Field Creator</a><a href="/sflens/docs/formula-helper.html">Formula Helper</a><a href="/sflens/docs/where-used.html">Where Used</a><a href="/sflens/docs/org-compare.html">Org Compare</a></div><div class="docs-group"><p class="docs-group-name">Users &amp; security</p><a href="/sflens/docs/users.html">Users</a><a href="/sflens/docs/access-debugger.html">Access Debugger</a></div><div class="docs-group"><p class="docs-group-name">Org</p><a href="/sflens/docs/org-health.html">Org Health</a></div><div class="docs-group"><p class="docs-group-name">More</p><a href="/sflens/docs/troubleshooting.html">Troubleshooting</a><a href="/sflens/docs/ai-assistant.html">AI assistant</a><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a><a href="/sflens/docs/settings.html">Settings</a><a href="/sflens/docs/shortcuts.html">Shortcuts and the command palette</a><a href="/sflens/docs/permissions-needed.html">Who can use what</a></div>
+  </nav>
+    <article class="docs-body">
+      <p class="docs-crumb">Guides</p>
+      <h1>Update or import many records safely</h1>
+      <p class="docs-lede">Find the records, keep a copy, try the change with a dry run in a sandbox, then load it and check the results.</p>
+      <p>Use this guide when you need to change a field on hundreds of records, load new records from a file, or clean out old data.</p>
+<p>You'll find the records in <a href="/sflens/docs/soql-studio.html">SOQL Studio</a>, keep a copy before you change anything, and load the change with the <a href="/sflens/docs/data-loader.html">Data Loader</a> after a dry run.</p>
+<h2 id="find-the-records"><a class="anchor" href="#find-the-records" aria-hidden="true" tabindex="-1">#</a>Find the records</h2>
+<ol><li>Open <strong>SOQL Studio</strong> under <strong>Records &amp; data</strong>, or press <kbd>Alt</kbd>+<kbd>2</kbd>.</li><li>Type the object in the <strong>Object…</strong> box. SF Lens writes a starter query.</li><li>Add <code>Id</code> and every field you plan to change. After <code>WHERE</code>, SF Lens suggests the values the org really has, with a record count for each.</li><li>Press <kbd>Ctrl</kbd>+<kbd>Enter</kbd> to run it.</li><li>Check the number of rows. If it isn't what you expected, fix the <code>WHERE</code> before you go on.</li></ol>
+<pre class="code" data-lang="sql"><code>SELECT Id, Name, Industry, Rating
+FROM Account
+WHERE Industry = 'Energy' AND Rating = null</code></pre>
+<aside class="callout tip"><p><strong>Tip:</strong> Click <strong>Explain plan</strong> on a big object. It shows whether Salesforce uses an index or reads every record.</p></aside>
+<h2 id="keep-a-copy-first"><a class="anchor" href="#keep-a-copy-first" aria-hidden="true" tabindex="-1">#</a>Keep a copy first</h2>
+<p>Before you change anything, export what the records look like now.</p>
+<ol><li>Above the results, click <strong>Export</strong> and choose <strong>Excel (.xlsx)</strong> or <strong>CSV file</strong>.</li><li>Keep the file with the ticket. It has each record's Id and its values before the change.</li></ol>
+<p>If the change goes wrong, you can load this file with <strong>Update</strong> to put the old values back.</p>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/soql-results.webp" aria-label="Enlarge: Query results with the Columns, Data Loader and Export buttons"><img src="/sflens/assets/img/shots/soql-results.webp" alt="Query results with the Columns, Data Loader and Export buttons" loading="lazy" decoding="async"></button><figcaption>Query results with the Columns, Data Loader and Export buttons</figcaption></figure>
+<h2 id="try-it-in-a-sandbox"><a class="anchor" href="#try-it-in-a-sandbox" aria-hidden="true" tabindex="-1">#</a>Try it in a sandbox</h2>
+<p>Run the whole job in a sandbox first when you can. You see what your triggers, flows and validation rules do, without touching real data.</p>
+<ul><li>Save your orgs in <strong>Settings → Orgs</strong>, then use <strong>Jump org</strong> in the top bar to open the same page in the sandbox.</li><li>Need production data in the sandbox? In the Data Loader, open <strong>Copy records to another org</strong>, pick the sandbox under <strong>Copy into…</strong>, paste record IDs or a filter, and click <strong>Copy records</strong>. It copies up to 200 records. You must be logged in to both orgs in this browser.</li></ul>
+<h2 id="prepare-the-load"><a class="anchor" href="#prepare-the-load" aria-hidden="true" tabindex="-1">#</a>Prepare the load</h2>
+<p>You can send the query results straight to the Data Loader, or load a file.</p>
+<h3 id="from-the-query-results"><a class="anchor" href="#from-the-query-results" aria-hidden="true" tabindex="-1">#</a>From the query results</h3>
+<ol><li>In SOQL Studio, click <strong>Data Loader</strong> above the results.</li><li>Under <strong>What do you want to do?</strong>, pick <strong>Update</strong>.</li><li>Type the new values in the <strong>Staging table</strong>. For many different values, edit a copy of your exported file and load that as below. Keep the original as your backup.</li></ol>
+<h3 id="from-a-file"><a class="anchor" href="#from-a-file" aria-hidden="true" tabindex="-1">#</a>From a file</h3>
+<ol><li>Open <strong>Data Loader</strong> under <strong>Records &amp; data</strong>, or press <kbd>Alt</kbd>+<kbd>3</kbd>.</li><li>Pick the operation, such as <strong>Update</strong> or <strong>Insert</strong>, and type the object.</li><li>Drop your Excel or CSV file on the box under <strong>Add your data</strong>. The first row must be column headers. For <strong>Update</strong> and <strong>Delete</strong>, the file needs an Id column.</li></ol>
+<h3 id="map-and-check"><a class="anchor" href="#map-and-check" aria-hidden="true" tabindex="-1">#</a>Map and check</h3>
+<ol><li>Check the <strong>Staging table</strong>. You can edit any cell before you run.</li><li>Under <strong>Map fields &amp; run</strong>, check that each column goes to the right field. Click <strong>Save mapping</strong> so the next file for this object uses it.</li><li>Fix anything SF Lens lists in its checks, such as rows with no Id.</li></ol>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/dataloader.webp" aria-label="Enlarge: Step 1 of the Data Loader with Update picked"><img src="/sflens/assets/img/shots/dataloader.webp" alt="Step 1 of the Data Loader with Update picked" loading="lazy" decoding="async"></button><figcaption>Step 1 of the Data Loader with Update picked</figcaption></figure>
+<h2 id="do-a-dry-run"><a class="anchor" href="#do-a-dry-run" aria-hidden="true" tabindex="-1">#</a>Do a dry run</h2>
+<ol><li>Click <strong>Dry run</strong>. Every row is saved for real, so triggers, flows and validation rules all run, then everything is rolled back.</li><li>Read the summary. Each row is marked <strong>Would succeed</strong> or <strong>Would fail</strong>, and failures are grouped by reason, with their row numbers.</li><li>Fix the data or the mapping, and dry run again until the failures are ones you expect.</li></ol>
+<h2 id="run-it"><a class="anchor" href="#run-it" aria-hidden="true" tabindex="-1">#</a>Run it</h2>
+<ol><li>Check the <strong>Batches</strong> settings. If triggers or flows touch the same parent records, set <strong>Threads</strong> to 1 to avoid <code>UNABLE_TO_LOCK_ROW</code> errors. <strong>Use these</strong> fills in the suggested batch size and threads.</li><li>Click <strong>Run Data Loader</strong>. The dialog shows how many records will change. In production it's marked <strong>Production org</strong>. Confirm.</li><li>Watch the progress. <strong>Stop after this batch</strong> stops cleanly part way.</li><li>Download <strong>Results (.xlsx)</strong> and <strong>Failed rows (.csv)</strong>.</li><li>Fix the failed rows and load that file again.</li><li>Run your query again in SOQL Studio to check the new values.</li></ol>
+<h2 id="if-something-went-wrong"><a class="anchor" href="#if-something-went-wrong" aria-hidden="true" tabindex="-1">#</a>If something went wrong</h2>
+<ul><li><strong>Wrong values</strong>: load the copy you exported first, with <strong>Update</strong>. The old values go back. Triggers and flows run again on that save.</li><li><strong>Deleted the wrong records</strong>: <strong>Delete</strong> moves records to the Recycle Bin. Load their Ids with <strong>Undelete</strong> to bring them back.</li></ul>
+<h2 id="good-to-know"><a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Good to know</h2>
+<ul><li>For a few dozen records, you can edit in SOQL Studio instead. Double-click a cell, or use the pencil in a column header to set a field on every row shown, then click <strong>Save</strong>.</li><li>The Data Loader needs <strong>API Enabled</strong>, and you can only change objects you can create, edit or delete. <strong>Dry run</strong> also needs <strong>Author Apex</strong>.</li><li>Above 2,000 rows, SF Lens uses a <strong>Bulk API 2.0 job</strong> by itself.</li><li><strong>All or none</strong> under <strong>Advanced options</strong> rolls back a whole batch if any row in it fails.</li></ul>
+<h2 id="related"><a class="anchor" href="#related" aria-hidden="true" tabindex="-1">#</a>Related</h2>
+<ul><li><a href="/sflens/docs/soql-studio.html">SOQL Studio</a></li><li><a href="/sflens/docs/data-loader.html">Data Loader</a></li><li><a href="/sflens/docs/automation.html">Automation</a></li></ul>
+      <aside class="docs-feedback"><p><b>Something wrong or missing on this page?</b> Tell us what you looked for, and we'll fix the page.</p><a class="btn btn-ghost btn-sm" href="https://github.com/mohamed-k-farahat/sflens/issues/new?labels=docs&title=Docs%3A%20Update%20or%20import%20many%20records%20safely&body=Page%3A%20https%3A%2F%2Fmohamed-k-farahat.github.io%2Fsflens%2Fdocs%2Fguide-update-many-records.html%0A%0A**What's%20wrong%20or%20missing%3F**%0A%0A" rel="noopener">Suggest a fix</a></aside>
+      <nav class="docs-pager" aria-label="Previous and next"><a class="prev" href="/sflens/docs/guide-why-save-fails.html"><span>Previous</span>A save fails or a field changes by itself</a><a class="next" href="/sflens/docs/guide-before-deleting-a-field.html"><span>Next</span>Check what uses a field, class or flow before you change or delete it</a></nav>
+    </article>
+    <aside class="docs-toc" aria-label="On this page"><p>On this page</p><a href="#find-the-records">Find the records</a><a href="#keep-a-copy-first">Keep a copy first</a><a href="#try-it-in-a-sandbox">Try it in a sandbox</a><a href="#prepare-the-load">Prepare the load</a><a href="#do-a-dry-run">Do a dry run</a><a href="#run-it">Run it</a><a href="#if-something-went-wrong">If something went wrong</a><a href="#good-to-know">Good to know</a><a href="#related">Related</a></aside>
+  </div>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.61.0</span></div>
+    <nav aria-label="Footer">
+      <a href="/sflens/docs/">Docs</a>
+      <a href="/sflens/install.html">Install</a>
+      <a href="/sflens/whats-new.html">What's new</a>
+      <a href="/sflens/privacy.html">Privacy</a>
+      <a href="/sflens/faq.html">FAQ</a>
+      <a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <p class="footer-note">SF Lens is an independent tool. It isn’t made by or affiliated with Salesforce. Salesforce is a trademark of Salesforce, Inc.</p>
+  </div>
+</footer>
+<dialog class="search-dlg" aria-label="Search the site">
+  <div class="search-box"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" placeholder="Search the docs, install guide, questions and releases" aria-label="Search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list"><button class="search-close" type="button" aria-label="Close search">Esc</button></div>
+  <div id="search-results" class="search-results" role="listbox" aria-label="Results"></div>
+  <p class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></p>
+</dialog>
+<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
+<script src="/sflens/assets/js/site.js?v=2.61.0" defer></script>
+</body>
+</html>

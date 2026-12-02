@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A user can't see or edit a record or field · SF Lens</title>
+<meta name="description" content="Find which access step blocks a user, give them only what they need, and undo it if it was wrong.">
+<link rel="canonical" href="https://mohamed-k-farahat.github.io/sflens/docs/guide-user-cant-see-record.html">
+<meta property="og:title" content="A user can't see or edit a record or field · SF Lens">
+<meta property="og:description" content="Find which access step blocks a user, give them only what they need, and undo it if it was wrong.">
+<meta property="og:image" content="https://mohamed-k-farahat.github.io/sflens/assets/img/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5650e8">
+<link rel="icon" href="/sflens/assets/img/icon32.png" sizes="32x32">
+<link rel="alternate" type="application/atom+xml" title="SF Lens releases" href="https://github.com/mohamed-k-farahat/sflens/releases.atom">
+<link rel="apple-touch-icon" href="/sflens/assets/img/icon128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.61.0">
+<script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+</head>
+<body class="page-docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/sflens/" aria-label="SF Lens home"><img src="/sflens/assets/img/icon48.png" alt="" width="28" height="28"><span>SF Lens</span></a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/" aria-current="page">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="search-open" type="button" aria-label="Search the site" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="search-open-text">Search</span><kbd>Ctrl K</kbd></button>
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+      <a class="btn btn-solid btn-sm" href="/sflens/install.html">Get SF Lens</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
+    <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+  </nav>
+</header>
+<main id="main">
+<div class="docs">
+    <button class="docs-nav-toggle" type="button" aria-expanded="false">All docs</button>
+    <nav class="docs-nav" aria-label="Documentation">
+    <button class="docs-search search-open" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Search the docs</span><kbd>/</kbd></button>
+    <div class="docs-group"><p class="docs-group-name">Getting started</p><a href="/sflens/docs/">SF Lens documentation</a><a href="/sflens/docs/the-panel.html">The panel</a></div><div class="docs-group"><p class="docs-group-name">Guides</p><a href="/sflens/docs/guide-user-cant-see-record.html" aria-current="page">A user can't see or edit a record or field</a><a href="/sflens/docs/guide-why-save-fails.html">A save fails or a field changes by itself</a><a href="/sflens/docs/guide-update-many-records.html">Update or import many records safely</a><a href="/sflens/docs/guide-before-deleting-a-field.html">Check what uses a field, class or flow before you change or delete it</a><a href="/sflens/docs/guide-debug-an-error.html">Debug an error a user hit</a><a href="/sflens/docs/guide-sandbox-vs-production.html">Compare a sandbox with production and move a change</a></div><div class="docs-group"><p class="docs-group-name">Records &amp; data</p><a href="/sflens/docs/record-inspector.html">Record Inspector</a><a href="/sflens/docs/soql-studio.html">SOQL Studio</a><a href="/sflens/docs/data-loader.html">Data Loader</a></div><div class="docs-group"><p class="docs-group-name">Automation</p><a href="/sflens/docs/automation.html">Automation</a><a href="/sflens/docs/flows.html">Flows</a><a href="/sflens/docs/event-monitor.html">Event Monitor</a></div><div class="docs-group"><p class="docs-group-name">Code &amp; debugging</p><a href="/sflens/docs/debug-logs.html">Debug Logs</a><a href="/sflens/docs/apex-console.html">Apex Console</a><a href="/sflens/docs/component-studio.html">Component Studio</a><a href="/sflens/docs/rest-explorer.html">REST Explorer</a><a href="/sflens/docs/code-review.html">Code Review</a></div><div class="docs-group"><p class="docs-group-name">Setup &amp; metadata</p><a href="/sflens/docs/metadata-search.html">Metadata Search</a><a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a><a href="/sflens/docs/field-creator.html">Field Creator</a><a href="/sflens/docs/formula-helper.html">Formula Helper</a><a href="/sflens/docs/where-used.html">Where Used</a><a href="/sflens/docs/org-compare.html">Org Compare</a></div><div class="docs-group"><p class="docs-group-name">Users &amp; security</p><a href="/sflens/docs/users.html">Users</a><a href="/sflens/docs/access-debugger.html">Access Debugger</a></div><div class="docs-group"><p class="docs-group-name">Org</p><a href="/sflens/docs/org-health.html">Org Health</a></div><div class="docs-group"><p class="docs-group-name">More</p><a href="/sflens/docs/troubleshooting.html">Troubleshooting</a><a href="/sflens/docs/ai-assistant.html">AI assistant</a><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a><a href="/sflens/docs/settings.html">Settings</a><a href="/sflens/docs/shortcuts.html">Shortcuts and the command palette</a><a href="/sflens/docs/permissions-needed.html">Who can use what</a></div>
+  </nav>
+    <article class="docs-body">
+      <p class="docs-crumb">Guides</p>
+      <h1>A user can't see or edit a record or field</h1>
+      <p class="docs-lede">Find which access step blocks a user, give them only what they need, and undo it if it was wrong.</p>
+      <p>Use this guide when someone tells you &quot;I can't see this account&quot; or &quot;the Edit button is missing&quot;.</p>
+<p>You'll find the exact step that blocks them with <a href="/sflens/docs/access-debugger.html">Access Debugger</a>, fix it with the smallest change, check it worked, and know how to put it back.</p>
+<h2 id="find-out-what-blocks-them"><a class="anchor" href="#find-out-what-blocks-them" aria-hidden="true" tabindex="-1">#</a>Find out what blocks them</h2>
+<ol><li>Open the record the user is talking about in Salesforce. Ask them for the link if you don't have it.</li><li>Open SF Lens and click <strong>Access Debugger</strong> under <strong>Users &amp; security</strong>, or press <kbd>Alt</kbd>+<kbd>9</kbd>. Open the <strong>Why</strong> tab.</li><li>Under <strong>Who?</strong>, start typing the user's name and pick them. For example, Grace Hopper.</li><li>Under <strong>Which record or object?</strong>, click <strong>This page</strong> to use the record you have open.</li><li>If the problem is one field, type it under <strong>Which field?</strong>. Leave it blank to check every field on the object.</li><li>Click <strong>Check access</strong>.</li></ol>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/why.webp" aria-label="Enlarge: The Why tab: Grace Hopper is blocked by record sharing"><img src="/sflens/assets/img/shots/why.webp" alt="The Why tab: Grace Hopper is blocked by record sharing" loading="lazy" decoding="async"></button><figcaption>The Why tab: Grace Hopper is blocked by record sharing</figcaption></figure>
+<p>Read the verdict at the top, then <strong>How to fix</strong>. Each step below it shows what passed:</p>
+<div class="table-wrap"><table><thead><tr><th>Verdict</th><th>What it means</th><th>Where to fix it</th></tr></thead><tbody><tr><td>User is inactive</td><td>The account can't log in</td><td>Users, on the user's card</td></tr><tr><td>Blocked by object permissions</td><td>No Read or Edit on the object</td><td>A permission set or profile</td></tr><tr><td>Blocked by record sharing</td><td>The object is allowed, but not this record</td><td>Sharing in Salesforce Setup</td></tr><tr><td>Blocked by field security</td><td>The object is fine, the field isn't</td><td>Field access in a permission set or profile</td></tr><tr><td>Read only</td><td>They can see it but not edit it</td><td>Depends on the step that gives only Read</td></tr></tbody></table></div>
+<aside class="callout tip"><p><strong>Tip:</strong> If a colleague in the same role can see the record, tick <strong>Compare with another user</strong> and pick them. <strong>What's different</strong> shows the gap between the two.</p></aside>
+<p>If a warning appears above the verdict, Salesforce refused part of the check. The answer may say &quot;blocked&quot; when the user does have access. Fix what the warning lists, then check again.</p>
+<h2 id="choose-the-smallest-fix"><a class="anchor" href="#choose-the-smallest-fix" aria-hidden="true" tabindex="-1">#</a>Choose the smallest fix</h2>
+<p>Give the user what they need and nothing more. A permission set is usually the safest choice, because it affects only the people you assign it to.</p>
+<h3 id="assign-a-permission-set-that-already-gives-it"><a class="anchor" href="#assign-a-permission-set-that-already-gives-it" aria-hidden="true" tabindex="-1">#</a>Assign a permission set that already gives it</h3>
+<ol><li>Open the <strong>Who has it</strong> tab.</li><li>Pick <strong>Object</strong> with the level they need, such as Edit, or <strong>Field</strong> with Read or Edit.</li><li>Type the object or field, pick it, and click <strong>Find who has it</strong>.</li><li>Under <strong>Where it comes from</strong>, look for a permission set that gives it to people in the same job.</li><li>In the <strong>Permission sets</strong> tab, search for that permission set. Under <strong>What would someone gain from it?</strong>, pick the user to see only what's new for them.</li><li>If that list holds nothing you didn't mean to give, click <strong>Give it to</strong> followed by their first name. SF Lens assigns any permission set licence it needs first.</li></ol>
+<h3 id="change-a-permission-set"><a class="anchor" href="#change-a-permission-set" aria-hidden="true" tabindex="-1">#</a>Change a permission set</h3>
+<p>Do this when no existing permission set fits, or when everyone with it should get the access.</p>
+<ol><li>Open the <strong>Permissions</strong> tab.</li><li>In <strong>Add a permission set, profile or group</strong>, add the permission set. The column header shows how many active users it reaches.</li><li>Choose <strong>Fields</strong> (and pick the object) or <strong>Objects</strong>, then click <strong>Show</strong>.</li><li>Change the cell: a field to Read or Edit, or an object to the level they need.</li><li>Click <strong>Review and save</strong>, read each change and how many users it reaches, then confirm.</li></ol>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/permissions.webp" aria-label="Enlarge: Permission sets and a profile side by side in the Permissions tab"><img src="/sflens/assets/img/shots/permissions.webp" alt="Permission sets and a profile side by side in the Permissions tab" loading="lazy" decoding="async"></button><figcaption>Permission sets and a profile side by side in the Permissions tab</figcaption></figure>
+<h3 id="fix-record-sharing"><a class="anchor" href="#fix-record-sharing" aria-hidden="true" tabindex="-1">#</a>Fix record sharing</h3>
+<p>Access Debugger changes permission sets and profiles, not sharing. When the verdict is <strong>Blocked by record sharing</strong>, follow <strong>How to fix</strong> and make the change in Salesforce Setup, for example a sharing rule, the record owner or the user's role.</p>
+<h3 id="reactivate-or-unfreeze-the-user"><a class="anchor" href="#reactivate-or-unfreeze-the-user" aria-hidden="true" tabindex="-1">#</a>Reactivate or unfreeze the user</h3>
+<p>For <strong>User is inactive</strong>, open the user in <a href="/sflens/docs/users.html">Users</a>. Under <strong>Account</strong>, use <strong>Activate</strong> or <strong>Unfreeze</strong> and confirm.</p>
+<h2 id="check-that-it-worked"><a class="anchor" href="#check-that-it-worked" aria-hidden="true" tabindex="-1">#</a>Check that it worked</h2>
+<ol><li>Back in the <strong>Why</strong> tab, click <strong>Check access</strong> again. The verdict should now be <strong>Full access</strong> or <strong>Read only</strong>, as you meant.</li><li>To see the page as they do, open the user in Users and click <strong>Log in as Incognito</strong>. Your own session stays open. This needs <strong>Allow in Incognito</strong> turned on for SF Lens on <code>chrome://extensions</code>.</li><li>Click <strong>Copy</strong> in the Why tab to paste the result into the ticket.</li></ol>
+<h2 id="undo-a-change"><a class="anchor" href="#undo-a-change" aria-hidden="true" tabindex="-1">#</a>Undo a change</h2>
+<ul><li>Right after saving in the Permissions tab, click <strong>Undo</strong> to put everything back.</li><li>Later, open <strong>Users → Change log</strong>. Every change from Permissions, <strong>Give it to</strong> and <strong>Take away</strong> is there, with who made it and what Salesforce answered. Click <strong>Undo</strong> on the entry.</li></ul>
+<h2 id="good-to-know"><a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Good to know</h2>
+<ul><li>Access Debugger needs <strong>View Setup and Configuration</strong>. Saving changes also needs the right to edit permission sets and profiles.</li><li>In production, a red warning shows, and more than 10 changes at once ask you to type the org's name.</li><li>Permission set groups are read only here. Change the permission sets inside them instead.</li></ul>
+<h2 id="related"><a class="anchor" href="#related" aria-hidden="true" tabindex="-1">#</a>Related</h2>
+<ul><li><a href="/sflens/docs/access-debugger.html">Access Debugger</a></li><li><a href="/sflens/docs/users.html">Users</a></li><li><a href="/sflens/docs/permissions-needed.html">Who can use what</a></li></ul>
+      <aside class="docs-feedback"><p><b>Something wrong or missing on this page?</b> Tell us what you looked for, and we'll fix the page.</p><a class="btn btn-ghost btn-sm" href="https://github.com/mohamed-k-farahat/sflens/issues/new?labels=docs&title=Docs%3A%20A%20user%20can't%20see%20or%20edit%20a%20record%20or%20field&body=Page%3A%20https%3A%2F%2Fmohamed-k-farahat.github.io%2Fsflens%2Fdocs%2Fguide-user-cant-see-record.html%0A%0A**What's%20wrong%20or%20missing%3F**%0A%0A" rel="noopener">Suggest a fix</a></aside>
+      <nav class="docs-pager" aria-label="Previous and next"><a class="prev" href="/sflens/docs/the-panel.html"><span>Previous</span>The panel</a><a class="next" href="/sflens/docs/guide-why-save-fails.html"><span>Next</span>A save fails or a field changes by itself</a></nav>
+    </article>
+    <aside class="docs-toc" aria-label="On this page"><p>On this page</p><a href="#find-out-what-blocks-them">Find out what blocks them</a><a href="#choose-the-smallest-fix">Choose the smallest fix</a><a href="#check-that-it-worked">Check that it worked</a><a href="#undo-a-change">Undo a change</a><a href="#good-to-know">Good to know</a><a href="#related">Related</a></aside>
+  </div>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.61.0</span></div>
+    <nav aria-label="Footer">
+      <a href="/sflens/docs/">Docs</a>
+      <a href="/sflens/install.html">Install</a>
+      <a href="/sflens/whats-new.html">What's new</a>
+      <a href="/sflens/privacy.html">Privacy</a>
+      <a href="/sflens/faq.html">FAQ</a>
+      <a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <p class="footer-note">SF Lens is an independent tool. It isn’t made by or affiliated with Salesforce. Salesforce is a trademark of Salesforce, Inc.</p>
+  </div>
+</footer>
+<dialog class="search-dlg" aria-label="Search the site">
+  <div class="search-box"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" placeholder="Search the docs, install guide, questions and releases" aria-label="Search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list"><button class="search-close" type="button" aria-label="Close search">Esc</button></div>
+  <div id="search-results" class="search-results" role="listbox" aria-label="Results"></div>
+  <p class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></p>
+</dialog>
+<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
+<script src="/sflens/assets/js/site.js?v=2.61.0" defer></script>
+</body>
+</html>

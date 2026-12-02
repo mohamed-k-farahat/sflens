@@ -13,11 +13,12 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#5650e8">
 <link rel="icon" href="/sflens/assets/img/icon32.png" sizes="32x32">
+<link rel="alternate" type="application/atom+xml" title="SF Lens releases" href="https://github.com/mohamed-k-farahat/sflens/releases.atom">
 <link rel="apple-touch-icon" href="/sflens/assets/img/icon128.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.60.0">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.61.0">
 <script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 </head>
 <body class="page-docs">
@@ -29,6 +30,7 @@
       <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/" aria-current="page">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
     </nav>
     <div class="topbar-actions">
+      <button class="search-open" type="button" aria-label="Search the site" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="search-open-text">Search</span><kbd>Ctrl K</kbd></button>
       <button class="theme-toggle" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
       <a class="btn btn-solid btn-sm" href="/sflens/install.html">Get SF Lens</a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span><span></span></button>
@@ -42,8 +44,8 @@
 <div class="docs">
     <button class="docs-nav-toggle" type="button" aria-expanded="false">All docs</button>
     <nav class="docs-nav" aria-label="Documentation">
-    <div class="docs-search"><input type="search" placeholder="Search the docs" aria-label="Search the docs" autocomplete="off"><div class="docs-results" hidden></div></div>
-    <div class="docs-group"><p class="docs-group-name">Getting started</p><a href="/sflens/docs/">SF Lens documentation</a><a href="/sflens/docs/the-panel.html">The panel</a></div><div class="docs-group"><p class="docs-group-name">Records &amp; data</p><a href="/sflens/docs/record-inspector.html">Record Inspector</a><a href="/sflens/docs/soql-studio.html">SOQL Studio</a><a href="/sflens/docs/data-loader.html">Data Loader</a></div><div class="docs-group"><p class="docs-group-name">Automation</p><a href="/sflens/docs/automation.html">Automation</a><a href="/sflens/docs/flows.html">Flows</a><a href="/sflens/docs/event-monitor.html">Event Monitor</a></div><div class="docs-group"><p class="docs-group-name">Code &amp; debugging</p><a href="/sflens/docs/debug-logs.html">Debug Logs</a><a href="/sflens/docs/apex-console.html">Apex Console</a><a href="/sflens/docs/component-studio.html">Component Studio</a><a href="/sflens/docs/rest-explorer.html">REST Explorer</a><a href="/sflens/docs/code-review.html">Code Review</a></div><div class="docs-group"><p class="docs-group-name">Setup &amp; metadata</p><a href="/sflens/docs/metadata-search.html">Metadata Search</a><a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a><a href="/sflens/docs/field-creator.html">Field Creator</a><a href="/sflens/docs/formula-helper.html">Formula Helper</a><a href="/sflens/docs/where-used.html">Where Used</a><a href="/sflens/docs/org-compare.html">Org Compare</a></div><div class="docs-group"><p class="docs-group-name">Users &amp; security</p><a href="/sflens/docs/users.html">Users</a><a href="/sflens/docs/access-debugger.html" aria-current="page">Access Debugger</a></div><div class="docs-group"><p class="docs-group-name">Org</p><a href="/sflens/docs/org-health.html">Org Health</a></div><div class="docs-group"><p class="docs-group-name">More</p><a href="/sflens/docs/ai-assistant.html">AI assistant</a><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a><a href="/sflens/docs/settings.html">Settings</a><a href="/sflens/docs/shortcuts.html">Shortcuts and the command palette</a><a href="/sflens/docs/permissions-needed.html">Who can use what</a></div>
+    <button class="docs-search search-open" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Search the docs</span><kbd>/</kbd></button>
+    <div class="docs-group"><p class="docs-group-name">Getting started</p><a href="/sflens/docs/">SF Lens documentation</a><a href="/sflens/docs/the-panel.html">The panel</a></div><div class="docs-group"><p class="docs-group-name">Guides</p><a href="/sflens/docs/guide-user-cant-see-record.html">A user can't see or edit a record or field</a><a href="/sflens/docs/guide-why-save-fails.html">A save fails or a field changes by itself</a><a href="/sflens/docs/guide-update-many-records.html">Update or import many records safely</a><a href="/sflens/docs/guide-before-deleting-a-field.html">Check what uses a field, class or flow before you change or delete it</a><a href="/sflens/docs/guide-debug-an-error.html">Debug an error a user hit</a><a href="/sflens/docs/guide-sandbox-vs-production.html">Compare a sandbox with production and move a change</a></div><div class="docs-group"><p class="docs-group-name">Records &amp; data</p><a href="/sflens/docs/record-inspector.html">Record Inspector</a><a href="/sflens/docs/soql-studio.html">SOQL Studio</a><a href="/sflens/docs/data-loader.html">Data Loader</a></div><div class="docs-group"><p class="docs-group-name">Automation</p><a href="/sflens/docs/automation.html">Automation</a><a href="/sflens/docs/flows.html">Flows</a><a href="/sflens/docs/event-monitor.html">Event Monitor</a></div><div class="docs-group"><p class="docs-group-name">Code &amp; debugging</p><a href="/sflens/docs/debug-logs.html">Debug Logs</a><a href="/sflens/docs/apex-console.html">Apex Console</a><a href="/sflens/docs/component-studio.html">Component Studio</a><a href="/sflens/docs/rest-explorer.html">REST Explorer</a><a href="/sflens/docs/code-review.html">Code Review</a></div><div class="docs-group"><p class="docs-group-name">Setup &amp; metadata</p><a href="/sflens/docs/metadata-search.html">Metadata Search</a><a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a><a href="/sflens/docs/field-creator.html">Field Creator</a><a href="/sflens/docs/formula-helper.html">Formula Helper</a><a href="/sflens/docs/where-used.html">Where Used</a><a href="/sflens/docs/org-compare.html">Org Compare</a></div><div class="docs-group"><p class="docs-group-name">Users &amp; security</p><a href="/sflens/docs/users.html">Users</a><a href="/sflens/docs/access-debugger.html" aria-current="page">Access Debugger</a></div><div class="docs-group"><p class="docs-group-name">Org</p><a href="/sflens/docs/org-health.html">Org Health</a></div><div class="docs-group"><p class="docs-group-name">More</p><a href="/sflens/docs/troubleshooting.html">Troubleshooting</a><a href="/sflens/docs/ai-assistant.html">AI assistant</a><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a><a href="/sflens/docs/settings.html">Settings</a><a href="/sflens/docs/shortcuts.html">Shortcuts and the command palette</a><a href="/sflens/docs/permissions-needed.html">Who can use what</a></div>
   </nav>
     <article class="docs-body">
       <p class="docs-crumb">Users &amp; security</p>
@@ -96,6 +98,7 @@
 <ul><li>Access Debugger needs <strong>View Setup and Configuration</strong>. Saving changes also needs the Salesforce permissions to edit permission sets and profiles. Salesforce refuses anything you can't change, and SF Lens lists it.</li><li>Changes ask first. In production, a red warning shows, and more than 10 changes need the org's name typed.</li><li>When Salesforce won't let SF Lens read part of an answer, SF Lens says so and why, instead of showing &quot;none&quot;.</li></ul>
 <h2 id="related"><a class="anchor" href="#related" aria-hidden="true" tabindex="-1">#</a>Related</h2>
 <ul><li><a href="/sflens/docs/users.html">Users</a></li><li><a href="/sflens/docs/org-health.html">Org Health</a></li><li><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a></li><li><a href="/sflens/docs/permissions-needed.html">Who can use what</a></li></ul>
+      <aside class="docs-feedback"><p><b>Something wrong or missing on this page?</b> Tell us what you looked for, and we'll fix the page.</p><a class="btn btn-ghost btn-sm" href="https://github.com/mohamed-k-farahat/sflens/issues/new?labels=docs&title=Docs%3A%20Access%20Debugger&body=Page%3A%20https%3A%2F%2Fmohamed-k-farahat.github.io%2Fsflens%2Fdocs%2Faccess-debugger.html%0A%0A**What's%20wrong%20or%20missing%3F**%0A%0A" rel="noopener">Suggest a fix</a></aside>
       <nav class="docs-pager" aria-label="Previous and next"><a class="prev" href="/sflens/docs/users.html"><span>Previous</span>Users</a><a class="next" href="/sflens/docs/org-health.html"><span>Next</span>Org Health</a></nav>
     </article>
     <aside class="docs-toc" aria-label="On this page"><p>On this page</p><a href="#open-it">Open it</a><a href="#find-out-why-someone-cant-see-or-edit-a-record">Find out why someone can't see or edit a record</a><a href="#see-who-has-a-permission">See who has a permission</a><a href="#understand-a-permission-set">Understand a permission set</a><a href="#change-permissions-side-by-side">Change permissions side by side</a><a href="#undo-an-access-change-later">Undo an access change later</a><a href="#good-to-know">Good to know</a><a href="#related">Related</a></aside>
@@ -103,7 +106,7 @@
 </main>
 <footer class="footer">
   <div class="footer-in">
-    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.60.0</span></div>
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.61.0</span></div>
     <nav aria-label="Footer">
       <a href="/sflens/docs/">Docs</a>
       <a href="/sflens/install.html">Install</a>
@@ -115,7 +118,12 @@
     <p class="footer-note">SF Lens is an independent tool. It isn’t made by or affiliated with Salesforce. Salesforce is a trademark of Salesforce, Inc.</p>
   </div>
 </footer>
+<dialog class="search-dlg" aria-label="Search the site">
+  <div class="search-box"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" placeholder="Search the docs, install guide, questions and releases" aria-label="Search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list"><button class="search-close" type="button" aria-label="Close search">Esc</button></div>
+  <div id="search-results" class="search-results" role="listbox" aria-label="Results"></div>
+  <p class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></p>
+</dialog>
 <div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
-<script src="/sflens/assets/js/site.js?v=2.60.0" defer></script>
+<script src="/sflens/assets/js/site.js?v=2.61.0" defer></script>
 </body>
 </html>

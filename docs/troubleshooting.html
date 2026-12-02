@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Troubleshooting · SF Lens</title>
+<meta name="description" content="What to do when SF Lens doesn't open, can't sign in, shows a grey dot, or the AI assistant or Claude doesn't answer.">
+<link rel="canonical" href="https://mohamed-k-farahat.github.io/sflens/docs/troubleshooting.html">
+<meta property="og:title" content="Troubleshooting · SF Lens">
+<meta property="og:description" content="What to do when SF Lens doesn't open, can't sign in, shows a grey dot, or the AI assistant or Claude doesn't answer.">
+<meta property="og:image" content="https://mohamed-k-farahat.github.io/sflens/assets/img/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5650e8">
+<link rel="icon" href="/sflens/assets/img/icon32.png" sizes="32x32">
+<link rel="alternate" type="application/atom+xml" title="SF Lens releases" href="https://github.com/mohamed-k-farahat/sflens/releases.atom">
+<link rel="apple-touch-icon" href="/sflens/assets/img/icon128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.61.0">
+<script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+</head>
+<body class="page-docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/sflens/" aria-label="SF Lens home"><img src="/sflens/assets/img/icon48.png" alt="" width="28" height="28"><span>SF Lens</span></a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/" aria-current="page">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="search-open" type="button" aria-label="Search the site" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="search-open-text">Search</span><kbd>Ctrl K</kbd></button>
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+      <a class="btn btn-solid btn-sm" href="/sflens/install.html">Get SF Lens</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
+    <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+  </nav>
+</header>
+<main id="main">
+<div class="docs">
+    <button class="docs-nav-toggle" type="button" aria-expanded="false">All docs</button>
+    <nav class="docs-nav" aria-label="Documentation">
+    <button class="docs-search search-open" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Search the docs</span><kbd>/</kbd></button>
+    <div class="docs-group"><p class="docs-group-name">Getting started</p><a href="/sflens/docs/">SF Lens documentation</a><a href="/sflens/docs/the-panel.html">The panel</a></div><div class="docs-group"><p class="docs-group-name">Guides</p><a href="/sflens/docs/guide-user-cant-see-record.html">A user can't see or edit a record or field</a><a href="/sflens/docs/guide-why-save-fails.html">A save fails or a field changes by itself</a><a href="/sflens/docs/guide-update-many-records.html">Update or import many records safely</a><a href="/sflens/docs/guide-before-deleting-a-field.html">Check what uses a field, class or flow before you change or delete it</a><a href="/sflens/docs/guide-debug-an-error.html">Debug an error a user hit</a><a href="/sflens/docs/guide-sandbox-vs-production.html">Compare a sandbox with production and move a change</a></div><div class="docs-group"><p class="docs-group-name">Records &amp; data</p><a href="/sflens/docs/record-inspector.html">Record Inspector</a><a href="/sflens/docs/soql-studio.html">SOQL Studio</a><a href="/sflens/docs/data-loader.html">Data Loader</a></div><div class="docs-group"><p class="docs-group-name">Automation</p><a href="/sflens/docs/automation.html">Automation</a><a href="/sflens/docs/flows.html">Flows</a><a href="/sflens/docs/event-monitor.html">Event Monitor</a></div><div class="docs-group"><p class="docs-group-name">Code &amp; debugging</p><a href="/sflens/docs/debug-logs.html">Debug Logs</a><a href="/sflens/docs/apex-console.html">Apex Console</a><a href="/sflens/docs/component-studio.html">Component Studio</a><a href="/sflens/docs/rest-explorer.html">REST Explorer</a><a href="/sflens/docs/code-review.html">Code Review</a></div><div class="docs-group"><p class="docs-group-name">Setup &amp; metadata</p><a href="/sflens/docs/metadata-search.html">Metadata Search</a><a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a><a href="/sflens/docs/field-creator.html">Field Creator</a><a href="/sflens/docs/formula-helper.html">Formula Helper</a><a href="/sflens/docs/where-used.html">Where Used</a><a href="/sflens/docs/org-compare.html">Org Compare</a></div><div class="docs-group"><p class="docs-group-name">Users &amp; security</p><a href="/sflens/docs/users.html">Users</a><a href="/sflens/docs/access-debugger.html">Access Debugger</a></div><div class="docs-group"><p class="docs-group-name">Org</p><a href="/sflens/docs/org-health.html">Org Health</a></div><div class="docs-group"><p class="docs-group-name">More</p><a href="/sflens/docs/troubleshooting.html" aria-current="page">Troubleshooting</a><a href="/sflens/docs/ai-assistant.html">AI assistant</a><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a><a href="/sflens/docs/settings.html">Settings</a><a href="/sflens/docs/shortcuts.html">Shortcuts and the command palette</a><a href="/sflens/docs/permissions-needed.html">Who can use what</a></div>
+  </nav>
+    <article class="docs-body">
+      <p class="docs-crumb">More</p>
+      <h1>Troubleshooting</h1>
+      <p class="docs-lede">What to do when SF Lens doesn't open, can't sign in, shows a grey dot, or the AI assistant or Claude doesn't answer.</p>
+      <p>Find the problem you see, then follow the steps under it. Most problems come down to the Salesforce session, a missing permission, or Chrome still running an old copy of SF Lens.</p>
+<h2 id="the-side-tab-doesnt-appear"><a class="anchor" href="#the-side-tab-doesnt-appear" aria-hidden="true" tabindex="-1">#</a>The side tab doesn't appear</h2>
+<p>The slim tab on the right edge of Salesforce pages can be hidden for a few reasons.</p>
+<ol><li>Reload the Salesforce page. Pages that were open before you installed or reloaded SF Lens don't have the tab yet.</li><li>Check that SF Lens is on at <code>chrome://extensions</code>.</li><li>Open <strong>Settings → General</strong> and check that <strong>Edge tab on Salesforce pages</strong> is on.</li><li>Close SF Lens. The tab hides while the side panel or the drawer is open.</li></ol>
+<p>You can always open SF Lens another way: press <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>L</kbd>, or click the SF Lens icon in Chrome's toolbar.</p>
+<h2 id="sign-in-needed-or-a-session-error"><a class="anchor" href="#sign-in-needed-or-a-session-error" aria-hidden="true" tabindex="-1">#</a>&quot;Sign-in needed&quot; or a session error</h2>
+<p>SF Lens uses the Salesforce login you already have in this browser. The badge in the top bar says <strong>Sign-in needed</strong> when it can't use it, and a banner says why.</p>
+<ul><li><strong>No Salesforce session (&quot;sid&quot;) cookie found</strong>: log in to Salesforce in this Chrome profile, then open SF Lens again.</li><li><strong>Salesforce session rejected</strong>: refresh the Salesforce tab. If your session expired, log in again. If it still fails, your org may use API Access Control: see the next section.</li><li><strong>Could not match a Salesforce &quot;sid&quot; cookie</strong>: open a normal Lightning or My Domain page of the org, then try again.</li></ul>
+<p>If the badge says <strong>Not Salesforce</strong>, the tab in front isn't a Salesforce page. SF Lens follows your active tab, so switch to a Salesforce tab.</p>
+<h2 id="your-org-uses-api-access-control"><a class="anchor" href="#your-org-uses-api-access-control" aria-hidden="true" tabindex="-1">#</a>Your org uses API Access Control</h2>
+<p>Orgs with API Access Control block SF Lens from using the browser session. Connect them with OAuth instead, once per org. When the error is about this, the banner shows a <strong>Connect with OAuth</strong> button that takes you to the setting.</p>
+<ol><li>Open <strong>Settings → Orgs</strong> and find <strong>Salesforce login</strong>.</li><li>Open <strong>Set up the Salesforce app (once per org)</strong> and copy the <strong>Callback URL</strong>.</li><li>In Salesforce Setup, create an External Client App (or a Connected App) with OAuth turned on, and paste the Callback URL. The steps in SF Lens list the scopes and options to tick.</li><li>Copy the app's Consumer Key into <strong>Consumer Key (Client ID)</strong>.</li><li>Click <strong>Connect with OAuth</strong> and log in to Salesforce in the window that opens.</li></ol>
+<p>A new app can take about 10 minutes to work. With API Access Control on, an admin must also allow the app in Salesforce. See <a href="/sflens/docs/settings.html">Settings</a>.</p>
+<h2 id="a-tool-shows-a-grey-dot-or-says-you-cant-use-it"><a class="anchor" href="#a-tool-shows-a-grey-dot-or-says-you-cant-use-it" aria-hidden="true" tabindex="-1">#</a>A tool shows a grey dot or says you can't use it</h2>
+<p>A grey dot means your Salesforce user doesn't have the permission the tool needs. An amber dot means you can use part of it. SF Lens works as you, so it can't get around this.</p>
+<ol><li>Open the tool. A note says which permission it needs.</li><li>Click <strong>Copy a note for your admin</strong> and send it to your Salesforce admin.</li><li>When they've given you the permission, open <strong>Settings → Your permissions</strong> and click <strong>Recheck</strong>.</li></ol>
+<p>To see everything at once, click <strong>Check now</strong> under <strong>Check SF Lens on this org</strong> in the same tab. It lists what your user or the org can't use, why, and how to fix it. Nothing is changed. <a href="/sflens/docs/permissions-needed.html">Who can use what</a> lists the permission for every tool.</p>
+<h2 id="changes-dont-show-after-an-update"><a class="anchor" href="#changes-dont-show-after-an-update" aria-hidden="true" tabindex="-1">#</a>Changes don't show after an update</h2>
+<p>Chrome keeps running the old copy of SF Lens until you reload it.</p>
+<ol><li>Check that you unzipped the new version over the old folder, replacing all files.</li><li>Open <code>chrome://extensions</code> and click the round reload arrow on SF Lens.</li><li>Close and reopen the SF Lens panel. Reload any Salesforce page where you use the drawer.</li></ol>
+<p>SF Lens tells you when this is the problem:</p>
+<ul><li>&quot;SF Lens was updated, so this window still has the old version&quot;: click <strong>Reload SF Lens</strong> in the banner, or close and reopen the side panel.</li><li>&quot;SF Lens was updated, but Chrome is still running the old version&quot;: do step 2 above.</li></ul>
+<p>The bottom of <strong>Settings → General</strong> shows the version you're running.</p>
+<h2 id="chrome-asks-you-to-disable-developer-mode-extensions"><a class="anchor" href="#chrome-asks-you-to-disable-developer-mode-extensions" aria-hidden="true" tabindex="-1">#</a>Chrome asks you to disable developer mode extensions</h2>
+<p>Chrome shows this prompt because SF Lens is installed from a folder, not from the Chrome Web Store. Choose to keep SF Lens. If you disabled it by mistake, turn it back on at <code>chrome://extensions</code>.</p>
+<p>Don't move or delete the SF Lens folder. Chrome loads SF Lens from it every time it starts.</p>
+<h2 id="the-ai-assistant-isnt-answering"><a class="anchor" href="#the-ai-assistant-isnt-answering" aria-hidden="true" tabindex="-1">#</a>The AI assistant isn't answering</h2>
+<p>The AI assistant is off until you turn it on. Read the message in the dialog, then:</p>
+<ul><li><strong>Turn on the AI assistant in Settings first</strong>: open <strong>Settings → AI</strong> and switch on <strong>Turn on the AI assistant</strong>. Pollinations works with no key.</li><li><strong>Didn't accept your API key</strong>: paste the key again in <strong>Settings → AI</strong>. Each key field says where to get one.</li><li><strong>Free usage limit</strong>: wait the time the message gives. Pollinations allows one answer every 45 seconds. Adding a free Groq or Gemini key lets SF Lens switch when one is busy.</li><li><strong>Too much for the free tier</strong>: ask about less at once, or use Gemini or Claude for big objects and long logs.</li><li><strong>Took too long, or is having trouble</strong>: try again, or pick another provider.</li><li><strong>The answer stopped part way</strong>: click <strong>Get the rest</strong>.</li></ul>
+<p>Closing the dialog doesn't stop an answer. Reopen it, or wait for the &quot;answer is ready&quot; note. See <a href="/sflens/docs/ai-assistant.html">AI assistant</a>.</p>
+<h2 id="claude-says-sf-lens-isnt-connected"><a class="anchor" href="#claude-says-sf-lens-isnt-connected" aria-hidden="true" tabindex="-1">#</a>Claude says SF Lens isn't connected</h2>
+<p>Claude reaches your org through SF Lens in Chrome, so Chrome must be open with your org in a tab.</p>
+<ol><li>In SF Lens, open <strong>Settings → AI</strong> and check that <strong>Connect to Claude</strong> is switched on.</li><li>Read the status line under it, and do what it says.</li></ol>
+<div class="table-wrap"><table><thead><tr><th>Status</th><th>What to do</th></tr></thead><tbody><tr><td>The SF Lens connector isn't set up yet</td><td>Follow the setup in <a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a>, then click <strong>Try again</strong></td></tr><tr><td>The connector is installed for a different SF Lens Id</td><td>Put the <strong>SF Lens extension Id</strong> shown there in the connector's settings in Claude, restart Claude, then click <strong>Try again</strong></td></tr><tr><td>Chrome needs your OK</td><td>Switch <strong>Connect to Claude</strong> on again and allow it</td></tr><tr><td>The connector stopped</td><td>Click <strong>Try again</strong></td></tr><tr><td>Connector ready</td><td>Open Claude, desktop or Claude Code, and ask again</td></tr></tbody></table></div>
+<h3 id="on-windows-native-messaging-host-not-found"><a class="anchor" href="#on-windows-native-messaging-host-not-found" aria-hidden="true" tabindex="-1">#</a>On Windows: &quot;native messaging host not found&quot;</h3>
+<p>Claude desktop can't register the connector with Chrome by itself on Windows.</p>
+<ol><li>Press <kbd>Win</kbd>+<kbd>R</kbd>.</li><li>Paste <code>%USERPROFILE%\.sf-lens\register-chrome.cmd</code> and press <kbd>Enter</kbd>.</li><li>When the black window says it's done, click <strong>Try again</strong> in SF Lens.</li></ol>
+<p>If Windows can't find the file, install the connector in Claude first, restart Claude, then try again.</p>
+<h2 id="still-stuck"><a class="anchor" href="#still-stuck" aria-hidden="true" tabindex="-1">#</a>Still stuck?</h2>
+<p>Use <a href="/sflens/report.html">Report a problem</a>. Inside SF Lens, <strong>Settings → General → Report a problem</strong> fills in your SF Lens version and tool for you. Nothing from your org is added unless you choose to.</p>
+      <aside class="docs-feedback"><p><b>Something wrong or missing on this page?</b> Tell us what you looked for, and we'll fix the page.</p><a class="btn btn-ghost btn-sm" href="https://github.com/mohamed-k-farahat/sflens/issues/new?labels=docs&title=Docs%3A%20Troubleshooting&body=Page%3A%20https%3A%2F%2Fmohamed-k-farahat.github.io%2Fsflens%2Fdocs%2Ftroubleshooting.html%0A%0A**What's%20wrong%20or%20missing%3F**%0A%0A" rel="noopener">Suggest a fix</a></aside>
+      <nav class="docs-pager" aria-label="Previous and next"><a class="prev" href="/sflens/docs/org-health.html"><span>Previous</span>Org Health</a><a class="next" href="/sflens/docs/ai-assistant.html"><span>Next</span>AI assistant</a></nav>
+    </article>
+    <aside class="docs-toc" aria-label="On this page"><p>On this page</p><a href="#the-side-tab-doesnt-appear">The side tab doesn't appear</a><a href="#sign-in-needed-or-a-session-error">&quot;Sign-in needed&quot; or a session error</a><a href="#your-org-uses-api-access-control">Your org uses API Access Control</a><a href="#a-tool-shows-a-grey-dot-or-says-you-cant-use-it">A tool shows a grey dot or says you can't use it</a><a href="#changes-dont-show-after-an-update">Changes don't show after an update</a><a href="#chrome-asks-you-to-disable-developer-mode-extensions">Chrome asks you to disable developer mode extensions</a><a href="#the-ai-assistant-isnt-answering">The AI assistant isn't answering</a><a href="#claude-says-sf-lens-isnt-connected">Claude says SF Lens isn't connected</a><a href="#still-stuck">Still stuck?</a></aside>
+  </div>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.61.0</span></div>
+    <nav aria-label="Footer">
+      <a href="/sflens/docs/">Docs</a>
+      <a href="/sflens/install.html">Install</a>
+      <a href="/sflens/whats-new.html">What's new</a>
+      <a href="/sflens/privacy.html">Privacy</a>
+      <a href="/sflens/faq.html">FAQ</a>
+      <a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <p class="footer-note">SF Lens is an independent tool. It isn’t made by or affiliated with Salesforce. Salesforce is a trademark of Salesforce, Inc.</p>
+  </div>
+</footer>
+<dialog class="search-dlg" aria-label="Search the site">
+  <div class="search-box"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" placeholder="Search the docs, install guide, questions and releases" aria-label="Search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list"><button class="search-close" type="button" aria-label="Close search">Esc</button></div>
+  <div id="search-results" class="search-results" role="listbox" aria-label="Results"></div>
+  <p class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></p>
+</dialog>
+<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
+<script src="/sflens/assets/js/site.js?v=2.61.0" defer></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Debug an error a user hit · SF Lens</title>
+<meta name="description" content="Record a debug log while the user repeats the error, read it in a minute, then reproduce and test the fix in the Apex Console.">
+<link rel="canonical" href="https://mohamed-k-farahat.github.io/sflens/docs/guide-debug-an-error.html">
+<meta property="og:title" content="Debug an error a user hit · SF Lens">
+<meta property="og:description" content="Record a debug log while the user repeats the error, read it in a minute, then reproduce and test the fix in the Apex Console.">
+<meta property="og:image" content="https://mohamed-k-farahat.github.io/sflens/assets/img/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5650e8">
+<link rel="icon" href="/sflens/assets/img/icon32.png" sizes="32x32">
+<link rel="alternate" type="application/atom+xml" title="SF Lens releases" href="https://github.com/mohamed-k-farahat/sflens/releases.atom">
+<link rel="apple-touch-icon" href="/sflens/assets/img/icon128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.61.0">
+<script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+</head>
+<body class="page-docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/sflens/" aria-label="SF Lens home"><img src="/sflens/assets/img/icon48.png" alt="" width="28" height="28"><span>SF Lens</span></a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/" aria-current="page">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="search-open" type="button" aria-label="Search the site" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="search-open-text">Search</span><kbd>Ctrl K</kbd></button>
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+      <a class="btn btn-solid btn-sm" href="/sflens/install.html">Get SF Lens</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
+    <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+  </nav>
+</header>
+<main id="main">
+<div class="docs">
+    <button class="docs-nav-toggle" type="button" aria-expanded="false">All docs</button>
+    <nav class="docs-nav" aria-label="Documentation">
+    <button class="docs-search search-open" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Search the docs</span><kbd>/</kbd></button>
+    <div class="docs-group"><p class="docs-group-name">Getting started</p><a href="/sflens/docs/">SF Lens documentation</a><a href="/sflens/docs/the-panel.html">The panel</a></div><div class="docs-group"><p class="docs-group-name">Guides</p><a href="/sflens/docs/guide-user-cant-see-record.html">A user can't see or edit a record or field</a><a href="/sflens/docs/guide-why-save-fails.html">A save fails or a field changes by itself</a><a href="/sflens/docs/guide-update-many-records.html">Update or import many records safely</a><a href="/sflens/docs/guide-before-deleting-a-field.html">Check what uses a field, class or flow before you change or delete it</a><a href="/sflens/docs/guide-debug-an-error.html" aria-current="page">Debug an error a user hit</a><a href="/sflens/docs/guide-sandbox-vs-production.html">Compare a sandbox with production and move a change</a></div><div class="docs-group"><p class="docs-group-name">Records &amp; data</p><a href="/sflens/docs/record-inspector.html">Record Inspector</a><a href="/sflens/docs/soql-studio.html">SOQL Studio</a><a href="/sflens/docs/data-loader.html">Data Loader</a></div><div class="docs-group"><p class="docs-group-name">Automation</p><a href="/sflens/docs/automation.html">Automation</a><a href="/sflens/docs/flows.html">Flows</a><a href="/sflens/docs/event-monitor.html">Event Monitor</a></div><div class="docs-group"><p class="docs-group-name">Code &amp; debugging</p><a href="/sflens/docs/debug-logs.html">Debug Logs</a><a href="/sflens/docs/apex-console.html">Apex Console</a><a href="/sflens/docs/component-studio.html">Component Studio</a><a href="/sflens/docs/rest-explorer.html">REST Explorer</a><a href="/sflens/docs/code-review.html">Code Review</a></div><div class="docs-group"><p class="docs-group-name">Setup &amp; metadata</p><a href="/sflens/docs/metadata-search.html">Metadata Search</a><a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a><a href="/sflens/docs/field-creator.html">Field Creator</a><a href="/sflens/docs/formula-helper.html">Formula Helper</a><a href="/sflens/docs/where-used.html">Where Used</a><a href="/sflens/docs/org-compare.html">Org Compare</a></div><div class="docs-group"><p class="docs-group-name">Users &amp; security</p><a href="/sflens/docs/users.html">Users</a><a href="/sflens/docs/access-debugger.html">Access Debugger</a></div><div class="docs-group"><p class="docs-group-name">Org</p><a href="/sflens/docs/org-health.html">Org Health</a></div><div class="docs-group"><p class="docs-group-name">More</p><a href="/sflens/docs/troubleshooting.html">Troubleshooting</a><a href="/sflens/docs/ai-assistant.html">AI assistant</a><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a><a href="/sflens/docs/settings.html">Settings</a><a href="/sflens/docs/shortcuts.html">Shortcuts and the command palette</a><a href="/sflens/docs/permissions-needed.html">Who can use what</a></div>
+  </nav>
+    <article class="docs-body">
+      <p class="docs-crumb">Guides</p>
+      <h1>Debug an error a user hit</h1>
+      <p class="docs-lede">Record a debug log while the user repeats the error, read it in a minute, then reproduce and test the fix in the Apex Console.</p>
+      <p>Use this guide when a user reports an Apex error, a &quot;flow failed&quot; message or a screen that breaks, and the cause isn't obvious from the error text.</p>
+<p>You'll record a log of what they do with <a href="/sflens/docs/debug-logs.html">Debug Logs</a>, read it, then reproduce the problem safely in the <a href="/sflens/docs/apex-console.html">Apex Console</a>.</p>
+<h2 id="collect-the-details"><a class="anchor" href="#collect-the-details" aria-hidden="true" tabindex="-1">#</a>Collect the details</h2>
+<p>Ask the user for:</p>
+<ul><li>The exact error text, or a screenshot of it.</li><li>The record they were on. A link is best.</li><li>What they clicked, and roughly when.</li></ul>
+<p>If the error names a validation rule, or the save simply fails with a message, start with <a href="/sflens/docs/guide-why-save-fails.html">A save fails or a field changes by itself</a> instead.</p>
+<h2 id="record-a-log-while-they-repeat-it"><a class="anchor" href="#record-a-log-while-they-repeat-it" aria-hidden="true" tabindex="-1">#</a>Record a log while they repeat it</h2>
+<p>Salesforce only writes a log while logging is on for that user.</p>
+<ol><li>Open <strong>Users</strong> under <strong>Users &amp; security</strong>, or press <kbd>Alt</kbd>+<kbd>8</kbd>.</li><li>In <strong>Find users</strong>, type the user's name, for example Ada Lovelace, and click them to open their card.</li><li>On their card, click <strong>Log their actions (30 min)</strong>.</li><li>Ask the user to do the same thing again.</li><li>Open <strong>Debug Logs</strong>, or press <kbd>Alt</kbd>+<kbd>6</kbd>, and click <strong>Refresh</strong>.</li><li>Type the user's name in <strong>Filter logs…</strong>. A red dot marks a run that didn't succeed.</li></ol>
+<aside class="callout tip"><p><strong>Tip:</strong> If you can repeat the error yourself, click <strong>Log my actions (30 min)</strong> in Debug Logs instead, then do it in Salesforce.</p></aside>
+<p>To see the page exactly as the user does, click <strong>Log in as Incognito</strong> on their card. Your own session stays open. Turn on <strong>Allow in Incognito</strong> for SF Lens on <code>chrome://extensions</code> first.</p>
+<h2 id="read-the-log"><a class="anchor" href="#read-the-log" aria-hidden="true" tabindex="-1">#</a>Read the log</h2>
+<p>Click the log in the list. SF Lens reads it and shows four tiles: <strong>Duration</strong>, <strong>Errors</strong>, <strong>Queries</strong> and <strong>Closest limit</strong>.</p>
+<ol><li>Open <strong>Errors</strong>. Each exception has its type, message and line number. That line is where to look first.</li><li>Check <strong>Closest limit</strong>. A limit near 100% means the error is probably a governor limit, such as too many queries.</li><li>Look for <strong>Same query run in a loop</strong>. It shows a query that ran many times, and how often.</li><li>Read <strong>Performance</strong> to see the order things ran in: code units, methods, queries, DML and flows. <strong>Slowest</strong> shows where the time went.</li><li>Read <strong>Debug output</strong> for the <code>System.debug</code> lines. Type in <strong>Filter debug lines…</strong> to find one.</li></ol>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/logs.webp" aria-label="Enlarge: A debug log: duration, errors, queries, closest limit and the performance timeline"><img src="/sflens/assets/img/shots/logs.webp" alt="A debug log: duration, errors, queries, closest limit and the performance timeline" loading="lazy" decoding="async"></button><figcaption>A debug log: duration, errors, queries, closest limit and the performance timeline</figcaption></figure>
+<p>If the AI assistant is on, <strong>Summarise with AI</strong> gives a short account of what happened and what went wrong.</p>
+<h3 id="when-a-flow-failed"><a class="anchor" href="#when-a-flow-failed" aria-hidden="true" tabindex="-1">#</a>When a flow failed</h3>
+<ol><li>Open the flow in <strong>Flows</strong>.</li><li>In <strong>Trace a run</strong>, open <strong>Or paste a debug log</strong>, paste the log and click <strong>Show this run</strong>. The path turns green on the diagram, and the run stops at the step that failed.</li><li>Got a flow error email? Paste it into <strong>Debug an error</strong> and click <strong>Diagnose with AI</strong>. The answer names the failing step, the cause and the fix.</li></ol>
+<h2 id="reproduce-it-in-the-apex-console"><a class="anchor" href="#reproduce-it-in-the-apex-console" aria-hidden="true" tabindex="-1">#</a>Reproduce it in the Apex Console</h2>
+<p>Reproduce the failing step with code, so you can try a fix without asking the user again.</p>
+<p>Write the smallest code that does what the user did. For example, this saves the same record with the same value:</p>
+<pre class="code" data-lang="apex"><code>Account acc = [SELECT Id, Rating FROM Account WHERE Name = 'Acme' LIMIT 1];
+acc.Rating = 'Hot';
+update acc;</code></pre>
+<ol><li>Open <strong>Apex Console</strong> under <strong>Code &amp; debugging</strong>, or press <kbd>Alt</kbd>+<kbd>7</kbd>.</li><li>Type or paste your code in the editor. A moment after you stop typing, Salesforce's compiler checks it, and errors show on your line numbers.</li><li>Click <strong>Dry run</strong>. The code runs and then everything is rolled back. No records are saved, no emails are sent and no jobs are queued.</li><li>Read the report. <strong>Summary</strong> shows what ran because of the change. <strong>Errors</strong> and <strong>Raw log</strong> show the failure.</li></ol>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/apex.webp" aria-label="Enlarge: The Apex Console with a short snippet, ready for Dry run or Run"><img src="/sflens/assets/img/shots/apex.webp" alt="The Apex Console with a short snippet, ready for Dry run or Run" loading="lazy" decoding="async"></button><figcaption>The Apex Console with a short snippet, ready for Dry run or Run</figcaption></figure>
+<aside class="callout careful"><p><strong>Careful:</strong> Callouts to other systems and platform events can't be rolled back. SF Lens warns you before a dry run that would do either.</p></aside>
+<p>Code in the Apex Console runs as you, with your access. If the error only happens for the user, the cause may be their access. Check it with <a href="/sflens/docs/access-debugger.html">Access Debugger</a>.</p>
+<h2 id="fix-it-and-check"><a class="anchor" href="#fix-it-and-check" aria-hidden="true" tabindex="-1">#</a>Fix it and check</h2>
+<ol><li>Fix the code, flow or data, in a sandbox first when you can.</li><li>Dry run the same code again. The <strong>Compare</strong> tab puts this run next to an earlier one from <strong>Recent runs</strong>.</li><li>If you changed Apex, open <strong>Run Apex tests</strong>, tick the test classes and click <strong>Run selected</strong>. Check <strong>Code coverage</strong> too: Salesforce needs 75% to deploy.</li><li>Ask the user to try again while their logging is still on, and check the new log.</li></ol>
+<h2 id="good-to-know"><a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Good to know</h2>
+<ul><li>Debug Logs needs <strong>View All Data</strong>. Logging another user's actions also needs <strong>Manage Users</strong>. The Apex Console needs <strong>Author Apex</strong>.</li><li>The log list shows the 25 most recent logs. Click <strong>Refresh</strong> to see new ones.</li><li>No log? Check the user did the action after logging was turned on, then click <strong>Refresh</strong>.</li><li>In production, <strong>Run</strong> in the Apex Console asks first, because changes are real and there's no undo. Use <strong>Dry run</strong>.</li></ul>
+<h2 id="related"><a class="anchor" href="#related" aria-hidden="true" tabindex="-1">#</a>Related</h2>
+<ul><li><a href="/sflens/docs/debug-logs.html">Debug Logs</a></li><li><a href="/sflens/docs/apex-console.html">Apex Console</a></li><li><a href="/sflens/docs/flows.html">Flows</a></li><li><a href="/sflens/docs/users.html">Users</a></li></ul>
+      <aside class="docs-feedback"><p><b>Something wrong or missing on this page?</b> Tell us what you looked for, and we'll fix the page.</p><a class="btn btn-ghost btn-sm" href="https://github.com/mohamed-k-farahat/sflens/issues/new?labels=docs&title=Docs%3A%20Debug%20an%20error%20a%20user%20hit&body=Page%3A%20https%3A%2F%2Fmohamed-k-farahat.github.io%2Fsflens%2Fdocs%2Fguide-debug-an-error.html%0A%0A**What's%20wrong%20or%20missing%3F**%0A%0A" rel="noopener">Suggest a fix</a></aside>
+      <nav class="docs-pager" aria-label="Previous and next"><a class="prev" href="/sflens/docs/guide-before-deleting-a-field.html"><span>Previous</span>Check what uses a field, class or flow before you change or delete it</a><a class="next" href="/sflens/docs/guide-sandbox-vs-production.html"><span>Next</span>Compare a sandbox with production and move a change</a></nav>
+    </article>
+    <aside class="docs-toc" aria-label="On this page"><p>On this page</p><a href="#collect-the-details">Collect the details</a><a href="#record-a-log-while-they-repeat-it">Record a log while they repeat it</a><a href="#read-the-log">Read the log</a><a href="#reproduce-it-in-the-apex-console">Reproduce it in the Apex Console</a><a href="#fix-it-and-check">Fix it and check</a><a href="#good-to-know">Good to know</a><a href="#related">Related</a></aside>
+  </div>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.61.0</span></div>
+    <nav aria-label="Footer">
+      <a href="/sflens/docs/">Docs</a>
+      <a href="/sflens/install.html">Install</a>
+      <a href="/sflens/whats-new.html">What's new</a>
+      <a href="/sflens/privacy.html">Privacy</a>
+      <a href="/sflens/faq.html">FAQ</a>
+      <a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <p class="footer-note">SF Lens is an independent tool. It isn’t made by or affiliated with Salesforce. Salesforce is a trademark of Salesforce, Inc.</p>
+  </div>
+</footer>
+<dialog class="search-dlg" aria-label="Search the site">
+  <div class="search-box"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" placeholder="Search the docs, install guide, questions and releases" aria-label="Search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list"><button class="search-close" type="button" aria-label="Close search">Esc</button></div>
+  <div id="search-results" class="search-results" role="listbox" aria-label="Results"></div>
+  <p class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></p>
+</dialog>
+<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
+<script src="/sflens/assets/js/site.js?v=2.61.0" defer></script>
+</body>
+</html>

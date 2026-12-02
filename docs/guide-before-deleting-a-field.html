@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check what uses a field, class or flow before you change or delete it · SF Lens</title>
+<meta name="description" content="List everything that depends on a field, Apex class or flow, check the places Salesforce doesn't track, and keep a way back.">
+<link rel="canonical" href="https://mohamed-k-farahat.github.io/sflens/docs/guide-before-deleting-a-field.html">
+<meta property="og:title" content="Check what uses a field, class or flow before you change or delete it · SF Lens">
+<meta property="og:description" content="List everything that depends on a field, Apex class or flow, check the places Salesforce doesn't track, and keep a way back.">
+<meta property="og:image" content="https://mohamed-k-farahat.github.io/sflens/assets/img/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5650e8">
+<link rel="icon" href="/sflens/assets/img/icon32.png" sizes="32x32">
+<link rel="alternate" type="application/atom+xml" title="SF Lens releases" href="https://github.com/mohamed-k-farahat/sflens/releases.atom">
+<link rel="apple-touch-icon" href="/sflens/assets/img/icon128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.61.0">
+<script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+</head>
+<body class="page-docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/sflens/" aria-label="SF Lens home"><img src="/sflens/assets/img/icon48.png" alt="" width="28" height="28"><span>SF Lens</span></a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/" aria-current="page">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="search-open" type="button" aria-label="Search the site" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="search-open-text">Search</span><kbd>Ctrl K</kbd></button>
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+      <a class="btn btn-solid btn-sm" href="/sflens/install.html">Get SF Lens</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
+    <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+  </nav>
+</header>
+<main id="main">
+<div class="docs">
+    <button class="docs-nav-toggle" type="button" aria-expanded="false">All docs</button>
+    <nav class="docs-nav" aria-label="Documentation">
+    <button class="docs-search search-open" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Search the docs</span><kbd>/</kbd></button>
+    <div class="docs-group"><p class="docs-group-name">Getting started</p><a href="/sflens/docs/">SF Lens documentation</a><a href="/sflens/docs/the-panel.html">The panel</a></div><div class="docs-group"><p class="docs-group-name">Guides</p><a href="/sflens/docs/guide-user-cant-see-record.html">A user can't see or edit a record or field</a><a href="/sflens/docs/guide-why-save-fails.html">A save fails or a field changes by itself</a><a href="/sflens/docs/guide-update-many-records.html">Update or import many records safely</a><a href="/sflens/docs/guide-before-deleting-a-field.html" aria-current="page">Check what uses a field, class or flow before you change or delete it</a><a href="/sflens/docs/guide-debug-an-error.html">Debug an error a user hit</a><a href="/sflens/docs/guide-sandbox-vs-production.html">Compare a sandbox with production and move a change</a></div><div class="docs-group"><p class="docs-group-name">Records &amp; data</p><a href="/sflens/docs/record-inspector.html">Record Inspector</a><a href="/sflens/docs/soql-studio.html">SOQL Studio</a><a href="/sflens/docs/data-loader.html">Data Loader</a></div><div class="docs-group"><p class="docs-group-name">Automation</p><a href="/sflens/docs/automation.html">Automation</a><a href="/sflens/docs/flows.html">Flows</a><a href="/sflens/docs/event-monitor.html">Event Monitor</a></div><div class="docs-group"><p class="docs-group-name">Code &amp; debugging</p><a href="/sflens/docs/debug-logs.html">Debug Logs</a><a href="/sflens/docs/apex-console.html">Apex Console</a><a href="/sflens/docs/component-studio.html">Component Studio</a><a href="/sflens/docs/rest-explorer.html">REST Explorer</a><a href="/sflens/docs/code-review.html">Code Review</a></div><div class="docs-group"><p class="docs-group-name">Setup &amp; metadata</p><a href="/sflens/docs/metadata-search.html">Metadata Search</a><a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a><a href="/sflens/docs/field-creator.html">Field Creator</a><a href="/sflens/docs/formula-helper.html">Formula Helper</a><a href="/sflens/docs/where-used.html">Where Used</a><a href="/sflens/docs/org-compare.html">Org Compare</a></div><div class="docs-group"><p class="docs-group-name">Users &amp; security</p><a href="/sflens/docs/users.html">Users</a><a href="/sflens/docs/access-debugger.html">Access Debugger</a></div><div class="docs-group"><p class="docs-group-name">Org</p><a href="/sflens/docs/org-health.html">Org Health</a></div><div class="docs-group"><p class="docs-group-name">More</p><a href="/sflens/docs/troubleshooting.html">Troubleshooting</a><a href="/sflens/docs/ai-assistant.html">AI assistant</a><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a><a href="/sflens/docs/settings.html">Settings</a><a href="/sflens/docs/shortcuts.html">Shortcuts and the command palette</a><a href="/sflens/docs/permissions-needed.html">Who can use what</a></div>
+  </nav>
+    <article class="docs-body">
+      <p class="docs-crumb">Guides</p>
+      <h1>Check what uses a field, class or flow before you change or delete it</h1>
+      <p class="docs-lede">List everything that depends on a field, Apex class or flow, check the places Salesforce doesn't track, and keep a way back.</p>
+      <p>Use this guide before you delete, rename or change the type of a field, or retire an Apex class or a flow.</p>
+<p><a href="/sflens/docs/where-used.html">Where Used</a> lists what depends on a field. <a href="/sflens/docs/metadata-search.html">Metadata Search</a> finds classes, triggers and flows, and what each one uses. Nothing in this guide changes the org.</p>
+<h2 id="check-a-field"><a class="anchor" href="#check-a-field" aria-hidden="true" tabindex="-1">#</a>Check a field</h2>
+<ol><li>Open <strong>Where Used</strong> under <strong>Setup &amp; metadata</strong>, or press <kbd>Ctrl</kbd>+<kbd>K</kbd> and type &quot;where used&quot;. In Record Inspector, the share icon next to a field opens it too.</li><li>Type the object, such as <code>Account</code>, then the field's API name, such as <code>Region__c</code>. Results appear as soon as both are filled.</li><li>Read the verdict at the top: <strong>Safe to change</strong>, <strong>Change with care</strong>, <strong>Widely used</strong> or <strong>Couldn't check everything</strong>.</li><li>Read the list under the tiles. It names each Apex class, flow, validation rule, layout and formula that uses the field.</li><li>Click <strong>Copy list</strong> and paste it into your ticket or change plan.</li></ol>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/where-used.webp" aria-label="Enlarge: Where Used for Account.Industry: 3 places use this field"><img src="/sflens/assets/img/shots/where-used.webp" alt="Where Used for Account.Industry: 3 places use this field" loading="lazy" decoding="async"></button><figcaption>Where Used for Account.Industry: 3 places use this field</figcaption></figure>
+<p>If the verdict is <strong>Couldn't check everything</strong>, Salesforce refused part of the search. SF Lens never calls the field safe in that case. Fix the permission it names, then check again.</p>
+<h3 id="check-what-metadata-cant-show"><a class="anchor" href="#check-what-metadata-cant-show" aria-hidden="true" tabindex="-1">#</a>Check what metadata can't show</h3>
+<p>Salesforce doesn't track every use of a field as a dependency. Check these yourself:</p>
+<ol><li><strong>Flows, step by step.</strong> Open <strong>Flows</strong> and type <code>Account.Region__c</code>. Click <strong>Search inside flows</strong>. Each match says whether the flow sets, reads or decides on the field.</li><li><strong>Field names inside Apex text.</strong> Open <strong>Metadata Search</strong>, type the field's API name and tick <strong>Also search inside Apex code</strong>. This finds classes and triggers that mention it anywhere, including inside strings.</li><li><strong>Data.</strong> In Record Inspector, open the <strong>Field usage</strong> tab on a record of that object. It shows how many records fill each field.</li><li><strong>Reports, list views and integrations.</strong> These aren't tracked as dependencies. Ask the people who own them before you delete the field.</li></ol>
+<aside class="callout careful"><p><strong>Careful:</strong> &quot;Safe to change&quot; means nothing in your metadata references the field. A report, a list view or an integration may still use it.</p></aside>
+<h2 id="find-fields-you-can-clean-up"><a class="anchor" href="#find-fields-you-can-clean-up" aria-hidden="true" tabindex="-1">#</a>Find fields you can clean up</h2>
+<ol><li>In <strong>Where Used</strong>, type the object.</li><li>Click <strong>Find unused fields on this object</strong>.</li><li>Click <strong>Read flows</strong> if it's offered, so every flow counts.</li><li>Click a verdict such as <strong>Unused</strong> to show only those fields, then <strong>Excel</strong> to share the list.</li></ol>
+<p>A field marked <strong>Not referenced</strong> still has data. An integration or a data load may fill it, so ask around first.</p>
+<h2 id="check-an-apex-class-or-trigger"><a class="anchor" href="#check-an-apex-class-or-trigger" aria-hidden="true" tabindex="-1">#</a>Check an Apex class or trigger</h2>
+<ol><li>Open <strong>Metadata Search</strong> under <strong>Setup &amp; metadata</strong>.</li><li>Type at least two characters of the name and pick <strong>Apex</strong> or <strong>Triggers</strong> to narrow the results.</li><li>On the result, click <strong>Where is it used? What does it use?</strong> to see its dependencies in both directions.</li><li>Tick <strong>Also search inside Apex code</strong> to find every class and trigger that mentions the name in its code, such as a method call.</li><li>Click <strong>View code</strong> to read it in SF Lens.</li></ol>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/metadata-search.webp" aria-label="Enlarge: Metadata Search groups results into Apex classes, triggers and flows"><img src="/sflens/assets/img/shots/metadata-search.webp" alt="Metadata Search groups results into Apex classes, triggers and flows" loading="lazy" decoding="async"></button><figcaption>Metadata Search groups results into Apex classes, triggers and flows</figcaption></figure>
+<h2 id="check-a-flow"><a class="anchor" href="#check-a-flow" aria-hidden="true" tabindex="-1">#</a>Check a flow</h2>
+<ol><li>Open <strong>Flows</strong> under <strong>Automation</strong>, or press <kbd>Alt</kbd>+<kbd>5</kbd>, and find the flow by name. Tick <strong>Include inactive</strong> if it's switched off.</li><li>Read <strong>When it runs</strong> to see what starts it.</li><li>Read <strong>Where it's used</strong>, for example which flows start this one as a subflow.</li><li>In <strong>Metadata Search</strong>, pick <strong>Flows</strong>, find the flow and click <strong>Where is it used? What does it use?</strong>.</li><li>For a record-triggered flow, open <strong>Automation</strong> for its object to see where it sits in the save order.</li></ol>
+<h2 id="keep-a-way-back"><a class="anchor" href="#keep-a-way-back" aria-hidden="true" tabindex="-1">#</a>Keep a way back</h2>
+<ul><li>Download what you're about to change. In <strong>Deploy &amp; Download</strong>, open <strong>Download</strong>, choose the type, click <strong>Pick…</strong>, tick the item, then <strong>Use selected</strong> and <strong>Download .zip</strong>. You can deploy that .zip again later.</li><li>Make the change in a sandbox first, then move it with <a href="/sflens/docs/guide-sandbox-vs-production.html">Compare a sandbox with production</a>.</li><li>SF Lens doesn't delete fields. When you're sure, delete the field in Object Manager. Salesforce keeps deleted custom fields for a while, so check Setup if you need it back.</li></ul>
+<h2 id="good-to-know"><a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Good to know</h2>
+<ul><li>Where Used, Metadata Search and Flows need <strong>View Setup and Configuration</strong>. Downloading metadata needs <strong>Modify Metadata</strong>.</li><li>Only custom fields appear in the unused field finder, because standard fields can't be deleted.</li><li>Each type in Metadata Search shows up to 25 matches. Type more of the name if you don't see what you want.</li><li>Code search uses Salesforce's own search. If the org doesn't offer it, SF Lens says so.</li></ul>
+<h2 id="related"><a class="anchor" href="#related" aria-hidden="true" tabindex="-1">#</a>Related</h2>
+<ul><li><a href="/sflens/docs/where-used.html">Where Used</a></li><li><a href="/sflens/docs/metadata-search.html">Metadata Search</a></li><li><a href="/sflens/docs/flows.html">Flows</a></li><li><a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a></li></ul>
+      <aside class="docs-feedback"><p><b>Something wrong or missing on this page?</b> Tell us what you looked for, and we'll fix the page.</p><a class="btn btn-ghost btn-sm" href="https://github.com/mohamed-k-farahat/sflens/issues/new?labels=docs&title=Docs%3A%20Check%20what%20uses%20a%20field%2C%20class%20or%20flow%20before%20you%20change%20or%20delete%20it&body=Page%3A%20https%3A%2F%2Fmohamed-k-farahat.github.io%2Fsflens%2Fdocs%2Fguide-before-deleting-a-field.html%0A%0A**What's%20wrong%20or%20missing%3F**%0A%0A" rel="noopener">Suggest a fix</a></aside>
+      <nav class="docs-pager" aria-label="Previous and next"><a class="prev" href="/sflens/docs/guide-update-many-records.html"><span>Previous</span>Update or import many records safely</a><a class="next" href="/sflens/docs/guide-debug-an-error.html"><span>Next</span>Debug an error a user hit</a></nav>
+    </article>
+    <aside class="docs-toc" aria-label="On this page"><p>On this page</p><a href="#check-a-field">Check a field</a><a href="#find-fields-you-can-clean-up">Find fields you can clean up</a><a href="#check-an-apex-class-or-trigger">Check an Apex class or trigger</a><a href="#check-a-flow">Check a flow</a><a href="#keep-a-way-back">Keep a way back</a><a href="#good-to-know">Good to know</a><a href="#related">Related</a></aside>
+  </div>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.61.0</span></div>
+    <nav aria-label="Footer">
+      <a href="/sflens/docs/">Docs</a>
+      <a href="/sflens/install.html">Install</a>
+      <a href="/sflens/whats-new.html">What's new</a>
+      <a href="/sflens/privacy.html">Privacy</a>
+      <a href="/sflens/faq.html">FAQ</a>
+      <a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <p class="footer-note">SF Lens is an independent tool. It isn’t made by or affiliated with Salesforce. Salesforce is a trademark of Salesforce, Inc.</p>
+  </div>
+</footer>
+<dialog class="search-dlg" aria-label="Search the site">
+  <div class="search-box"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" placeholder="Search the docs, install guide, questions and releases" aria-label="Search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list"><button class="search-close" type="button" aria-label="Close search">Esc</button></div>
+  <div id="search-results" class="search-results" role="listbox" aria-label="Results"></div>
+  <p class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></p>
+</dialog>
+<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
+<script src="/sflens/assets/js/site.js?v=2.61.0" defer></script>
+</body>
+</html>

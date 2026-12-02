@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A save fails or a field changes by itself · SF Lens</title>
+<meta name="description" content="Find the validation rule, flow or trigger behind a save error or a field that changes on its own.">
+<link rel="canonical" href="https://mohamed-k-farahat.github.io/sflens/docs/guide-why-save-fails.html">
+<meta property="og:title" content="A save fails or a field changes by itself · SF Lens">
+<meta property="og:description" content="Find the validation rule, flow or trigger behind a save error or a field that changes on its own.">
+<meta property="og:image" content="https://mohamed-k-farahat.github.io/sflens/assets/img/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5650e8">
+<link rel="icon" href="/sflens/assets/img/icon32.png" sizes="32x32">
+<link rel="alternate" type="application/atom+xml" title="SF Lens releases" href="https://github.com/mohamed-k-farahat/sflens/releases.atom">
+<link rel="apple-touch-icon" href="/sflens/assets/img/icon128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.61.0">
+<script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+</head>
+<body class="page-docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/sflens/" aria-label="SF Lens home"><img src="/sflens/assets/img/icon48.png" alt="" width="28" height="28"><span>SF Lens</span></a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/" aria-current="page">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="search-open" type="button" aria-label="Search the site" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="search-open-text">Search</span><kbd>Ctrl K</kbd></button>
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+      <a class="btn btn-solid btn-sm" href="/sflens/install.html">Get SF Lens</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
+    <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+  </nav>
+</header>
+<main id="main">
+<div class="docs">
+    <button class="docs-nav-toggle" type="button" aria-expanded="false">All docs</button>
+    <nav class="docs-nav" aria-label="Documentation">
+    <button class="docs-search search-open" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Search the docs</span><kbd>/</kbd></button>
+    <div class="docs-group"><p class="docs-group-name">Getting started</p><a href="/sflens/docs/">SF Lens documentation</a><a href="/sflens/docs/the-panel.html">The panel</a></div><div class="docs-group"><p class="docs-group-name">Guides</p><a href="/sflens/docs/guide-user-cant-see-record.html">A user can't see or edit a record or field</a><a href="/sflens/docs/guide-why-save-fails.html" aria-current="page">A save fails or a field changes by itself</a><a href="/sflens/docs/guide-update-many-records.html">Update or import many records safely</a><a href="/sflens/docs/guide-before-deleting-a-field.html">Check what uses a field, class or flow before you change or delete it</a><a href="/sflens/docs/guide-debug-an-error.html">Debug an error a user hit</a><a href="/sflens/docs/guide-sandbox-vs-production.html">Compare a sandbox with production and move a change</a></div><div class="docs-group"><p class="docs-group-name">Records &amp; data</p><a href="/sflens/docs/record-inspector.html">Record Inspector</a><a href="/sflens/docs/soql-studio.html">SOQL Studio</a><a href="/sflens/docs/data-loader.html">Data Loader</a></div><div class="docs-group"><p class="docs-group-name">Automation</p><a href="/sflens/docs/automation.html">Automation</a><a href="/sflens/docs/flows.html">Flows</a><a href="/sflens/docs/event-monitor.html">Event Monitor</a></div><div class="docs-group"><p class="docs-group-name">Code &amp; debugging</p><a href="/sflens/docs/debug-logs.html">Debug Logs</a><a href="/sflens/docs/apex-console.html">Apex Console</a><a href="/sflens/docs/component-studio.html">Component Studio</a><a href="/sflens/docs/rest-explorer.html">REST Explorer</a><a href="/sflens/docs/code-review.html">Code Review</a></div><div class="docs-group"><p class="docs-group-name">Setup &amp; metadata</p><a href="/sflens/docs/metadata-search.html">Metadata Search</a><a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a><a href="/sflens/docs/field-creator.html">Field Creator</a><a href="/sflens/docs/formula-helper.html">Formula Helper</a><a href="/sflens/docs/where-used.html">Where Used</a><a href="/sflens/docs/org-compare.html">Org Compare</a></div><div class="docs-group"><p class="docs-group-name">Users &amp; security</p><a href="/sflens/docs/users.html">Users</a><a href="/sflens/docs/access-debugger.html">Access Debugger</a></div><div class="docs-group"><p class="docs-group-name">Org</p><a href="/sflens/docs/org-health.html">Org Health</a></div><div class="docs-group"><p class="docs-group-name">More</p><a href="/sflens/docs/troubleshooting.html">Troubleshooting</a><a href="/sflens/docs/ai-assistant.html">AI assistant</a><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a><a href="/sflens/docs/settings.html">Settings</a><a href="/sflens/docs/shortcuts.html">Shortcuts and the command palette</a><a href="/sflens/docs/permissions-needed.html">Who can use what</a></div>
+  </nav>
+    <article class="docs-body">
+      <p class="docs-crumb">Guides</p>
+      <h1>A save fails or a field changes by itself</h1>
+      <p class="docs-lede">Find the validation rule, flow or trigger behind a save error or a field that changes on its own.</p>
+      <p>Use this guide when a user gets an error on save, or when a field ends up with a value nobody typed.</p>
+<p>Both have the same first question: what runs when this record saves? <a href="/sflens/docs/automation.html">Automation</a> shows it, <a href="/sflens/docs/flows.html">Flows</a> shows what a flow did, and <a href="/sflens/docs/debug-logs.html">Debug Logs</a> shows everything a real save did.</p>
+<h2 id="find-what-blocks-a-save"><a class="anchor" href="#find-what-blocks-a-save" aria-hidden="true" tabindex="-1">#</a>Find what blocks a save</h2>
+<ol><li>Ask the user for the exact error text, or reproduce it yourself. For example <code>FIELD_CUSTOM_VALIDATION_EXCEPTION: Enterprise accounts require a billing country</code>.</li><li>Open the record in Salesforce, then click <strong>Automation</strong> in the sidebar, or press <kbd>Alt</kbd>+<kbd>4</kbd>. It loads the record's object.</li><li>Click <strong>Why did it fail?</strong> in the header, paste the error and click <strong>Diagnose</strong>. The answer names the rule, flow or trigger that caused it. This needs an <a href="/sflens/docs/ai-assistant.html">AI provider</a>.</li><li>No AI? Type a few words of the error in <strong>Filter by name, message or event…</strong>. Validation rules match on their error message, so the rule shows up on its own.</li><li>Click <strong>View formula</strong> on the rule, or <strong>View code</strong> on a trigger, to see the condition.</li></ol>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/automation.webp" aria-label="Enlarge: Automation shows the save order: before-save flows, triggers, then validation rules"><img src="/sflens/assets/img/shots/automation.webp" alt="Automation shows the save order: before-save flows, triggers, then validation rules" loading="lazy" decoding="async"></button><figcaption>Automation shows the save order: before-save flows, triggers, then validation rules</figcaption></figure>
+<h3 id="check-who-else-the-rule-stops"><a class="anchor" href="#check-who-else-the-rule-stops" aria-hidden="true" tabindex="-1">#</a>Check who else the rule stops</h3>
+<p>Before you change a validation rule, see who it would block.</p>
+<ol><li>Find the rule under <strong>Active Validation Rules</strong>.</li><li>Click <strong>Test on records</strong>. The Formula Helper shows which of the 20 most recent records would be <strong>Blocked</strong> on their next save. Nothing is saved.</li></ol>
+<p>If the rule is right and the data is wrong, fix the record. If the rule is too strict, change it in Setup with <strong>Open in Setup</strong>.</p>
+<aside class="callout tip"><p><strong>Tip:</strong> Editing a field in the <a href="/sflens/docs/record-inspector.html">Record Inspector</a> gives the same answer. If Salesforce refuses, the message names the validation rule and what ran before the save stopped.</p></aside>
+<h2 id="find-what-changes-a-field"><a class="anchor" href="#find-what-changes-a-field" aria-hidden="true" tabindex="-1">#</a>Find what changes a field</h2>
+<ol><li>Open the record and click <strong>Record Inspector</strong>, or press <kbd>Alt</kbd>+<kbd>1</kbd>.</li><li>Click <strong>Snapshot</strong> under the record header.</li><li>In Salesforce, do what the user did: edit and save the record, or change a related record.</li><li>Click <strong>Diff vs snapshot</strong>. You see each field that changed, with its old and new value.</li><li>If field history tracking is on for the object, the <strong>History</strong> tab shows who changed the field before, and when.</li></ol>
+<p>Now find what wrote the value:</p>
+<ol><li>In <strong>Automation</strong>, read the <strong>Save order</strong>. Before-Save Flows, Before Apex Triggers, After Apex Triggers and After-Save Flows can all set fields. Click <strong>Inspect this flow</strong> or <strong>View code</strong> to look inside each one.</li><li>Open <strong>Flows</strong> (<kbd>Alt</kbd>+<kbd>5</kbd>) and type the field, such as <code>Account.Status__c</code>. Click <strong>Search inside flows</strong>. Each match says how the flow uses it, for example that it sets the field. Open a match to see the step highlighted on the diagram.</li><li>Flows on other objects can change this record too. In Automation, scroll to <strong>Flows elsewhere that change</strong> this object's records and click <strong>Find them</strong>.</li></ol>
+<h2 id="watch-a-real-save"><a class="anchor" href="#watch-a-real-save" aria-hidden="true" tabindex="-1">#</a>Watch a real save</h2>
+<p>When reading the setup isn't enough, record a save and see what really ran.</p>
+<h3 id="trace-a-flow"><a class="anchor" href="#trace-a-flow" aria-hidden="true" tabindex="-1">#</a>Trace a flow</h3>
+<ol><li>Open the flow in <strong>Flows</strong>. In <strong>Trace a run</strong>, click <strong>Start tracing</strong>. Flow logging is on for 30 minutes.</li><li>Save the record in Salesforce.</li><li>Click <strong>Show the latest run</strong>. The path turns green on the diagram, with the values it set. A failed run stops at the step that failed.</li></ol>
+<p>For a record-triggered flow, <strong>Predict the path</strong> shows whether it would run for a given record without saving anything.</p>
+<h3 id="read-a-debug-log"><a class="anchor" href="#read-a-debug-log" aria-hidden="true" tabindex="-1">#</a>Read a debug log</h3>
+<ol><li>Open <strong>Debug Logs</strong> (<kbd>Alt</kbd>+<kbd>6</kbd>) and click <strong>Log my actions (30 min)</strong>.</li><li>Save the record in Salesforce.</li><li>Click <strong>Refresh</strong> and open the newest log. A red dot marks a run that didn't succeed.</li><li>Read <strong>Errors</strong> for the exception and its line, and <strong>Performance</strong> for the triggers and flows that ran, in order.</li></ol>
+<p>If the problem only happens for one user, open them in <a href="/sflens/docs/users.html">Users</a> and click <strong>Log their actions (30 min)</strong> instead. Ask them to try again, then refresh Debug Logs.</p>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/logs.webp" aria-label="Enlarge: A debug log: errors, queries, the closest limit and the performance timeline"><img src="/sflens/assets/img/shots/logs.webp" alt="A debug log: errors, queries, the closest limit and the performance timeline" loading="lazy" decoding="async"></button><figcaption>A debug log: errors, queries, the closest limit and the performance timeline</figcaption></figure>
+<h2 id="fix-it"><a class="anchor" href="#fix-it" aria-hidden="true" tabindex="-1">#</a>Fix it</h2>
+<ul><li>Make the change in a sandbox first when you can. See <a href="/sflens/docs/guide-sandbox-vs-production.html">Compare a sandbox with production</a>.</li><li><strong>Open in Flow Builder</strong> or <strong>Open in Setup</strong> takes you to the item in Salesforce.</li><li>After the fix, save the record again and check it with <strong>Diff vs snapshot</strong> or a new log.</li></ul>
+<h2 id="good-to-know"><a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Good to know</h2>
+<ul><li>Automation, Flows and Record Inspector only read. Nothing in this guide changes the org until you save a record.</li><li>Automation and Flows need <strong>View Setup and Configuration</strong>. <strong>Test on records</strong> needs <strong>Author Apex</strong>. Debug Logs needs <strong>View All Data</strong>, and logging another user's actions also needs <strong>Manage Users</strong>.</li><li>If SF Lens couldn't read part of the automation, it says which part and why. It never shows that part as empty.</li><li>Snapshots live only in the open panel. If you close SF Lens, take a new one.</li></ul>
+<h2 id="related"><a class="anchor" href="#related" aria-hidden="true" tabindex="-1">#</a>Related</h2>
+<ul><li><a href="/sflens/docs/automation.html">Automation</a></li><li><a href="/sflens/docs/flows.html">Flows</a></li><li><a href="/sflens/docs/debug-logs.html">Debug Logs</a></li><li><a href="/sflens/docs/record-inspector.html">Record Inspector</a></li></ul>
+      <aside class="docs-feedback"><p><b>Something wrong or missing on this page?</b> Tell us what you looked for, and we'll fix the page.</p><a class="btn btn-ghost btn-sm" href="https://github.com/mohamed-k-farahat/sflens/issues/new?labels=docs&title=Docs%3A%20A%20save%20fails%20or%20a%20field%20changes%20by%20itself&body=Page%3A%20https%3A%2F%2Fmohamed-k-farahat.github.io%2Fsflens%2Fdocs%2Fguide-why-save-fails.html%0A%0A**What's%20wrong%20or%20missing%3F**%0A%0A" rel="noopener">Suggest a fix</a></aside>
+      <nav class="docs-pager" aria-label="Previous and next"><a class="prev" href="/sflens/docs/guide-user-cant-see-record.html"><span>Previous</span>A user can't see or edit a record or field</a><a class="next" href="/sflens/docs/guide-update-many-records.html"><span>Next</span>Update or import many records safely</a></nav>
+    </article>
+    <aside class="docs-toc" aria-label="On this page"><p>On this page</p><a href="#find-what-blocks-a-save">Find what blocks a save</a><a href="#find-what-changes-a-field">Find what changes a field</a><a href="#watch-a-real-save">Watch a real save</a><a href="#fix-it">Fix it</a><a href="#good-to-know">Good to know</a><a href="#related">Related</a></aside>
+  </div>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.61.0</span></div>
+    <nav aria-label="Footer">
+      <a href="/sflens/docs/">Docs</a>
+      <a href="/sflens/install.html">Install</a>
+      <a href="/sflens/whats-new.html">What's new</a>
+      <a href="/sflens/privacy.html">Privacy</a>
+      <a href="/sflens/faq.html">FAQ</a>
+      <a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <p class="footer-note">SF Lens is an independent tool. It isn’t made by or affiliated with Salesforce. Salesforce is a trademark of Salesforce, Inc.</p>
+  </div>
+</footer>
+<dialog class="search-dlg" aria-label="Search the site">
+  <div class="search-box"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" placeholder="Search the docs, install guide, questions and releases" aria-label="Search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list"><button class="search-close" type="button" aria-label="Close search">Esc</button></div>
+  <div id="search-results" class="search-results" role="listbox" aria-label="Results"></div>
+  <p class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></p>
+</dialog>
+<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
+<script src="/sflens/assets/js/site.js?v=2.61.0" defer></script>
+</body>
+</html>

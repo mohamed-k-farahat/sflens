@@ -13,11 +13,12 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#5650e8">
 <link rel="icon" href="/sflens/assets/img/icon32.png" sizes="32x32">
+<link rel="alternate" type="application/atom+xml" title="SF Lens releases" href="https://github.com/mohamed-k-farahat/sflens/releases.atom">
 <link rel="apple-touch-icon" href="/sflens/assets/img/icon128.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.60.0">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.61.0">
 <script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 </head>
 <body class="">
@@ -29,6 +30,7 @@
       <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/">Docs</a><a href="/sflens/install.html" aria-current="page">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
     </nav>
     <div class="topbar-actions">
+      <button class="search-open" type="button" aria-label="Search the site" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="search-open-text">Search</span><kbd>Ctrl K</kbd></button>
       <button class="theme-toggle" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
       <a class="btn btn-solid btn-sm" href="/sflens/install.html">Get SF Lens</a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span><span></span></button>
@@ -47,10 +49,10 @@
 <div class="narrow" style="padding-bottom:80px">
   <div class="dl-card">
     <div>
-      <h2>SF Lens 2.60.0</h2>
+      <h2 id="sf-lens-version">SF Lens 2.61.0</h2>
       <p>One zip: the extension, the optional Claude connector, and a short guide. Free.</p>
     </div>
-    <a class="btn btn-solid" href="https://github.com/mohamed-k-farahat/sflens/releases/download/v2.60.0/SF-Lens-2.60.0.zip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>Download the zip</a>
+    <a class="btn btn-solid" href="https://github.com/mohamed-k-farahat/sflens/releases/download/v2.61.0/SF-Lens-2.61.0.zip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>Download the zip</a>
   </div>
 
   <ol class="how">
@@ -72,7 +74,7 @@
     </li>
     <li>
       <h3>Load SF Lens</h3>
-      <p>Click <strong>Load unpacked</strong> and choose the folder named <code>SF Lens 2.60.0</code>: the one with <code>manifest.json</code> inside it.</p>
+      <p>Click <strong>Load unpacked</strong> and choose the folder named <code>SF Lens 2.61.0</code>: the one with <code>manifest.json</code> inside it.</p>
     </li>
     <li>
       <h3>Pin it</h3>
@@ -87,7 +89,8 @@
 
   <aside class="callout"><p>If Chrome asks about <strong>developer mode extensions</strong> when it starts, choose to keep SF Lens. It’s there because SF Lens is installed from a folder rather than from the Chrome Web Store.</p></aside>
 
-  <h2 style="font-size:28px;margin:48px 0 12px">Update to a new version</h2>
+  <h2 id="update" style="font-size:28px;margin:48px 0 12px">Update to a new version</h2>
+  <p>Chrome doesn’t update SF Lens for you, because it’s installed from a zip. From version 2.61, SF Lens tells you on Home when a new version is out, with a Download button. You can also <a href="/sflens/whats-new.html#get-notified">watch the releases on GitHub</a>.</p>
   <ol class="plain-steps">
     <li>Download the new zip and unzip it over the old folder, replacing all files.</li>
     <li>On <code>chrome://extensions</code>, click the round reload arrow on SF Lens.</li>
@@ -95,7 +98,7 @@
   </ol>
   <p>Your settings, saved queries, saved orgs and favourites stay. Home shows what’s new in the version you just installed, and <a href="/sflens/whats-new.html">What’s new</a> lists every release.</p>
 
-  <h2 style="font-size:28px;margin:48px 0 12px">Before you start</h2>
+  <h2 id="before-you-start" style="font-size:28px;margin:48px 0 12px">Before you start</h2>
   <ul class="plain-list">
     <li><strong>Try it in a sandbox first.</strong> SF Lens works in production too, and anything that changes data asks first and asks again in production.</li>
     <li><strong>You need API Enabled</strong> on your Salesforce user. Some tools need more, like View Setup and Configuration or Author Apex: <a href="/sflens/docs/permissions-needed.html">see who can use what</a>.</li>
@@ -106,7 +109,7 @@
 </main>
 <footer class="footer">
   <div class="footer-in">
-    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.60.0</span></div>
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.61.0</span></div>
     <nav aria-label="Footer">
       <a href="/sflens/docs/">Docs</a>
       <a href="/sflens/install.html">Install</a>
@@ -118,7 +121,12 @@
     <p class="footer-note">SF Lens is an independent tool. It isn’t made by or affiliated with Salesforce. Salesforce is a trademark of Salesforce, Inc.</p>
   </div>
 </footer>
+<dialog class="search-dlg" aria-label="Search the site">
+  <div class="search-box"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" placeholder="Search the docs, install guide, questions and releases" aria-label="Search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list"><button class="search-close" type="button" aria-label="Close search">Esc</button></div>
+  <div id="search-results" class="search-results" role="listbox" aria-label="Results"></div>
+  <p class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></p>
+</dialog>
 <div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
-<script src="/sflens/assets/js/site.js?v=2.60.0" defer></script>
+<script src="/sflens/assets/js/site.js?v=2.61.0" defer></script>
 </body>
 </html>
