@@ -1,11 +1,11 @@
 {
-  "version": "2.61.2",
+  "version": "2.61.3",
   "date": "2026-12-03",
   "kind": "Update",
   "highlights": [
-    "New versions show up the same day"
+    "Settings tabs, slimmer"
   ],
-  "download": "https://github.com/mohamed-k-farahat/sflens/releases/download/v2.61.2/SF-Lens-2.61.2.zip",
-  "notes": "https://mohamed-k-farahat.github.io/sflens/whats-new.html#v2-61-2",
+  "download": "https://github.com/mohamed-k-farahat/sflens/releases/download/v2.61.3/SF-Lens-2.61.3.zip",
+  "notes": "https://mohamed-k-farahat.github.io/sflens/whats-new.html#v2-61-3",
   "update": "https://mohamed-k-farahat.github.io/sflens/install.html#update"
 }
