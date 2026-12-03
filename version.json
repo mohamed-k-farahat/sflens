@@ -1,11 +1,11 @@
 {
-  "version": "2.61.3",
+  "version": "2.61.4",
   "date": "2026-12-03",
   "kind": "Update",
   "highlights": [
-    "Settings tabs, slimmer"
+    "Old refusals clear themselves"
   ],
-  "download": "https://github.com/mohamed-k-farahat/sflens/releases/download/v2.61.3/SF-Lens-2.61.3.zip",
-  "notes": "https://mohamed-k-farahat.github.io/sflens/whats-new.html#v2-61-3",
+  "download": "https://github.com/mohamed-k-farahat/sflens/releases/download/v2.61.4/SF-Lens-2.61.4.zip",
+  "notes": "https://mohamed-k-farahat.github.io/sflens/whats-new.html#v2-61-4",
   "update": "https://mohamed-k-farahat.github.io/sflens/install.html#update"
 }
