@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.65.1">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.66.0">
 <script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 </head>
 <body class="page-docs">
@@ -53,9 +53,9 @@
       <p class="docs-lede">Find Apex classes, triggers, flows, fields, validation rules, objects and components by name, or search inside Apex code.</p>
       <p>Metadata Search finds anything in your org's setup by name, as you type. Look for &quot;Invoice&quot; and you get every Apex class, trigger, flow, custom field, validation rule, object, Lightning web component and Visualforce page with that word in its name, grouped by type. Turn on code search to also find the classes and triggers that mention it inside their code.</p>
 <h2 id="open-it"><a class="anchor" href="#open-it" aria-hidden="true" tabindex="-1">#</a>Open it</h2>
-<ul><li>In the sidebar, open <strong>Setup &amp; metadata</strong> and click <strong>Metadata Search</strong>.</li><li>Press <kbd>Ctrl</kbd>+<kbd>K</kbd> and type &quot;metadata search&quot;.</li></ul>
+<ul><li>In the sidebar, open <strong>Setup &amp; metadata</strong> and click <strong>Metadata Search</strong>.</li><li>Press <kbd>Ctrl</kbd>+<kbd>K</kbd> and type &quot;metadata search&quot;.</li><li>Press <kbd>Ctrl</kbd>+<kbd>K</kbd>, type any name, and pick the last line, <strong>Search metadata for &quot;…&quot;</strong>. It opens Metadata Search with that name already searched.</li></ul>
 <h2 id="search-by-name"><a class="anchor" href="#search-by-name" aria-hidden="true" tabindex="-1">#</a>Search by name</h2>
-<ol><li>Type at least two characters in the search box, for example <code>Account</code> or <code>Territory</code>. Results update as you type.</li><li>To narrow the results, pick a type: <strong>All</strong>, <strong>Apex</strong>, <strong>Triggers</strong>, <strong>Flows</strong>, <strong>Fields</strong>, <strong>Validation</strong>, <strong>Objects</strong>, <strong>LWC</strong> or <strong>Visualforce</strong>.</li><li>Scan the groups. Each result shows its name and useful details, such as the object a trigger or field belongs to, or whether a flow or validation rule is inactive.</li></ol>
+<ol><li>Type at least two characters in the search box, for example <code>Account</code> or <code>Territory</code>. Results update as you type. A full API name works too: <code>Region__c</code>, <code>Account.Region__c</code> or a managed field such as <code>acme__Region__c</code>.</li><li>To narrow the results, pick a type: <strong>All</strong>, <strong>Apex</strong>, <strong>Triggers</strong>, <strong>Flows</strong>, <strong>Fields</strong>, <strong>Validation</strong>, <strong>Objects</strong>, <strong>LWC</strong> or <strong>Visualforce</strong>.</li><li>Scan the groups. Each result shows its name and useful details, such as the object a trigger or field belongs to, or whether a flow or validation rule is inactive.</li></ol>
 <figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/metadata-search.webp" aria-label="Enlarge: Searching for &quot;Account&quot;: results grouped into Apex classes, triggers and flows"><img src="/sflens/assets/img/shots/metadata-search.webp" alt="Searching for &quot;Account&quot;: results grouped into Apex classes, triggers and flows" loading="lazy" decoding="async"></button><figcaption>Searching for &quot;Account&quot;: results grouped into Apex classes, triggers and flows</figcaption></figure>
 <h2 id="search-inside-apex-code"><a class="anchor" href="#search-inside-apex-code" aria-hidden="true" tabindex="-1">#</a>Search inside Apex code</h2>
 <p>Tick <strong>Also search inside Apex code</strong> to find classes and triggers that mention your term anywhere in their code, not just in their name. These results show as &quot;Apex class, mentions your term&quot; or &quot;Apex trigger, mentions your term&quot;.</p>
@@ -65,7 +65,7 @@
 <p>Each result has buttons on the right:</p>
 <ul><li><strong>View code</strong> (classes and triggers) or <strong>View formula</strong> (validation rules) opens it in SF Lens.</li><li><strong>Where is it used? What does it use?</strong> shows its dependencies in both directions.</li><li><strong>Open in Component Studio</strong> (Lightning web components and Visualforce pages) loads it there to preview or edit.</li><li><strong>Open in Salesforce</strong> opens it where you'd edit it: Setup for most items, Flow Builder for flows.</li></ul>
 <h2 id="good-to-know"><a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Good to know</h2>
-<ul><li>Metadata Search needs <strong>View Setup and Configuration</strong>.</li><li>Search by name looks for your text anywhere in the name, so <code>count</code> finds <code>AccountHandler</code>.</li><li>Each type shows up to 25 matches. If what you want isn't there, type more of the name.</li><li>Code search uses Salesforce's own search. If an org doesn't offer it, SF Lens says &quot;Code search isn't available in this org.&quot;</li></ul>
+<ul><li>Metadata Search needs <strong>View Setup and Configuration</strong>.</li><li>Search by name looks for your text anywhere in the name, so <code>count</code> finds <code>AccountHandler</code>.</li><li>Each type shows 25 matches first. When there are more, its group says so and offers <strong>Show all</strong>, which reads up to 2,000 of that type.</li><li>Code search uses Salesforce's own search. If an org doesn't offer it, SF Lens says &quot;Code search isn't available in this org.&quot;</li></ul>
 <h2 id="related"><a class="anchor" href="#related" aria-hidden="true" tabindex="-1">#</a>Related</h2>
 <ul><li><a href="/sflens/docs/where-used.html">Where Used</a></li><li><a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a></li><li><a href="/sflens/docs/component-studio.html">Component Studio</a></li><li><a href="/sflens/docs/flows.html">Flows</a></li><li><a href="/sflens/docs/code-review.html">Code Review</a></li></ul>
       <p class="docs-feedback">Something wrong or missing on this page? <a href="https://github.com/mohamed-k-farahat/sflens/issues/new?labels=docs&title=Docs%3A%20Metadata%20Search&body=Page%3A%20https%3A%2F%2Fmohamed-k-farahat.github.io%2Fsflens%2Fdocs%2Fmetadata-search.html%0A%0A**What's%20wrong%20or%20missing%3F**%0A%0A" rel="noopener">Suggest a fix</a></p>
@@ -76,7 +76,7 @@
 </main>
 <footer class="footer">
   <div class="footer-in">
-    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.65.1</span></div>
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.66.0</span></div>
     <nav aria-label="Footer">
       <a href="/sflens/docs/">Docs</a>
       <a href="/sflens/install.html">Install</a>
@@ -94,6 +94,6 @@
   <p class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></p>
 </dialog>
 <div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
-<script src="/sflens/assets/js/site.js?v=2.65.1" defer></script>
+<script src="/sflens/assets/js/site.js?v=2.66.0" defer></script>
 </body>
 </html>

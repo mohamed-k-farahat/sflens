@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.65.1">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.66.0">
 <script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 </head>
 <body class="page-docs">
@@ -57,13 +57,16 @@
 <h2 id="check-a-field-before-you-change-it"><a class="anchor" href="#check-a-field-before-you-change-it" aria-hidden="true" tabindex="-1">#</a>Check a field before you change it</h2>
 <ol><li>Type the object, for example <code>Account</code>.</li><li>Type the field's API name, for example <code>Industry</code> or <code>Region__c</code>. Both boxes suggest names as you type.</li><li>Results appear as soon as both are filled.</li></ol>
 <p>The summary at the top gives a verdict:</p>
-<div class="table-wrap"><table><thead><tr><th>Verdict</th><th>Meaning</th></tr></thead><tbody><tr><td><strong>Safe to change</strong></td><td>Nothing in your metadata references the field</td></tr><tr><td><strong>Change with care</strong></td><td>Fewer than 5 places use it</td></tr><tr><td><strong>Widely used</strong></td><td>5 or more places use it</td></tr><tr><td><strong>Couldn't check everything</strong></td><td>Nothing found, but Salesforce refused part of the search</td></tr></tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th>Verdict</th><th>Meaning</th></tr></thead><tbody><tr><td><strong>Safe to change</strong></td><td>Nothing in your metadata references the field</td></tr><tr><td><strong>Change with care</strong></td><td>Fewer than 5 places use it</td></tr><tr><td><strong>Widely used</strong></td><td>5 or more places use it</td></tr><tr><td><strong>Couldn't check everything</strong></td><td>Nothing found, but part of the search couldn't be done. A note says which part</td></tr></tbody></table></div>
+<p>Where Used also searches Apex code for the field's name, so it finds classes that use it in a query string, which Salesforce's own list misses. Those show <strong>names it</strong> next to their name.</p>
+<p>It never says &quot;Safe to change&quot; when it couldn't check everything:</p>
+<ul><li><strong>Standard fields</strong>, such as Account.Industry: Salesforce keeps no list of what uses them, so only formulas and code are checked.</li><li><strong>Very widely used fields</strong>: Salesforce returns at most 2,000 references of each kind. When that's reached, the note says some may be missing.</li><li><strong>Managed package fields</strong>, such as <code>acme__Region__c</code>, are found by their namespace too.</li></ul>
 <p>Below the summary, tiles count the references by type, and the list names each Apex class, flow, validation rule and so on. <strong>Copy list</strong> copies them as a Markdown list you can paste into a ticket or a change plan.</p>
 <figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/where-used.webp" aria-label="Enlarge: Where Used for Account.Industry: 3 places use this field, by Apex class, flow and validation rule"><img src="/sflens/assets/img/shots/where-used.webp" alt="Where Used for Account.Industry: 3 places use this field, by Apex class, flow and validation rule" loading="lazy" decoding="async"></button><figcaption>Where Used for Account.Industry: 3 places use this field, by Apex class, flow and validation rule</figcaption></figure>
 <aside class="callout careful"><p><strong>Careful:</strong> Reports, list views, integrations and field names built inside Apex strings aren't tracked as metadata dependencies. Even when a field shows as &quot;Safe to change&quot;, check those before you delete it.</p></aside>
 <h2 id="find-unused-fields-on-an-object"><a class="anchor" href="#find-unused-fields-on-an-object" aria-hidden="true" tabindex="-1">#</a>Find unused fields on an object</h2>
 <ol><li>Type the object.</li><li>Click <strong>Find unused fields on this object</strong>.</li><li>Read the table: each custom field, how many records fill it in, what references it, and a verdict.</li></ol>
-<div class="table-wrap"><table><thead><tr><th>Verdict</th><th>Meaning</th></tr></thead><tbody><tr><td><strong>Unused</strong></td><td>Never filled in and nothing references it</td></tr><tr><td><strong>Rarely filled</strong></td><td>Under 1% of records and nothing references it</td></tr><tr><td><strong>Not referenced</strong></td><td>Has data, but no layout, flow, Apex or rule uses it</td></tr><tr><td><strong>Empty but used</strong></td><td>Never filled in, but something still references it</td></tr><tr><td><strong>In use</strong></td><td>Filled in and referenced</td></tr></tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th>Verdict</th><th>Meaning</th></tr></thead><tbody><tr><td><strong>Unused</strong></td><td>Never filled in and nothing references it</td></tr><tr><td><strong>Rarely filled</strong></td><td>Under 1% of records and nothing references it</td></tr><tr><td><strong>Not referenced</strong></td><td>Has data, but no layout, flow, Apex or rule uses it</td></tr><tr><td><strong>Couldn't check fully</strong></td><td>Salesforce's list of what uses it was cut off, so it may still be used</td></tr><tr><td><strong>Empty but used</strong></td><td>Never filled in, but something still references it</td></tr><tr><td><strong>In use</strong></td><td>Filled in and referenced</td></tr></tbody></table></div>
 <p>Click a verdict above the table to show only those fields. <strong>Excel</strong> downloads the table.</p>
 <p>If SF Lens hasn't read your flows yet, only Salesforce's own list of flow references counts. Click <strong>Read flows</strong> to include every flow that uses each field. If flows changed since they were read, the same spot offers <strong>Read them</strong>.</p>
 <h2 id="good-to-know"><a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Good to know</h2>
@@ -78,7 +81,7 @@
 </main>
 <footer class="footer">
   <div class="footer-in">
-    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.65.1</span></div>
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.66.0</span></div>
     <nav aria-label="Footer">
       <a href="/sflens/docs/">Docs</a>
       <a href="/sflens/install.html">Install</a>
@@ -96,6 +99,6 @@
   <p class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></p>
 </dialog>
 <div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
-<script src="/sflens/assets/js/site.js?v=2.65.1" defer></script>
+<script src="/sflens/assets/js/site.js?v=2.66.0" defer></script>
 </body>
 </html>
