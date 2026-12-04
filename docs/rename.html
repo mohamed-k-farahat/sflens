@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rename · SF Lens</title>
+<meta name="description" content="Change the API name of a custom field, a custom object or a picklist value, with every place that names it found first, the code edited and deployed, and Undo.">
+<link rel="canonical" href="https://mohamed-k-farahat.github.io/sflens/docs/rename.html">
+<meta property="og:title" content="Rename · SF Lens">
+<meta property="og:description" content="Change the API name of a custom field, a custom object or a picklist value, with every place that names it found first, the code edited and deployed, and Undo.">
+<meta property="og:image" content="https://mohamed-k-farahat.github.io/sflens/assets/img/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5650e8">
+<link rel="icon" href="/sflens/assets/img/icon32.png" sizes="32x32">
+<link rel="alternate" type="application/atom+xml" title="SF Lens releases" href="https://github.com/mohamed-k-farahat/sflens/releases.atom">
+<link rel="apple-touch-icon" href="/sflens/assets/img/icon128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.64.0">
+<script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+</head>
+<body class="page-docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/sflens/" aria-label="SF Lens home"><img src="/sflens/assets/img/icon48.png" alt="" width="28" height="28"><span>SF Lens</span></a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/" aria-current="page">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="search-open" type="button" aria-label="Search the site" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="search-open-text">Search</span><kbd>Ctrl K</kbd></button>
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+      <a class="btn btn-solid btn-sm" href="/sflens/install.html">Get SF Lens</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
+    <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+  </nav>
+</header>
+<main id="main">
+<div class="docs">
+    <button class="docs-nav-toggle" type="button" aria-expanded="false">All docs</button>
+    <nav class="docs-nav" aria-label="Documentation">
+    <button class="docs-search search-open" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Search the docs</span><kbd>/</kbd></button>
+    <div class="docs-group"><p class="docs-group-name">Getting started</p><a href="/sflens/docs/">SF Lens documentation</a><a href="/sflens/docs/the-panel.html">The panel</a></div><div class="docs-group"><p class="docs-group-name">Guides</p><a href="/sflens/docs/guide-user-cant-see-record.html">A user can't see or edit a record or field</a><a href="/sflens/docs/guide-why-save-fails.html">A save fails or a field changes by itself</a><a href="/sflens/docs/guide-update-many-records.html">Update or import many records safely</a><a href="/sflens/docs/guide-before-deleting-a-field.html">Check what uses a field, class or flow before you change or delete it</a><a href="/sflens/docs/guide-debug-an-error.html">Debug an error a user hit</a><a href="/sflens/docs/guide-sandbox-vs-production.html">Compare a sandbox with production and move a change</a></div><div class="docs-group"><p class="docs-group-name">Records &amp; data</p><a href="/sflens/docs/record-inspector.html">Record Inspector</a><a href="/sflens/docs/soql-studio.html">SOQL Studio</a><a href="/sflens/docs/data-loader.html">Data Loader</a><a href="/sflens/docs/picklist-cleanup.html">Picklist Cleanup</a></div><div class="docs-group"><p class="docs-group-name">Automation</p><a href="/sflens/docs/automation.html">Automation</a><a href="/sflens/docs/flows.html">Flows</a><a href="/sflens/docs/event-monitor.html">Event Monitor</a></div><div class="docs-group"><p class="docs-group-name">Code &amp; debugging</p><a href="/sflens/docs/debug-logs.html">Debug Logs</a><a href="/sflens/docs/apex-console.html">Apex Console</a><a href="/sflens/docs/apex-map.html">Apex Map</a><a href="/sflens/docs/component-studio.html">Component Studio</a><a href="/sflens/docs/rest-explorer.html">REST Explorer</a><a href="/sflens/docs/code-review.html">Code Review</a></div><div class="docs-group"><p class="docs-group-name">Setup &amp; metadata</p><a href="/sflens/docs/metadata-search.html">Metadata Search</a><a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a><a href="/sflens/docs/field-creator.html">Field Creator</a><a href="/sflens/docs/formula-helper.html">Formula Helper</a><a href="/sflens/docs/rename.html" aria-current="page">Rename</a><a href="/sflens/docs/where-used.html">Where Used</a><a href="/sflens/docs/org-compare.html">Org Compare</a></div><div class="docs-group"><p class="docs-group-name">Users &amp; security</p><a href="/sflens/docs/users.html">Users</a><a href="/sflens/docs/access-debugger.html">Access Debugger</a></div><div class="docs-group"><p class="docs-group-name">Org</p><a href="/sflens/docs/org-health.html">Org Health</a><a href="/sflens/docs/company-information.html">Company Information</a></div><div class="docs-group"><p class="docs-group-name">More</p><a href="/sflens/docs/troubleshooting.html">Troubleshooting</a><a href="/sflens/docs/ai-assistant.html">AI assistant</a><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a><a href="/sflens/docs/settings.html">Settings</a><a href="/sflens/docs/shortcuts.html">Shortcuts and the command palette</a><a href="/sflens/docs/permissions-needed.html">Who can use what</a></div>
+  </nav>
+    <article class="docs-body">
+      <p class="docs-crumb">Setup &amp; metadata</p>
+      <h1>Rename</h1>
+      <p class="docs-lede">Change the API name of a custom field, a custom object or a picklist value, with every place that names it found first, the code edited and deployed, and Undo.</p>
+      <p>Rename changes an API name and updates everything that uses it. Salesforce lets you rename a field in Setup, but it won't do it while Apex or Visualforce still names the field. It also doesn't touch your code, your components, or the record types that list a picklist value. Rename finds all of those first and shows you each line before anything changes.</p>
+<h2 id="open-it"><a class="anchor" href="#open-it" aria-hidden="true" tabindex="-1">#</a>Open it</h2>
+<ul><li>In the sidebar, open <strong>Setup &amp; metadata</strong> and click <strong>Rename</strong>.</li><li>In <strong>Picklist Cleanup</strong>, click <strong>Rename…</strong> next to a value.</li><li>Press <kbd>Ctrl</kbd>+<kbd>K</kbd> and type &quot;rename&quot;.</li></ul>
+<h2 id="find-what-it-touches"><a class="anchor" href="#find-what-it-touches" aria-hidden="true" tabindex="-1">#</a>Find what it touches</h2>
+<ol><li>Choose what to rename: <strong>Field</strong>, <strong>Picklist value</strong> or <strong>Object</strong>.</li><li>Pick the object, then the field or the value. For a value, the list shows how many records hold each one.</li><li>Type the <strong>New API name</strong>. SF Lens checks it as you type: letters, numbers and single underscores, starting with a letter, ending in <code>__c</code>, short enough, and not taken.</li><li>Click <strong>Show what it touches</strong>.</li></ol>
+<p>Leave <strong>Search every component and page</strong> ticked to search Visualforce, Lightning and Aura components too. Untick it in a big org for a faster first look.</p>
+<h2 id="what-you-see"><a class="anchor" href="#what-you-see" aria-hidden="true" tabindex="-1">#</a>What you see</h2>
+<p>Every place that names it, in three groups:</p>
+<ul><li><strong>SF Lens will edit</strong>: Apex classes, triggers, Visualforce, and Lightning and Aura components. Each line shows how it reads now and after the rename. Untick a line to leave it as it is.</li><li><strong>Check by hand</strong>: places SF Lens can't safely change for you. These include flows, formulas and validation rules that name a picklist value, and lines where another object has a field with the same name.</li><li><strong>Salesforce updates by itself</strong>: layouts, formulas, validation rules, reports and Lightning pages that point to the field itself. They follow the new name.</li></ul>
+<p>Type in <strong>Filter</strong> to find a class or a line. <strong>Copy as text</strong> copies the whole list. <strong>Edited files</strong> downloads the changed code as a zip, ready to deploy elsewhere.</p>
+<h2 id="rename-a-field"><a class="anchor" href="#rename-a-field" aria-hidden="true" tabindex="-1">#</a>Rename a field</h2>
+<p>SF Lens picks the way for you:</p>
+<ul><li><strong>Rename in place</strong>, when no Apex or Visualforce names the field. Salesforce renames it, then SF Lens deploys the edited components.</li><li><strong>Move to a new field</strong>, when code names it and Salesforce won't rename it. SF Lens:</li><li>Creates the new field as a copy of the old one, with the same type, length, help text and picklist values.</li><li>Gives it the same field access as the old one, in every profile and permission set.</li><li>Copies the values from every record, up to 200,000.</li><li>Deploys the edited code so it uses the new field.</li></ul>
+<p>The old field stays. Check that everything works, then delete it in Setup.</p>
+<p>You can choose <strong>Move to a new field</strong> yourself even when an in-place rename would work. Master-detail and encrypted fields can't be moved this way.</p>
+<h2 id="rename-an-object"><a class="anchor" href="#rename-an-object" aria-hidden="true" tabindex="-1">#</a>Rename an object</h2>
+<p>Salesforce renames an object in place when no code names it. When Apex or Visualforce names it, download the <strong>Edited files</strong> and deploy them with the rename. Do it from a sandbox, or change the code first.</p>
+<h2 id="rename-or-merge-a-picklist-value"><a class="anchor" href="#rename-or-merge-a-picklist-value" aria-hidden="true" tabindex="-1">#</a>Rename or merge a picklist value</h2>
+<p>Pick the value and type its new API name. If the new name is already a value, the two are merged. SF Lens lists what uses the value, each with a tick box:</p>
+<ul><li><strong>Record types</strong> that offer it, including those where it's the default.</li><li><strong>Lead, sales, support and solution processes</strong> that list it, for Lead Status, Opportunity Stage, Case Status and Solution Status.</li><li><strong>Dependent picklists</strong>: when this field controls another field, or depends on one.</li></ul>
+<p>Then, in one run, it:</p>
+<ol><li>Adds the new value as a copy of the old one, or turns it on if it's already there.</li><li>Updates the related items you ticked.</li><li>Moves the records to the new value. Records save as any edit does, so automation runs and Salesforce may refuse some. They're listed with the reason.</li><li>Deploys the edited code.</li><li>Deactivates the old value, unless you untick <strong>Deactivate afterwards</strong>.</li></ol>
+<h2 id="before-it-runs"><a class="anchor" href="#before-it-runs" aria-hidden="true" tabindex="-1">#</a>Before it runs</h2>
+<p><strong>What happens</strong> lists each step in order. Nothing changes until you click the button under it and confirm. In production you also type the org's name. While it runs, each step shows its progress. If a step fails, SF Lens stops there and says why.</p>
+<p>When code is deployed to production, Salesforce runs the org's tests. If a test fails, nothing is deployed.</p>
+<h2 id="undo"><a class="anchor" href="#undo" aria-hidden="true" tabindex="-1">#</a>Undo</h2>
+<p>Every rename goes in the <strong>Change log</strong> under the tool, for this org. <strong>Undo</strong> does the following:</p>
+<ul><li>Renames the field or object back.</li><li>Turns the old picklist value back on.</li><li>Puts the record types and processes back.</li><li>Moves records back.</li><li>Deploys the code as it was.</li></ul>
+<p>A field that was moved to a new one keeps the new field. Delete it in Setup if you don't need it.</p>
+<h2 id="good-to-know"><a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Good to know</h2>
+<ul><li>Only custom fields and objects can be renamed. Standard fields and fields from managed packages keep their names.</li><li>Code that builds names at run time can't be found. For example, it misses <code>'Region' + '__c'</code> or a name read from a custom setting.</li><li>Integrations, data loads and reports outside Salesforce that use the old API name stop working until you change them.</li><li>Renaming and deploying need <strong>Customize Application</strong> or <strong>Modify Metadata</strong>. Finding what a field touches needs <strong>View Setup and Configuration</strong>.</li></ul>
+<p>Claude can do this too. Ask &quot;what uses Region__c?&quot; or &quot;rename the Lead Status value Unqualified to Disqualified&quot;. Claude only renames something when no code names it. Otherwise it sends you here. See <a href="/sflens/docs/claude-connector.html">Claude connector</a>.</p>
+      <p class="docs-feedback">Something wrong or missing on this page? <a href="https://github.com/mohamed-k-farahat/sflens/issues/new?labels=docs&title=Docs%3A%20Rename&body=Page%3A%20https%3A%2F%2Fmohamed-k-farahat.github.io%2Fsflens%2Fdocs%2Frename.html%0A%0A**What's%20wrong%20or%20missing%3F**%0A%0A" rel="noopener">Suggest a fix</a></p>
+      <nav class="docs-pager" aria-label="Previous and next"><a class="prev" href="/sflens/docs/formula-helper.html"><span class="pg-dir"><svg class="pg-arrow" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Previous</span><span class="pg-title">Formula Helper</span></a><a class="next" href="/sflens/docs/where-used.html"><span class="pg-dir">Next<svg class="pg-arrow" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="pg-title">Where Used</span></a></nav>
+    </article>
+    <aside class="docs-toc" aria-label="On this page"><p>On this page</p><a href="#open-it">Open it</a><a href="#find-what-it-touches">Find what it touches</a><a href="#what-you-see">What you see</a><a href="#rename-a-field">Rename a field</a><a href="#rename-an-object">Rename an object</a><a href="#rename-or-merge-a-picklist-value">Rename or merge a picklist value</a><a href="#before-it-runs">Before it runs</a><a href="#undo">Undo</a><a href="#good-to-know">Good to know</a></aside>
+  </div>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.64.0</span></div>
+    <nav aria-label="Footer">
+      <a href="/sflens/docs/">Docs</a>
+      <a href="/sflens/install.html">Install</a>
+      <a href="/sflens/whats-new.html">What's new</a>
+      <a href="/sflens/privacy.html">Privacy</a>
+      <a href="/sflens/faq.html">FAQ</a>
+      <a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <p class="footer-note">SF Lens is an independent tool. It isn’t made by or affiliated with Salesforce. Salesforce is a trademark of Salesforce, Inc.</p>
+  </div>
+</footer>
+<dialog class="search-dlg" aria-label="Search the site">
+  <div class="search-box"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" placeholder="Search the docs, install guide, questions and releases" aria-label="Search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list"><button class="search-close" type="button" aria-label="Close search">Esc</button></div>
+  <div id="search-results" class="search-results" role="listbox" aria-label="Results"></div>
+  <p class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></p>
+</dialog>
+<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
+<script src="/sflens/assets/js/site.js?v=2.64.0" defer></script>
+</body>
+</html>

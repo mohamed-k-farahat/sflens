@@ -1,11 +1,14 @@
 {
-  "version": "2.61.4",
-  "date": "2026-12-03",
-  "kind": "Update",
+  "version": "2.64.0",
+  "date": "2026-12-04",
+  "kind": "Feature release",
   "highlights": [
-    "Old refusals clear themselves"
+    "Rename",
+    "Company Information",
+    "Apex Map",
+    "Picklist Cleanup"
   ],
-  "download": "https://github.com/mohamed-k-farahat/sflens/releases/download/v2.61.4/SF-Lens-2.61.4.zip",
-  "notes": "https://mohamed-k-farahat.github.io/sflens/whats-new.html#v2-61-4",
+  "download": "https://github.com/mohamed-k-farahat/sflens/releases/download/v2.64.0/SF-Lens-2.64.0.zip",
+  "notes": "https://mohamed-k-farahat.github.io/sflens/whats-new.html#v2-64-0",
   "update": "https://mohamed-k-farahat.github.io/sflens/install.html#update"
 }

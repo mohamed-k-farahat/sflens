@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apex Map · SF Lens</title>
+<meta name="description" content="See what an Apex class or trigger calls and what calls it, which tests cover it, and what it takes to reach 75% coverage.">
+<link rel="canonical" href="https://mohamed-k-farahat.github.io/sflens/docs/apex-map.html">
+<meta property="og:title" content="Apex Map · SF Lens">
+<meta property="og:description" content="See what an Apex class or trigger calls and what calls it, which tests cover it, and what it takes to reach 75% coverage.">
+<meta property="og:image" content="https://mohamed-k-farahat.github.io/sflens/assets/img/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5650e8">
+<link rel="icon" href="/sflens/assets/img/icon32.png" sizes="32x32">
+<link rel="alternate" type="application/atom+xml" title="SF Lens releases" href="https://github.com/mohamed-k-farahat/sflens/releases.atom">
+<link rel="apple-touch-icon" href="/sflens/assets/img/icon128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.64.0">
+<script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+</head>
+<body class="page-docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/sflens/" aria-label="SF Lens home"><img src="/sflens/assets/img/icon48.png" alt="" width="28" height="28"><span>SF Lens</span></a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/" aria-current="page">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="search-open" type="button" aria-label="Search the site" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="search-open-text">Search</span><kbd>Ctrl K</kbd></button>
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+      <a class="btn btn-solid btn-sm" href="/sflens/install.html">Get SF Lens</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
+    <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+  </nav>
+</header>
+<main id="main">
+<div class="docs">
+    <button class="docs-nav-toggle" type="button" aria-expanded="false">All docs</button>
+    <nav class="docs-nav" aria-label="Documentation">
+    <button class="docs-search search-open" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Search the docs</span><kbd>/</kbd></button>
+    <div class="docs-group"><p class="docs-group-name">Getting started</p><a href="/sflens/docs/">SF Lens documentation</a><a href="/sflens/docs/the-panel.html">The panel</a></div><div class="docs-group"><p class="docs-group-name">Guides</p><a href="/sflens/docs/guide-user-cant-see-record.html">A user can't see or edit a record or field</a><a href="/sflens/docs/guide-why-save-fails.html">A save fails or a field changes by itself</a><a href="/sflens/docs/guide-update-many-records.html">Update or import many records safely</a><a href="/sflens/docs/guide-before-deleting-a-field.html">Check what uses a field, class or flow before you change or delete it</a><a href="/sflens/docs/guide-debug-an-error.html">Debug an error a user hit</a><a href="/sflens/docs/guide-sandbox-vs-production.html">Compare a sandbox with production and move a change</a></div><div class="docs-group"><p class="docs-group-name">Records &amp; data</p><a href="/sflens/docs/record-inspector.html">Record Inspector</a><a href="/sflens/docs/soql-studio.html">SOQL Studio</a><a href="/sflens/docs/data-loader.html">Data Loader</a><a href="/sflens/docs/picklist-cleanup.html">Picklist Cleanup</a></div><div class="docs-group"><p class="docs-group-name">Automation</p><a href="/sflens/docs/automation.html">Automation</a><a href="/sflens/docs/flows.html">Flows</a><a href="/sflens/docs/event-monitor.html">Event Monitor</a></div><div class="docs-group"><p class="docs-group-name">Code &amp; debugging</p><a href="/sflens/docs/debug-logs.html">Debug Logs</a><a href="/sflens/docs/apex-console.html">Apex Console</a><a href="/sflens/docs/apex-map.html" aria-current="page">Apex Map</a><a href="/sflens/docs/component-studio.html">Component Studio</a><a href="/sflens/docs/rest-explorer.html">REST Explorer</a><a href="/sflens/docs/code-review.html">Code Review</a></div><div class="docs-group"><p class="docs-group-name">Setup &amp; metadata</p><a href="/sflens/docs/metadata-search.html">Metadata Search</a><a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a><a href="/sflens/docs/field-creator.html">Field Creator</a><a href="/sflens/docs/formula-helper.html">Formula Helper</a><a href="/sflens/docs/rename.html">Rename</a><a href="/sflens/docs/where-used.html">Where Used</a><a href="/sflens/docs/org-compare.html">Org Compare</a></div><div class="docs-group"><p class="docs-group-name">Users &amp; security</p><a href="/sflens/docs/users.html">Users</a><a href="/sflens/docs/access-debugger.html">Access Debugger</a></div><div class="docs-group"><p class="docs-group-name">Org</p><a href="/sflens/docs/org-health.html">Org Health</a><a href="/sflens/docs/company-information.html">Company Information</a></div><div class="docs-group"><p class="docs-group-name">More</p><a href="/sflens/docs/troubleshooting.html">Troubleshooting</a><a href="/sflens/docs/ai-assistant.html">AI assistant</a><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a><a href="/sflens/docs/settings.html">Settings</a><a href="/sflens/docs/shortcuts.html">Shortcuts and the command palette</a><a href="/sflens/docs/permissions-needed.html">Who can use what</a></div>
+  </nav>
+    <article class="docs-body">
+      <p class="docs-crumb">Code &amp; debugging</p>
+      <h1>Apex Map</h1>
+      <p class="docs-lede">See what an Apex class or trigger calls and what calls it, which tests cover it, and what it takes to reach 75% coverage.</p>
+      <p>Apex Map reads a class or trigger and draws it as a tree: each method, the classes it calls, its queries and saves, the jobs it starts, and the triggers, flows and validation rules its saves set off. It also shows which tests cover the code, where tests are weak, and the shortest way to the 75% coverage production deploys need.</p>
+<h2 id="open-it"><a class="anchor" href="#open-it" aria-hidden="true" tabindex="-1">#</a>Open it</h2>
+<ul><li>In the sidebar, open <strong>Code &amp; debugging</strong> and click <strong>Apex Map</strong>.</li><li>Press <kbd>Ctrl</kbd>+<kbd>K</kbd> and type &quot;apex map&quot; or &quot;coverage&quot;.</li></ul>
+<p>Type the name of a class or trigger. Test classes are marked <strong>Test</strong>, and triggers show their object.</p>
+<h2 id="calls"><a class="anchor" href="#calls" aria-hidden="true" tabindex="-1">#</a>Calls</h2>
+<p><strong>What it does</strong> lists every method. Open one to see, in the order they appear in the code:</p>
+<ul><li><strong>Calls to other classes</strong>, such as <code>OrderService.price()</code>. Open it to follow the call into that class, at the method it reaches. The arrow on the right makes that class the map.</li><li><strong>Queries and saves</strong>, with their object: &quot;Query on Account&quot;, &quot;Update Order_Line__c&quot;. A query or save inside a loop is marked <strong>in a loop</strong>, the usual cause of &quot;Too many SOQL queries&quot; and &quot;Too many DML statements&quot;.</li><li><strong>Work that runs later or elsewhere</strong>: Queueable, Batch and scheduled jobs, HTTP callouts, platform events and emails.</li><li><strong>What a save sets off.</strong> Open a save to see the flows, triggers and validation rules that run on that object for that kind of save. A trigger opens in turn.</li></ul>
+<p>Each line number opens the code at that line, with its test coverage. <strong>Open all</strong> opens three levels at once, the filter keeps only matching rows, and <strong>Copy as text</strong> and <strong>Excel</strong> take the whole tree with you.</p>
+<p><strong>Called by</strong> lists the classes, triggers, flows, components and pages that use the class. For a trigger, <strong>When it runs</strong> says which saves set it off instead.</p>
+<p>Apex Map reads the code, it doesn't run it: calls built while the code runs (<code>Type.forName</code>, dynamic SOQL) can't be followed. For a real run with timings, open a log in <a href="/sflens/docs/debug-logs.html">Debug Logs</a>.</p>
+<h2 id="tests"><a class="anchor" href="#tests" aria-hidden="true" tabindex="-1">#</a>Tests</h2>
+<p>For a class or trigger: the test classes that cover it, how many of its lines each reaches, and which test methods do. For a test class: the classes it covers.</p>
+<ul><li><strong>Run its tests</strong> runs them and shows what failed and why. The numbers refresh when the run ends.</li><li><strong>Weak spots in this test</strong> names test methods that assert nothing, skip <code>Test.startTest()</code>, use <code>SeeAllData=true</code> or hard-code record Ids.</li><li><strong>Every test in the org</strong> shows the whole picture, by class or by test class.</li></ul>
+<p>Coverage comes from the last test runs in the org, and the date says how old it is. Run the tests again after changing the code.</p>
+<h2 id="coverage"><a class="anchor" href="#coverage" aria-hidden="true" tabindex="-1">#</a>Coverage</h2>
+<p>At the top: the org-wide coverage, how many more lines must be covered to reach 75%, the classes below 75% and the ones no test has ever run. Below, every class and trigger, the ones needing the most lines first, so the top of the list is the fastest way to 75%. <strong>Excel</strong> downloads the list.</p>
+<ul><li><strong>Write a test</strong> sends the lines no test reaches to the AI assistant, which writes a test class for them. Copy it into a new class and run it.</li><li><strong>Plan a deploy: the fewest tests.</strong> Add the classes and triggers you're about to deploy, then <strong>Find the fewest tests</strong>. SF Lens picks the fewest test classes that bring each to 75%. <strong>Copy for RunSpecifiedTests</strong> gives the list for a deploy with specified tests.</li></ul>
+<h2 id="good-to-know"><a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Good to know</h2>
+<ul><li>Reading code and coverage needs <strong>View Setup and Configuration</strong>. Running tests needs <strong>Author Apex</strong>.</li><li>Code from managed packages is hidden: those classes show without their methods, and don't count toward coverage.</li><li>Claude can do the same through SF Lens: <code>apex_map</code>, <code>test_coverage</code> and <code>run_tests</code>. You approve each test run in SF Lens. See <a href="/sflens/docs/claude-connector.html">Claude</a>.</li></ul>
+      <p class="docs-feedback">Something wrong or missing on this page? <a href="https://github.com/mohamed-k-farahat/sflens/issues/new?labels=docs&title=Docs%3A%20Apex%20Map&body=Page%3A%20https%3A%2F%2Fmohamed-k-farahat.github.io%2Fsflens%2Fdocs%2Fapex-map.html%0A%0A**What's%20wrong%20or%20missing%3F**%0A%0A" rel="noopener">Suggest a fix</a></p>
+      <nav class="docs-pager" aria-label="Previous and next"><a class="prev" href="/sflens/docs/apex-console.html"><span class="pg-dir"><svg class="pg-arrow" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Previous</span><span class="pg-title">Apex Console</span></a><a class="next" href="/sflens/docs/component-studio.html"><span class="pg-dir">Next<svg class="pg-arrow" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="pg-title">Component Studio</span></a></nav>
+    </article>
+    <aside class="docs-toc" aria-label="On this page"><p>On this page</p><a href="#open-it">Open it</a><a href="#calls">Calls</a><a href="#tests">Tests</a><a href="#coverage">Coverage</a><a href="#good-to-know">Good to know</a></aside>
+  </div>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.64.0</span></div>
+    <nav aria-label="Footer">
+      <a href="/sflens/docs/">Docs</a>
+      <a href="/sflens/install.html">Install</a>
+      <a href="/sflens/whats-new.html">What's new</a>
+      <a href="/sflens/privacy.html">Privacy</a>
+      <a href="/sflens/faq.html">FAQ</a>
+      <a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <p class="footer-note">SF Lens is an independent tool. It isn’t made by or affiliated with Salesforce. Salesforce is a trademark of Salesforce, Inc.</p>
+  </div>
+</footer>
+<dialog class="search-dlg" aria-label="Search the site">
+  <div class="search-box"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" placeholder="Search the docs, install guide, questions and releases" aria-label="Search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list"><button class="search-close" type="button" aria-label="Close search">Esc</button></div>
+  <div id="search-results" class="search-results" role="listbox" aria-label="Results"></div>
+  <p class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></p>
+</dialog>
+<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
+<script src="/sflens/assets/js/site.js?v=2.64.0" defer></script>
+</body>
+</html>
