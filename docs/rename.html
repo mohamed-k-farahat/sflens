@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.64.0">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.65.0">
 <script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 </head>
 <body class="page-docs">
@@ -57,14 +57,15 @@
 <h2 id="find-what-it-touches"><a class="anchor" href="#find-what-it-touches" aria-hidden="true" tabindex="-1">#</a>Find what it touches</h2>
 <ol><li>Choose what to rename: <strong>Field</strong>, <strong>Picklist value</strong> or <strong>Object</strong>.</li><li>Pick the object, then the field or the value. For a value, the list shows how many records hold each one.</li><li>Type the <strong>New API name</strong>. SF Lens checks it as you type: letters, numbers and single underscores, starting with a letter, ending in <code>__c</code>, short enough, and not taken.</li><li>Click <strong>Show what it touches</strong>.</li></ol>
 <p>Leave <strong>Search every component and page</strong> ticked to search Visualforce, Lightning and Aura components too. Untick it in a big org for a faster first look.</p>
+<p>Tick <strong>Include reports and list views</strong> when you rename a picklist value or move a field to a new one. Their filters name a value as text, and after a move they still use the old field. It reads each list view on the object and up to 200 reports, so it takes longer. A note says when there were more reports than that.</p>
 <h2 id="what-you-see"><a class="anchor" href="#what-you-see" aria-hidden="true" tabindex="-1">#</a>What you see</h2>
 <p>Every place that names it, in three groups:</p>
-<ul><li><strong>SF Lens will edit</strong>: Apex classes, triggers, Visualforce, and Lightning and Aura components. Each line shows how it reads now and after the rename. Untick a line to leave it as it is.</li><li><strong>Check by hand</strong>: places SF Lens can't safely change for you. These include flows, formulas and validation rules that name a picklist value, and lines where another object has a field with the same name.</li><li><strong>Salesforce updates by itself</strong>: layouts, formulas, validation rules, reports and Lightning pages that point to the field itself. They follow the new name.</li></ul>
+<ul><li><strong>SF Lens will edit</strong>: Apex classes, triggers, Visualforce, and Lightning and Aura components. Each line shows how it reads now and after the rename. Untick a line to leave it as it is.</li><li><strong>Check by hand</strong>: places SF Lens can't safely change for you. These include flows, formulas and validation rules that name a picklist value, lines where another object has a field with the same name, and email templates whose merge fields name it (Salesforce doesn’t change those). Each one has an <strong>Open</strong> link where SF Lens knows its page.</li><li><strong>Salesforce updates by itself</strong>: layouts, formulas, validation rules, reports and Lightning pages that point to the field itself. They follow the new name.</li></ul>
 <p>Type in <strong>Filter</strong> to find a class or a line. <strong>Copy as text</strong> copies the whole list. <strong>Edited files</strong> downloads the changed code as a zip, ready to deploy elsewhere.</p>
 <h2 id="rename-a-field"><a class="anchor" href="#rename-a-field" aria-hidden="true" tabindex="-1">#</a>Rename a field</h2>
 <p>SF Lens picks the way for you:</p>
 <ul><li><strong>Rename in place</strong>, when no Apex or Visualforce names the field. Salesforce renames it, then SF Lens deploys the edited components.</li><li><strong>Move to a new field</strong>, when code names it and Salesforce won't rename it. SF Lens:</li><li>Creates the new field as a copy of the old one, with the same type, length, help text and picklist values.</li><li>Gives it the same field access as the old one, in every profile and permission set.</li><li>Copies the values from every record, up to 200,000.</li><li>Deploys the edited code so it uses the new field.</li></ul>
-<p>The old field stays. Check that everything works, then delete it in Setup.</p>
+<p>The old field stays. Layouts, formulas, validation rules, reports and Lightning pages still point to it: the list shows them under <strong>Still uses …</strong> instead of &quot;Salesforce updates by itself&quot;. Switch them to the new field in Setup, check that everything works, then delete the old field.</p>
 <p>You can choose <strong>Move to a new field</strong> yourself even when an in-place rename would work. Master-detail and encrypted fields can't be moved this way.</p>
 <h2 id="rename-an-object"><a class="anchor" href="#rename-an-object" aria-hidden="true" tabindex="-1">#</a>Rename an object</h2>
 <p>Salesforce renames an object in place when no code names it. When Apex or Visualforce names it, download the <strong>Edited files</strong> and deploy them with the rename. Do it from a sandbox, or change the code first.</p>
@@ -74,7 +75,8 @@
 <p>Then, in one run, it:</p>
 <ol><li>Adds the new value as a copy of the old one, or turns it on if it's already there.</li><li>Updates the related items you ticked.</li><li>Moves the records to the new value. Records save as any edit does, so automation runs and Salesforce may refuse some. They're listed with the reason.</li><li>Deploys the edited code.</li><li>Deactivates the old value, unless you untick <strong>Deactivate afterwards</strong>.</li></ol>
 <h2 id="before-it-runs"><a class="anchor" href="#before-it-runs" aria-hidden="true" tabindex="-1">#</a>Before it runs</h2>
-<p><strong>What happens</strong> lists each step in order. Nothing changes until you click the button under it and confirm. In production you also type the org's name. While it runs, each step shows its progress. If a step fails, SF Lens stops there and says why.</p>
+<p><strong>What happens</strong> lists each step in order. Nothing changes until you click the button under it and confirm.</p>
+<p>When SF Lens edits code, the first step checks with Salesforce that the edited code deploys, without saving anything. For a field, the check includes the field under its new name, so the code can name it. If the check fails, SF Lens stops there and nothing has changed. Renaming an object skips this check. In production you also type the org's name. While it runs, each step shows its progress. If a step fails, SF Lens stops there and says why.</p>
 <p>When code is deployed to production, Salesforce runs the org's tests. If a test fails, nothing is deployed.</p>
 <h2 id="undo"><a class="anchor" href="#undo" aria-hidden="true" tabindex="-1">#</a>Undo</h2>
 <p>Every rename goes in the <strong>Change log</strong> under the tool, for this org. <strong>Undo</strong> does the following:</p>
@@ -91,7 +93,7 @@
 </main>
 <footer class="footer">
   <div class="footer-in">
-    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.64.0</span></div>
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.65.0</span></div>
     <nav aria-label="Footer">
       <a href="/sflens/docs/">Docs</a>
       <a href="/sflens/install.html">Install</a>
@@ -109,6 +111,6 @@
   <p class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></p>
 </dialog>
 <div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
-<script src="/sflens/assets/js/site.js?v=2.64.0" defer></script>
+<script src="/sflens/assets/js/site.js?v=2.65.0" defer></script>
 </body>
 </html>
