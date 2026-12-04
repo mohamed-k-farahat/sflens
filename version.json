@@ -1,14 +1,14 @@
 {
-  "version": "2.65.0",
+  "version": "2.65.1",
   "date": "2026-12-04",
-  "kind": "Feature release",
+  "kind": "Update",
   "highlights": [
     "Apex Map as a picture",
     "Colour it with a real run",
     "Rename finds more",
     "Rename checks the code first"
   ],
-  "download": "https://github.com/mohamed-k-farahat/sflens/releases/download/v2.65.0/SF-Lens-2.65.0.zip",
-  "notes": "https://mohamed-k-farahat.github.io/sflens/whats-new.html#v2-65-0",
+  "download": "https://github.com/mohamed-k-farahat/sflens/releases/download/v2.65.1/SF-Lens-2.65.1.zip",
+  "notes": "https://mohamed-k-farahat.github.io/sflens/whats-new.html#v2-65-1",
   "update": "https://mohamed-k-farahat.github.io/sflens/install.html#update"
 }

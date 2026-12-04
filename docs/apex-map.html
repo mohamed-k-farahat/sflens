@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.65.0">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.65.1">
 <script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 </head>
 <body class="page-docs">
@@ -66,6 +66,7 @@
 <ul><li><strong>The class or trigger you picked</strong> is on the left: a box with every method as a row, and under each method its queries and saves. Ones <strong>in a loop</strong> are red.</li><li><strong>A call</strong> is an arrow from the method that makes it to the method it reaches, in the other class's box. A class called from several places is drawn once, so its arrows meet there. Boxes of called classes show only the methods reached, plus how many others there are.</li><li><strong>A save</strong> has an arrow to a <strong>Sets off</strong> box: the flows, triggers and validation rules that run for that object and that kind of save, in the order Salesforce runs them. Its triggers get their own boxes.</li><li><strong>Work that runs later</strong> (Queueable, Batch, scheduled) is a dashed <strong>later</strong> arrow. A call back to a class already drawn is a dashed arrow marked ↻.</li><li><strong>Code from a managed package</strong> is a grey box: its code is hidden.</li></ul>
 <p><strong>Levels</strong> sets how far from your class the picture goes: 2 shows what it calls directly. A box with more beyond it has a <strong>＋</strong>: click it to open just that path. <strong>All</strong> follows everything, up to 60 boxes.</p>
 <p>Click a box for its details beside the picture: each method's signature and problems, each query, save and call with its line (click one to open the code there), and where it's called from. <strong>Make this the map</strong> starts again from that class, and <strong>Show in tree</strong> takes you to it in the tree. Hover a box to light up its arrows, and type in <strong>Find a box</strong> to jump to one.</p>
+<p><strong>Follow a path.</strong> The box, method, query or save you click stays lit, together with how the code gets there and everything it goes on to do; the rest fades. Click a method to follow only that method's calls and saves. Click empty space, or close the details, to see everything again.</p>
 <p><strong>Save</strong> gives a PNG, an SVG or a printable PDF with every box in words. <strong>Full screen</strong> gives the picture the whole window; <kbd>Esc</kbd> brings it back.</p>
 <h2 id="colour-it-with-a-real-run"><a class="anchor" href="#colour-it-with-a-real-run" aria-hidden="true" tabindex="-1">#</a>Colour it with a real run</h2>
 <p><strong>Colour by a run</strong> lists your recent debug logs. Pick the log of the save or action that uses this code, and the picture shows what really happened:</p>
@@ -89,7 +90,7 @@
 </main>
 <footer class="footer">
   <div class="footer-in">
-    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.65.0</span></div>
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.65.1</span></div>
     <nav aria-label="Footer">
       <a href="/sflens/docs/">Docs</a>
       <a href="/sflens/install.html">Install</a>
@@ -107,6 +108,6 @@
   <p class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></p>
 </dialog>
 <div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
-<script src="/sflens/assets/js/site.js?v=2.65.0" defer></script>
+<script src="/sflens/assets/js/site.js?v=2.65.1" defer></script>
 </body>
 </html>
