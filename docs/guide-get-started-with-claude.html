@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get started with Claude · SF Lens</title>
+<meta name="description" content="Install Claude, connect it to SF Lens, ask your first questions, and approve or undo what it changes.">
+<link rel="canonical" href="https://mohamed-k-farahat.github.io/sflens/docs/guide-get-started-with-claude.html">
+<meta property="og:title" content="Get started with Claude · SF Lens">
+<meta property="og:description" content="Install Claude, connect it to SF Lens, ask your first questions, and approve or undo what it changes.">
+<meta property="og:image" content="https://mohamed-k-farahat.github.io/sflens/assets/img/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5650e8">
+<link rel="icon" href="/sflens/assets/img/icon32.png" sizes="32x32">
+<link rel="alternate" type="application/atom+xml" title="SF Lens releases" href="https://github.com/mohamed-k-farahat/sflens/releases.atom">
+<link rel="apple-touch-icon" href="/sflens/assets/img/icon128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.69.0">
+<script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+</head>
+<body class="page-docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/sflens/" aria-label="SF Lens home"><img src="/sflens/assets/img/icon48.png" alt="" width="28" height="28"><span>SF Lens</span></a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/" aria-current="page">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="search-open" type="button" aria-label="Search the site" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="search-open-text">Search</span><kbd>Ctrl K</kbd></button>
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+      <a class="btn btn-solid btn-sm" href="/sflens/install.html">Get SF Lens</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
+    <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/">Docs</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
+  </nav>
+</header>
+<main id="main">
+<div class="docs">
+    <button class="docs-nav-toggle" type="button" aria-expanded="false">All docs</button>
+    <nav class="docs-nav" aria-label="Documentation">
+    <button class="docs-search search-open" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Search the docs</span><kbd>/</kbd></button>
+    <div class="docs-group"><p class="docs-group-name">Getting started</p><a href="/sflens/docs/">SF Lens documentation</a><a href="/sflens/docs/the-panel.html">The panel</a></div><div class="docs-group"><p class="docs-group-name">Guides</p><a href="/sflens/docs/guide-get-started-with-claude.html" aria-current="page">Get started with Claude</a><a href="/sflens/docs/guide-user-cant-see-record.html">A user can't see or edit a record or field</a><a href="/sflens/docs/guide-why-save-fails.html">A save fails or a field changes by itself</a><a href="/sflens/docs/guide-update-many-records.html">Update or import many records safely</a><a href="/sflens/docs/guide-before-deleting-a-field.html">Check what uses a field, class or flow before you change or delete it</a><a href="/sflens/docs/guide-debug-an-error.html">Debug an error a user hit</a><a href="/sflens/docs/guide-sandbox-vs-production.html">Compare a sandbox with production and move a change</a></div><div class="docs-group"><p class="docs-group-name">Records &amp; data</p><a href="/sflens/docs/record-inspector.html">Record Inspector</a><a href="/sflens/docs/soql-studio.html">SOQL Studio</a><a href="/sflens/docs/data-loader.html">Data Loader</a><a href="/sflens/docs/picklist-cleanup.html">Picklist Cleanup</a></div><div class="docs-group"><p class="docs-group-name">Automation</p><a href="/sflens/docs/automation.html">Automation</a><a href="/sflens/docs/flows.html">Flows</a><a href="/sflens/docs/event-monitor.html">Event Monitor</a></div><div class="docs-group"><p class="docs-group-name">Code &amp; debugging</p><a href="/sflens/docs/debug-logs.html">Debug Logs</a><a href="/sflens/docs/apex-console.html">Apex Console</a><a href="/sflens/docs/apex-map.html">Code Map</a><a href="/sflens/docs/component-studio.html">Component Studio</a><a href="/sflens/docs/rest-explorer.html">REST Explorer</a><a href="/sflens/docs/code-review.html">Code Review</a></div><div class="docs-group"><p class="docs-group-name">Setup &amp; metadata</p><a href="/sflens/docs/metadata-search.html">Metadata Search</a><a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a><a href="/sflens/docs/field-creator.html">Field Creator</a><a href="/sflens/docs/formula-helper.html">Formula Helper</a><a href="/sflens/docs/rename.html">Rename</a><a href="/sflens/docs/where-used.html">Where Used</a><a href="/sflens/docs/org-compare.html">Org Compare</a></div><div class="docs-group"><p class="docs-group-name">Users &amp; security</p><a href="/sflens/docs/users.html">Users</a><a href="/sflens/docs/access-debugger.html">Access Debugger</a></div><div class="docs-group"><p class="docs-group-name">Org</p><a href="/sflens/docs/org-health.html">Org Health</a><a href="/sflens/docs/company-information.html">Company Information</a></div><div class="docs-group"><p class="docs-group-name">More</p><a href="/sflens/docs/troubleshooting.html">Troubleshooting</a><a href="/sflens/docs/ai-assistant.html">AI assistant</a><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a><a href="/sflens/docs/settings.html">Settings</a><a href="/sflens/docs/shortcuts.html">Shortcuts and the command palette</a><a href="/sflens/docs/permissions-needed.html">Who can use what</a></div>
+  </nav>
+    <article class="docs-body">
+      <p class="docs-crumb">Guides</p>
+      <h1>Get started with Claude</h1>
+      <p class="docs-lede">Install Claude, connect it to SF Lens, ask your first questions, and approve or undo what it changes.</p>
+      <p>Claude can work in your Salesforce org through SF Lens. You ask in plain words (&quot;why can't Grace edit this account?&quot;), and Claude looks it up with SF Lens, using your login and your access. Whenever it wants to change something, SF Lens shows you exactly what will change, and nothing happens until you click <strong>Approve</strong>.</p>
+<p>This guide takes about ten minutes, and you do it once.</p>
+<aside class="try-it" id="try-it"><p class="try-it-head">Try it</p><ol><li>Install Claude desktop or Claude Code.</li><li>Add the SF Lens connector from your SF Lens download, then switch on <strong>Connect to Claude</strong> in SF Lens.</li><li>With a record open in Salesforce, ask Claude &quot;what am I looking at?&quot;.</li></ol></aside>
+<h2 id="what-you-need"><a class="anchor" href="#what-you-need" aria-hidden="true" tabindex="-1">#</a>What you need</h2>
+<ul><li><strong>SF Lens</strong> in Chrome, with your org open in a tab. Claude reaches the org you have open, so keep Chrome running.</li><li><strong>Claude</strong>, either the desktop app or Claude Code. Both work the same way with SF Lens.</li><li><strong>The SF Lens download.</strong> Its folder <strong>Claude connector (optional)</strong> has everything Claude needs. If you no longer have it, download SF Lens again from the home page.</li><li><strong>A sandbox to start in.</strong> Claude can work in production too, but try your first changes where nothing is real.</li></ul>
+<h2 id="1-install-claude"><a class="anchor" href="#1-install-claude" aria-hidden="true" tabindex="-1">#</a>1. Install Claude</h2>
+<p>Pick one:</p>
+<ul><li><strong>Claude desktop</strong> is the Claude app for Windows and Mac. Download it from <a href="https://claude.com/download" rel="noopener">claude.com/download</a>, install it and sign in.</li><li><strong>Claude Code</strong> runs in a terminal or in your code editor, and suits developers. Install it with <a href="https://code.claude.com/docs/en/overview" rel="noopener">Anthropic's steps</a>.</li></ul>
+<p>You can use both. Each one connects on its own.</p>
+<h2 id="2-connect-claude-to-sf-lens"><a class="anchor" href="#2-connect-claude-to-sf-lens" aria-hidden="true" tabindex="-1">#</a>2. Connect Claude to SF Lens</h2>
+<p>Start in SF Lens: open <strong>Settings → AI</strong> and find <strong>Connect to Claude</strong>. Copy the <strong>SF Lens extension Id</strong> shown there. Claude needs it so that Chrome lets the two talk.</p>
+<h3 id="claude-desktop"><a class="anchor" href="#claude-desktop" aria-hidden="true" tabindex="-1">#</a>Claude desktop</h3>
+<ol><li>Open the <strong>Claude connector (optional)</strong> folder in your SF Lens download.</li><li>Double-click <code>sf-lens.mcpb</code>, or drag it into Claude's <strong>Settings → Extensions</strong>. Click <strong>Install</strong>.</li><li>Paste the Id when Claude asks for <em>SF Lens extension Id</em>.</li><li>Add the SF Lens skill, which teaches Claude how to use SF Lens well: in Claude, open <strong>Settings → Capabilities → Skills</strong>, click <strong>Upload</strong> and pick <code>sf-lens-skill.zip</code> from the same folder.</li><li>Quit Claude and open it again.</li></ol>
+<h3 id="claude-code"><a class="anchor" href="#claude-code" aria-hidden="true" tabindex="-1">#</a>Claude Code</h3>
+<ol><li>Open a terminal.</li><li>Type <code>claude plugin marketplace add </code> (with a space at the end), then drag the <strong>Claude Code</strong> folder from <strong>Claude connector (optional)</strong> into the terminal so it types the path, and press <kbd>Enter</kbd>.</li><li>Run the install, with your Id at the end:</li></ol>
+<pre class="code"><code>claude plugin install sf-lens@sf-lens --config extension_id=YOUR-ID</code></pre>
+<p>The skill comes with the plugin. Start a new Claude Code session afterwards.</p>
+<h3 id="switch-it-on-in-sf-lens"><a class="anchor" href="#switch-it-on-in-sf-lens" aria-hidden="true" tabindex="-1">#</a>Switch it on in SF Lens</h3>
+<p>Back in <strong>Settings → AI</strong>, switch on <strong>Connect to Claude</strong>. Chrome asks once to let SF Lens talk to the connector: allow it.</p>
+<figure class="demo"><video controls preload="none" playsinline poster="/sflens/assets/video/claude-connect.jpg"><source src="/sflens/assets/video/claude-connect.mp4" type="video/mp4"></video><figcaption>Switching on Connect to Claude in Settings → AI</figcaption></figure>
+<p>When it works, SF Lens says <strong>Connected to Claude</strong>, with a badge for each app that's connected. Each open Claude session has its own connection, so you may see &quot;3 sessions&quot;.</p>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/claude-connected.webp" aria-label="Enlarge: Connected: Claude desktop and three Claude Code sessions, and what Claude did"><img src="/sflens/assets/img/shots/claude-connected.webp" alt="Connected: Claude desktop and three Claude Code sessions, and what Claude did" loading="lazy" decoding="async"></button><figcaption>Connected: Claude desktop and three Claude Code sessions, and what Claude did</figcaption></figure>
+<h3 id="on-windows-native-messaging-host-not-found"><a class="anchor" href="#on-windows-native-messaging-host-not-found" aria-hidden="true" tabindex="-1">#</a>On Windows: &quot;native messaging host not found&quot;</h3>
+<p>Claude desktop on Windows can't tell Chrome where the connector is by itself, so the connector leaves a small fix file for you. Run it once:</p>
+<ol><li>Press <kbd>Win</kbd>+<kbd>R</kbd>.</li><li>Paste <code>%USERPROFILE%\.sf-lens\register-chrome.cmd</code> and press <kbd>Enter</kbd>.</li><li>A black window says it's done. Click <strong>Try again</strong> in SF Lens.</li></ol>
+<p>If Windows can't find the file, the connector isn't installed yet: go back to step 2, restart Claude, then run it.</p>
+<h2 id="3-ask-your-first-questions"><a class="anchor" href="#3-ask-your-first-questions" aria-hidden="true" tabindex="-1">#</a>3. Ask your first questions</h2>
+<p>Open a record in Salesforce, then ask Claude in your own words. Claude first checks which org you're in, who you are and which page you have open, so &quot;this record&quot; and &quot;this account&quot; mean what you expect.</p>
+<figure class="doc-chat"><div class="chat" role="img" aria-label="Claude checks the page you have open, then answers from your org"><div class="chat-me">Why can't Grace Hopper edit Rating on this account?</div><div class="chat-tool"><b>get_context</b> Acme Global Corp (UAT sandbox), Account &quot;Northwind Traders&quot;</div><div class="chat-tool"><b>check_user_access</b> Grace Hopper, this account, the Rating field</div><div class="chat-ai"><p><strong>Grace can see Rating but not edit it.</strong> She can edit the account itself, but her only access to the Rating field comes from the <strong>Account Editors</strong> permission set, and it gives Read only.</p></div></div><figcaption>Claude checks the page you have open, then answers from your org</figcaption></figure>
+<p>Some questions to start with:</p>
+<div class="table-wrap"><table><thead><tr><th>Ask</th><th>What Claude does</th></tr></thead><tbody><tr><td>What am I looking at?</td><td>Reads the record you have open and explains its key fields</td></tr><tr><td>Why did this opportunity fail to save?</td><td>Lists the validation rules, flows and triggers that run on save, and names the one that blocked it</td></tr><tr><td>What runs when an account is updated?</td><td>Walks through the automation in the order Salesforce runs it</td></tr><tr><td>Who can edit the Rating field on Account?</td><td>Checks field access across profiles and permission sets</td></tr><tr><td>How many open cases per owner?</td><td>Writes and runs a SOQL query, and shows it so you can reuse it</td></tr><tr><td>What does the OrderService class do?</td><td>Reads the Apex and explains it, with what it calls and saves</td></tr><tr><td>Find the debug log for my last error</td><td>Lists recent logs and reads the one with the error</td></tr></tbody></table></div>
+<p>Reading never changes anything, so ask freely.</p>
+<h2 id="4-approve-or-decline-a-change"><a class="anchor" href="#4-approve-or-decline-a-change" aria-hidden="true" tabindex="-1">#</a>4. Approve or decline a change</h2>
+<p>When Claude wants to change something (a record, a permission, a picklist, some Apex to run), SF Lens opens a window that shows exactly what will happen: what Claude wants to do, in which org, and each change as <strong>Now</strong> and <strong>After</strong>.</p>
+<figure class="doc-chat"><div class="chat" role="img" aria-label="Claude says what it wants to change, then waits for you"><div class="chat-me">Give Grace edit access to the Rating field.</div><div class="chat-tool"><b>field_access</b> Account.Rating: Account Editors gives Read</div><div class="chat-tool"><b>set_field_access</b> waiting for your approval in SF Lens</div><div class="chat-ai"><p>I've asked to give <strong>Edit</strong> on Account.Rating through the <strong>Account Editors</strong> permission set, which Grace already has. Approve it in the SF Lens window when you're ready.</p></div></div><figcaption>Claude says what it wants to change, then waits for you</figcaption></figure>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/claude-approve.webp" aria-label="Enlarge: The approval window: the change as Now and After, in a sandbox"><img src="/sflens/assets/img/shots/claude-approve.webp" alt="The approval window: the change as Now and After, in a sandbox" loading="lazy" decoding="async"></button><figcaption>The approval window: the change as Now and After, in a sandbox</figcaption></figure>
+<ul><li><strong>Approve</strong> makes the change, with your access. Validation rules, flows and triggers run as usual.</li><li><strong>Decline</strong>, or <kbd>Esc</kbd>, leaves the org as it was. Claude is told not to try that change again unless you ask.</li><li>If you don't answer, the window declines by itself after 3 minutes.</li></ul>
+<figure class="demo"><video controls preload="none" playsinline poster="/sflens/assets/video/claude-approve.jpg"><source src="/sflens/assets/video/claude-approve.mp4" type="video/mp4"></video><figcaption>Approving a change from Claude</figcaption></figure>
+<p>In production, the window has a red bar, and <strong>Approve</strong> stays off until you tick <strong>I understand this changes production</strong>.</p>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/claude-approve-prod.webp" aria-label="Enlarge: In production you confirm once more before Approve works"><img src="/sflens/assets/img/shots/claude-approve-prod.webp" alt="In production you confirm once more before Approve works" loading="lazy" decoding="async"></button><figcaption>In production you confirm once more before Approve works</figcaption></figure>
+<h2 id="5-undo-what-claude-did"><a class="anchor" href="#5-undo-what-claude-did" aria-hidden="true" tabindex="-1">#</a>5. Undo what Claude did</h2>
+<p>Everything Claude changes can be put back, the same way as changes you make yourself:</p>
+<ul><li><strong>Access</strong> (permissions, permission sets, making users alike): <strong>Users → Change log</strong>, then <strong>Undo</strong>. You can also ask Claude to undo it, and approve that too.</li><li><strong>Picklist cleanups</strong>: <strong>Picklist Cleanup → Change log</strong>, then <strong>Undo</strong>.</li><li><strong>Renames</strong>: <strong>Rename → Change log</strong>, then <strong>Undo</strong>.</li><li><strong>Components and Lightning pages</strong>: SF Lens keeps a backup of what was there. Ask Claude to restore the earlier version.</li><li><strong>Deleted records</strong>: the Salesforce Recycle Bin keeps them for 15 days.</li></ul>
+<p><strong>Settings → AI → Connect to Claude</strong> also lists <strong>What Claude did</strong>: each request, when, and whether it was done, failed or declined.</p>
+<h2 id="if-something-doesnt-work"><a class="anchor" href="#if-something-doesnt-work" aria-hidden="true" tabindex="-1">#</a>If something doesn't work</h2>
+<div class="table-wrap"><table><thead><tr><th>What you see</th><th>What to do</th></tr></thead><tbody><tr><td>Claude says SF Lens isn't connected</td><td>Check that Chrome is open with your org in a tab, and that <strong>Connect to Claude</strong> is on</td></tr><tr><td>&quot;The SF Lens connector isn't set up yet&quot;</td><td>Install the connector (step 2), restart Claude, then click <strong>Try again</strong></td></tr><tr><td>&quot;native messaging host not found&quot; (Windows)</td><td>Run <code>register-chrome.cmd</code> as shown above</td></tr><tr><td>&quot;Installed for a different SF Lens Id&quot;</td><td>Put this SF Lens's Id in the connector's settings in Claude (desktop: <strong>Settings → Extensions → SF Lens</strong>; Claude Code: run <code>/plugin configure sf-lens@sf-lens</code>), restart Claude, then <strong>Try again</strong></td></tr><tr><td>&quot;Chrome needs your OK&quot;</td><td>Switch <strong>Connect to Claude</strong> off and on again, and allow it</td></tr><tr><td>Claude can't read something</td><td>It works with your access. If you can't see it in Salesforce, Claude can't either. See <a href="/sflens/docs/permissions-needed.html">Who can use what</a></td></tr><tr><td>Claude answers about the wrong org</td><td>With several orgs open in Chrome, tell Claude which one to use, for example &quot;in the UAT sandbox&quot;</td></tr></tbody></table></div>
+<p>More fixes are in <a href="/sflens/docs/troubleshooting.html">Troubleshooting</a>.</p>
+<h2 id="related"><a class="anchor" href="#related" aria-hidden="true" tabindex="-1">#</a>Related</h2>
+<ul><li><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a>: everything Claude can do, in full</li><li><a href="/sflens/docs/ai-assistant.html">AI assistant</a>: Ask AI inside SF Lens, without Claude</li><li><a href="/sflens/privacy.html">Privacy</a></li></ul>
+      <p class="docs-feedback">Something wrong or missing on this page? <a href="https://github.com/mohamed-k-farahat/sflens/issues/new?labels=docs&title=Docs%3A%20Get%20started%20with%20Claude&body=Page%3A%20https%3A%2F%2Fmohamed-k-farahat.github.io%2Fsflens%2Fdocs%2Fguide-get-started-with-claude.html%0A%0A**What's%20wrong%20or%20missing%3F**%0A%0A" rel="noopener">Suggest a fix</a></p>
+      <nav class="docs-pager" aria-label="Previous and next"><a class="prev" href="/sflens/docs/the-panel.html"><span class="pg-dir"><svg class="pg-arrow" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Previous</span><span class="pg-title">The panel</span></a><a class="next" href="/sflens/docs/guide-user-cant-see-record.html"><span class="pg-dir">Next<svg class="pg-arrow" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="pg-title">A user can't see or edit a record or field</span></a></nav>
+    </article>
+    <aside class="docs-toc" aria-label="On this page"><p>On this page</p><a href="#try-it">Try it</a><a href="#what-you-need">What you need</a><a href="#1-install-claude">1. Install Claude</a><a href="#2-connect-claude-to-sf-lens">2. Connect Claude to SF Lens</a><a href="#3-ask-your-first-questions">3. Ask your first questions</a><a href="#4-approve-or-decline-a-change">4. Approve or decline a change</a><a href="#5-undo-what-claude-did">5. Undo what Claude did</a><a href="#if-something-doesnt-work">If something doesn't work</a><a href="#related">Related</a></aside>
+  </div>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.69.0</span></div>
+    <nav aria-label="Footer">
+      <a href="/sflens/docs/">Docs</a>
+      <a href="/sflens/install.html">Install</a>
+      <a href="/sflens/whats-new.html">What's new</a>
+      <a href="/sflens/privacy.html">Privacy</a>
+      <a href="/sflens/faq.html">FAQ</a>
+      <a href="/sflens/report.html">Report a problem</a>
+    </nav>
+    <p class="footer-note">SF Lens is an independent tool. It isn’t made by or affiliated with Salesforce. Salesforce is a trademark of Salesforce, Inc.</p>
+  </div>
+</footer>
+<dialog class="search-dlg" aria-label="Search the site">
+  <div class="search-box"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" placeholder="Search the docs, install guide, questions and releases" aria-label="Search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list"><button class="search-close" type="button" aria-label="Close search">Esc</button></div>
+  <div id="search-results" class="search-results" role="listbox" aria-label="Results"></div>
+  <p class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></p>
+</dialog>
+<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
+<script src="/sflens/assets/js/site.js?v=2.69.0" defer></script>
+</body>
+</html>

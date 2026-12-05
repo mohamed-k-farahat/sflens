@@ -1,14 +1,14 @@
 {
-  "version": "2.68.0",
+  "version": "2.69.0",
   "date": "2026-12-05",
   "kind": "Feature release",
   "highlights": [
-    "Apex Map is now Code Map",
-    "From the button to the database",
-    "Called by names the components",
-    "Code Map → Coverage"
+    "Ask AI in every tool",
+    "Answers you can use",
+    "Questions that open what's there",
+    "AI buttons stand out"
   ],
-  "download": "https://github.com/mohamed-k-farahat/sflens/releases/download/v2.68.0/SF-Lens-2.68.0.zip",
-  "notes": "https://mohamed-k-farahat.github.io/sflens/whats-new.html#v2-68-0",
+  "download": "https://github.com/mohamed-k-farahat/sflens/releases/download/v2.69.0/SF-Lens-2.69.0.zip",
+  "notes": "https://mohamed-k-farahat.github.io/sflens/whats-new.html#v2-69-0",
   "update": "https://mohamed-k-farahat.github.io/sflens/install.html#update"
 }
