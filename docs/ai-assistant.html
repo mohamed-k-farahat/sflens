@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.71.1">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.72.0">
 <script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 </head>
 <body class="page-docs">
@@ -54,7 +54,7 @@
       <p>The AI assistant writes SOQL and Apex from plain English, explains code, formulas, flows and access results, works out why a save or a flow failed, summarises debug logs, and matches Data Loader columns to fields. It's optional and off until you turn it on. It only drafts: nothing runs or saves on its own.</p>
 <aside class="try-it" id="try-it"><p class="try-it-head">Try it</p><ol><li>Open <strong>Settings</strong> at the bottom of the sidebar, choose the <strong>AI</strong> tab and switch on <strong>Turn on the AI assistant</strong>.</li><li>Under <strong>Provider</strong>, pick Pollinations. It works without a key.</li><li>In SOQL Studio, click <strong>Ask AI</strong> at the top right, then <strong>Write a query</strong>. Describe a query such as &quot;open opportunities closing this month&quot;, click <strong>Write SOQL</strong>, then <strong>Send to</strong> Pollinations.</li></ol></aside>
 <h2 id="turn-it-on"><a class="anchor" href="#turn-it-on" aria-hidden="true" tabindex="-1">#</a>Turn it on</h2>
-<ol><li>Open <strong>Settings</strong> at the bottom of the sidebar and choose the <strong>AI</strong> tab.</li><li>Switch on <strong>Turn on the AI assistant</strong>.</li><li>Pick a <strong>Provider</strong> and, if it needs one, paste your key.</li></ol>
+<ol><li>Open <strong>Settings</strong> at the bottom of the sidebar and choose the <strong>AI</strong> tab.</li><li>Switch on <strong>Turn on the AI assistant</strong>.</li><li>Pick a <strong>Provider</strong> and, if it needs one, paste your key.</li><li>Chrome asks to let SF Lens reach that provider's site. Click <strong>Allow</strong>. SF Lens can't reach any AI site until you do, and it asks again if you pick another provider.</li></ol>
 <div class="table-wrap"><table><thead><tr><th>Provider</th><th>Key</th><th>Good to know</th></tr></thead><tbody><tr><td>Pollinations</td><td>No key</td><td>Works straight away. A public community service, so it can be slow or busy, and record data is always masked. One answer every 45 seconds</td></tr><tr><td>Groq</td><td>Free key</td><td>Very fast. A free key takes a minute, with no credit card. Groq doesn't train on your requests</td></tr><tr><td>Gemini</td><td>Free key</td><td>The best free quality, good with big objects. On the free tier, Google may use prompts to improve its products</td></tr><tr><td>Claude</td><td>Paid key</td><td>The most accurate. Uses your Anthropic key, about a cent per request</td></tr><tr><td>ChatGPT</td><td>Paid key</td><td>OpenAI's models with your own OpenAI API key, billed by OpenAI. Pick any chat model your key has</td></tr></tbody></table></div>
 <p>Each key field says where to get a key. Keys are kept only in this browser and never sync to your other computers.</p>
 <figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/claude-connector.webp" aria-label="Enlarge: Settings → AI: pick a provider. Pollinations works without a key"><img src="/sflens/assets/img/shots/claude-connector.webp" alt="Settings → AI: pick a provider. Pollinations works without a key" loading="lazy" decoding="async"></button><figcaption>Settings → AI: pick a provider. Pollinations works without a key</figcaption></figure>
@@ -81,7 +81,7 @@
 <h2 id="long-answers-and-busy-providers"><a class="anchor" href="#long-answers-and-busy-providers" aria-hidden="true" tabindex="-1">#</a>Long answers and busy providers</h2>
 <ul><li>Close the dialog and the answer keeps going. It's in the <strong>bell</strong> at the top: when it's ready, a message says so, and <strong>Go there</strong> opens the answer in the tool that asked, with that tool's buttons. See <a href="/sflens/docs/the-panel.html#keep-track-of-long-tasks">Keep track of long tasks</a>.</li><li>If an answer is cut off, SF Lens asks for the rest automatically. You can also click <strong>Get the rest</strong>.</li><li>With Claude, a big request offers <strong>Run in background</strong>. It has no time limit and costs half; the answer usually comes within minutes. It waits in the bell, and Chrome asks once to show a notification when it's ready.</li><li>When a free provider is busy, another free provider takes over. ChatGPT is never swapped for a free provider without telling you.</li></ul>
 <h2 id="good-to-know"><a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Good to know</h2>
-<ul><li>The AI sees only what is in the request you send, which comes from what you can see in the org.</li><li>It never changes your org. Anything it drafts, you run or save yourself, with the usual production checks.</li><li>Requests go straight from your browser to the provider you picked. SF Lens has no servers and stores nothing outside your browser. See the <a href="/sflens/privacy.html">privacy policy</a>.</li><li>Want Claude to work in your org with tools instead of drafts? See <a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a>.</li></ul>
+<ul><li>The AI sees only what is in the request you send, which comes from what you can see in the org.</li><li>It never changes your org. Anything it drafts, you run or save yourself, with the usual production checks.</li><li>If a request says SF Lens isn't allowed to reach a provider, click <strong>Allow</strong> in the dialog, then ask again. You can take the permission back in Chrome's extension settings.</li><li>Requests go straight from your browser to the provider you picked. SF Lens has no servers and stores nothing outside your browser. See the <a href="/sflens/privacy.html">privacy policy</a>.</li><li>Want Claude to work in your org with tools instead of drafts? See <a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a>.</li></ul>
 <h2 id="related"><a class="anchor" href="#related" aria-hidden="true" tabindex="-1">#</a>Related</h2>
 <ul><li><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a></li><li><a href="/sflens/docs/settings.html">Settings</a></li><li><a href="/sflens/docs/soql-studio.html">SOQL Studio</a></li><li><a href="/sflens/privacy.html">Privacy</a></li></ul>
       <p class="docs-feedback">Something wrong or missing on this page? <a href="https://github.com/mohamed-k-farahat/sflens/issues/new?labels=docs&title=Docs%3A%20AI%20assistant&body=Page%3A%20https%3A%2F%2Fmohamed-k-farahat.github.io%2Fsflens%2Fdocs%2Fai-assistant.html%0A%0A**What's%20wrong%20or%20missing%3F**%0A%0A" rel="noopener">Suggest a fix</a></p>
@@ -92,7 +92,7 @@
 </main>
 <footer class="footer">
   <div class="footer-in">
-    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.71.1</span></div>
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.72.0</span></div>
     <nav aria-label="Footer">
       <a href="/sflens/docs/">Docs</a>
       <a href="/sflens/install.html">Install</a>
@@ -110,6 +110,6 @@
   <p class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></p>
 </dialog>
 <div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
-<script src="/sflens/assets/js/site.js?v=2.71.1" defer></script>
+<script src="/sflens/assets/js/site.js?v=2.72.0" defer></script>
 </body>
 </html>
