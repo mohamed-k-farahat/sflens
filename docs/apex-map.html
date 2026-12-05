@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.71.0">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.71.1">
 <script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 </head>
 <body class="page-docs">
@@ -74,7 +74,7 @@
 <figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/apex-map-picture.webp" aria-label="Enlarge: OrderTrigger and everything it reaches, coloured by a debug log of an order update. The query and the insert in a loop each ran 12 times"><img src="/sflens/assets/img/shots/apex-map-picture.webp" alt="OrderTrigger and everything it reaches, coloured by a debug log of an order update. The query and the insert in a loop each ran 12 times" loading="lazy" decoding="async"></button><figcaption>OrderTrigger and everything it reaches, coloured by a debug log of an order update. The query and the insert in a loop each ran 12 times</figcaption></figure>
 <h2 id="components-and-pages"><a class="anchor" href="#components-and-pages" aria-hidden="true" tabindex="-1">#</a>Components and pages</h2>
 <p>Pick a Lightning web component, Aura component or Visualforce page like a class. Names follow Salesforce: <code>c:orderSummary</code> for a component, <code>/apex/OrderInvoice</code> for a page.</p>
-<ul><li><strong>The Apex it calls</strong>, by where the call is: each Lightning web component function and <code>@wire</code> property (marked <strong>wired</strong>), each Aura <code>c.method</code>, and a Visualforce page's buttons, data and remote actions.</li><li><strong>The components it uses</strong>: <code>&lt;c-order-line&gt;</code>, <code>&lt;c:caseRow&gt;</code>, Visualforce components and included pages. Open one to see what it calls.</li><li><strong>Used by</strong>: the Lightning pages and components it sits on.</li></ul>
+<ul><li><strong>The Apex it calls</strong>, by where the call is: each Lightning web component function and <code>@wire</code> property (marked <strong>wired</strong>), each Aura <code>c.method</code>, and a Visualforce page's buttons, data and remote actions.</li><li><strong>The components it uses</strong>: <code>&lt;c-order-line&gt;</code>, <code>&lt;c:caseRow&gt;</code>, Visualforce components and included pages. Open one to see what it calls.</li><li><strong>Message channels</strong>: where it publishes or listens on a Lightning message channel (<code>publish</code> and <code>subscribe</code> in a Lightning web component, <code>&lt;lightning:messageChannel&gt;</code> in Aura, <code>sforce.one</code> in Visualforce), and which components are at the other end. In the diagram, a dotted violet arrow runs from the publisher to each component that listens, whichever one you start from.</li><li><strong>Used by</strong>: the Lightning pages and components it sits on.</li></ul>
 <p>Calls open into the class as for any class. In the diagram, the component is the purple box on the left: one picture from the button to the database. A class's <strong>Called by</strong> names the components and pages that call it, and which methods: &quot;c:orderSummary · getOrders (wired), repriceOrders&quot;.</p>
 <figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/apex-map-component.webp" aria-label="Enlarge: A Lightning web component: the Apex its wire and its Reprice button call, and the component it uses"><img src="/sflens/assets/img/shots/apex-map-component.webp" alt="A Lightning web component: the Apex its wire and its Reprice button call, and the component it uses" loading="lazy" decoding="async"></button><figcaption>A Lightning web component: the Apex its wire and its Reprice button call, and the component it uses</figcaption></figure>
 <figure class="demo"><video controls preload="none" playsinline poster="/sflens/assets/video/code-map-component.jpg"><source src="/sflens/assets/video/code-map-component.mp4" type="video/mp4"></video><figcaption>Opening a Lightning web component in Code Map: the Apex it calls, then what that Apex does</figcaption></figure>
@@ -95,7 +95,7 @@
 </main>
 <footer class="footer">
   <div class="footer-in">
-    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.71.0</span></div>
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.71.1</span></div>
     <nav aria-label="Footer">
       <a href="/sflens/docs/">Docs</a>
       <a href="/sflens/install.html">Install</a>
@@ -113,6 +113,6 @@
   <p class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></p>
 </dialog>
 <div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
-<script src="/sflens/assets/js/site.js?v=2.71.0" defer></script>
+<script src="/sflens/assets/js/site.js?v=2.71.1" defer></script>
 </body>
 </html>

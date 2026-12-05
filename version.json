@@ -1,14 +1,14 @@
 {
-  "version": "2.71.0",
+  "version": "2.71.1",
   "date": "2026-12-05",
-  "kind": "Feature release",
+  "kind": "Update",
   "highlights": [
+    "Code Map follows message channels",
     "AI answers in the bell",
     "More tasks are tracked",
-    "Tasks",
-    "On the sidebar"
+    "Tasks"
   ],
-  "download": "https://github.com/mohamed-k-farahat/sflens/releases/download/v2.71.0/SF-Lens-2.71.0.zip",
-  "notes": "https://mohamed-k-farahat.github.io/sflens/whats-new.html#v2-71-0",
+  "download": "https://github.com/mohamed-k-farahat/sflens/releases/download/v2.71.1/SF-Lens-2.71.1.zip",
+  "notes": "https://mohamed-k-farahat.github.io/sflens/whats-new.html#v2-71-1",
   "update": "https://mohamed-k-farahat.github.io/sflens/install.html#update"
 }
