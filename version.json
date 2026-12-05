@@ -1,14 +1,14 @@
 {
-  "version": "2.69.0",
+  "version": "2.69.1",
   "date": "2026-12-05",
-  "kind": "Feature release",
+  "kind": "Update",
   "highlights": [
+    "One AI button per tool",
     "Ask AI in every tool",
     "Answers you can use",
-    "Questions that open what's there",
-    "AI buttons stand out"
+    "Questions that open what's there"
   ],
-  "download": "https://github.com/mohamed-k-farahat/sflens/releases/download/v2.69.0/SF-Lens-2.69.0.zip",
-  "notes": "https://mohamed-k-farahat.github.io/sflens/whats-new.html#v2-69-0",
+  "download": "https://github.com/mohamed-k-farahat/sflens/releases/download/v2.69.1/SF-Lens-2.69.1.zip",
+  "notes": "https://mohamed-k-farahat.github.io/sflens/whats-new.html#v2-69-1",
   "update": "https://mohamed-k-farahat.github.io/sflens/install.html#update"
 }

@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.69.0">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.69.1">
 <script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 </head>
 <body class="page-docs">
@@ -58,7 +58,7 @@
 <h2 id="write-a-query"><a class="anchor" href="#write-a-query" aria-hidden="true" tabindex="-1">#</a>Write a query</h2>
 <ol><li>Type an object in the <strong>Object…</strong> box. If the editor is empty, SF Lens writes a starter query for it. If you already have a query, press <kbd>Enter</kbd> to open the starter query in a new tab.</li><li>Type in the editor. The suggestion list opens by itself after <code>SELECT</code>, a comma, <code>WHERE</code>, <code>AND</code>, <code>OR</code>, <code>ORDER BY</code> and <code>GROUP BY</code>. Press <kbd>Tab</kbd> to accept a suggestion, or <kbd>Ctrl</kbd>+<kbd>Space</kbd> to see them all.</li><li>Pick fields from the <strong>Add field</strong> menu if you prefer clicking.</li><li>Press <kbd>Ctrl</kbd>+<kbd>Enter</kbd>, or click <strong>Run</strong>.</li></ol>
 <p>Suggestions find fields the way you remember them: &quot;rev&quot; finds AnnualRevenue, by API name or by label. They follow relationships such as <code>Account.Owner.Name</code> and offer only the keywords that can come next. Point at a field in the editor to see its label, type, help text and picklist values.</p>
-<p>Click <strong>Builder</strong> to pick fields and conditions without typing, or <strong>Ask</strong> to describe the query in plain English and click <strong>Write SOQL</strong>. <strong>Templates</strong> has ready-made queries for the current object and the org.</p>
+<p>Click <strong>Builder</strong> to pick fields and conditions without typing, or <strong>Ask AI → Write a query</strong> to describe the query in plain English and click <strong>Write SOQL</strong>. <strong>Templates</strong> has ready-made queries for the current object and the org.</p>
 <h2 id="filter-on-the-values-the-org-really-has"><a class="anchor" href="#filter-on-the-values-the-org-really-has" aria-hidden="true" tabindex="-1">#</a>Filter on the values the org really has</h2>
 <p>After a field in <code>WHERE</code>, SF Lens offers only the operators that fit its type. Then it shows the values that field actually has in the org, most common first, with how many records have each. Pick one and it's quoted for you.</p>
 <figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/soql.webp" aria-label="Enlarge: After WHERE Industry = ' SF Lens lists the industries the org uses, with record counts"><img src="/sflens/assets/img/shots/soql.webp" alt="After WHERE Industry = ' SF Lens lists the industries the org uses, with record counts" loading="lazy" decoding="async"></button><figcaption>After WHERE Industry = ' SF Lens lists the industries the org uses, with record counts</figcaption></figure>
@@ -88,7 +88,7 @@ WHERE Industry = 'Technology' AND CreatedDate = LAST_N_DAYS:30</code></pre>
 </main>
 <footer class="footer">
   <div class="footer-in">
-    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.69.0</span></div>
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.69.1</span></div>
     <nav aria-label="Footer">
       <a href="/sflens/docs/">Docs</a>
       <a href="/sflens/install.html">Install</a>
@@ -106,6 +106,6 @@ WHERE Industry = 'Technology' AND CreatedDate = LAST_N_DAYS:30</code></pre>
   <p class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></p>
 </dialog>
 <div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
-<script src="/sflens/assets/js/site.js?v=2.69.0" defer></script>
+<script src="/sflens/assets/js/site.js?v=2.69.1" defer></script>
 </body>
 </html>
