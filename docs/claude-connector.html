@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.70.1">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.71.0">
 <script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 </head>
 <body class="page-docs">
@@ -73,6 +73,7 @@
 <p>When Claude wants to change something, an SF Lens window opens and shows exactly what will happen:</p>
 <ul><li>What Claude wants to do, and in which org.</li><li>For a record or permission, each change as <strong>Now</strong> and <strong>After</strong>.</li><li>For Apex, the code that will run as you. For a component or page, the files and what changes on the page.</li><li>In production, a red warning. You also tick <strong>I understand this changes production</strong> before Approve works.</li></ul>
 <p>Nothing changes until you click <strong>Approve</strong>. <strong>Decline</strong> (or <kbd>Esc</kbd>) leaves the org as it was. If you don't answer, the window declines by itself after 3 minutes. A change you decline stays declined: Claude is told not to try it again unless you ask.</p>
+<p>If the window went behind Chrome, the request also waits in SF Lens's <strong>bell</strong> at the top, as <strong>Claude asks: …</strong>. <strong>Go there</strong> brings the window back to the front. A request nobody answered in time shows there too, so you know Claude didn't make the change.</p>
 <p>A change too big to show in full can't be approved from Claude. Make it yourself in Salesforce, or ask Claude for a smaller change.</p>
 <h2 id="undo-what-claude-did"><a class="anchor" href="#undo-what-claude-did" aria-hidden="true" tabindex="-1">#</a>Undo what Claude did</h2>
 <ul><li><strong>Access changes</strong> (permissions, permission sets, making users alike) go in <strong>Users → Change log</strong>, like changes you make yourself. Click <strong>Undo</strong> there, or ask Claude to undo it. That undo also asks for your approval.</li><li><strong>Picklist cleanups</strong> go in <strong>Picklist Cleanup → Change log</strong>, like cleanups you make yourself. Click <strong>Undo</strong> there.</li><li><strong>Renames</strong> go in <strong>Rename → Change log</strong>. Click <strong>Undo</strong> there.</li><li><strong>Component and Lightning page changes</strong> keep a backup of what was there before. Ask Claude to restore the earlier version, and approve it.</li><li><strong>Deleted records</strong> go to the Recycle Bin, where you can restore them for 15 days.</li></ul>
@@ -89,7 +90,7 @@
 </main>
 <footer class="footer">
   <div class="footer-in">
-    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.70.1</span></div>
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.71.0</span></div>
     <nav aria-label="Footer">
       <a href="/sflens/docs/">Docs</a>
       <a href="/sflens/install.html">Install</a>
@@ -107,6 +108,6 @@
   <p class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></p>
 </dialog>
 <div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
-<script src="/sflens/assets/js/site.js?v=2.70.1" defer></script>
+<script src="/sflens/assets/js/site.js?v=2.71.0" defer></script>
 </body>
 </html>

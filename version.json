@@ -1,14 +1,14 @@
 {
-  "version": "2.70.1",
+  "version": "2.71.0",
   "date": "2026-12-05",
-  "kind": "Update",
+  "kind": "Feature release",
   "highlights": [
+    "AI answers in the bell",
+    "More tasks are tracked",
     "Tasks",
-    "On the sidebar",
-    "A message when it ends",
-    "Even with SF Lens closed"
+    "On the sidebar"
   ],
-  "download": "https://github.com/mohamed-k-farahat/sflens/releases/download/v2.70.1/SF-Lens-2.70.1.zip",
-  "notes": "https://mohamed-k-farahat.github.io/sflens/whats-new.html#v2-70-1",
+  "download": "https://github.com/mohamed-k-farahat/sflens/releases/download/v2.71.0/SF-Lens-2.71.0.zip",
+  "notes": "https://mohamed-k-farahat.github.io/sflens/whats-new.html#v2-71-0",
   "update": "https://mohamed-k-farahat.github.io/sflens/install.html#update"
 }

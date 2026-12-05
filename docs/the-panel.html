@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.70.1">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.71.0">
 <script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 </head>
 <body class="page-docs">
@@ -72,11 +72,12 @@
 <p>SF Lens works in whichever org the Salesforce tab in front of you belongs to. Switch tabs and it switches orgs. Save the orgs you use in <strong>Settings → Orgs</strong> to jump between them, compare them in <a href="/sflens/docs/org-compare.html">Org Compare</a>, or copy records from one to another with <a href="/sflens/docs/data-loader.html">Data Loader</a>.</p>
 <p>Long jobs, like a data load or a deploy, finish in the org they started in, even if you switch tabs while they run.</p>
 <h2 id="keep-track-of-long-tasks"><a class="anchor" href="#keep-track-of-long-tasks" aria-hidden="true" tabindex="-1">#</a>Keep track of long tasks</h2>
-<p>Start a deploy, a test run, a data load or a search, then go and do something else. SF Lens keeps track of it for you:</p>
-<ul><li><strong>On the sidebar</strong>: the tool that's working shows a small spinner. It turns into a green tick when it's done, or a red dot if something went wrong, until you open the tool.</li><li><strong>A message with Go there</strong>: when a task finishes while you're in another tool, a message says how it went. <strong>Go there</strong> opens the tool with the result, in the right org's tab.</li><li><strong>The bell</strong> in the top bar counts what's running and the results you haven't looked at. Click it to see every task from today, with its org, how far it got or how it ended, and <strong>Go there</strong>.</li><li><strong>When SF Lens isn't on screen</strong>: deploys, validations, downloads, Apex test runs and Bulk jobs run in Salesforce, so SF Lens keeps checking them even after you close the panel. Turn on desktop notifications in the bell (Chrome asks once) to be told when one finishes. Click the notification to go back to it.</li></ul>
-<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/tasks-menu.webp" aria-label="Enlarge: The bell: a test run still going, a deploy that succeeded and a data load with failed rows, each with Go there."><img src="/sflens/assets/img/shots/tasks-menu.webp" alt="The bell: a test run still going, a deploy that succeeded and a data load with failed rows, each with Go there." loading="lazy" decoding="async"></button><figcaption>The bell: a test run still going, a deploy that succeeded and a data load with failed rows, each with Go there.</figcaption></figure>
+<p>Start a deploy, a test run, a data load, a search or an AI answer, then go and do something else. SF Lens keeps track of it for you:</p>
+<ul><li><strong>On the sidebar</strong>: the tool that's working shows a small spinner. It turns into a green tick when it's done, or a red dot if something went wrong, until you open the tool.</li><li><strong>A message with Go there</strong>: when a task finishes while you're in another tool, a message says how it went. <strong>Go there</strong> opens the tool with the result, in the right org's tab.</li><li><strong>The bell</strong> in the top bar counts what's running and the results you haven't looked at. Click it to see every task from today, with its org, how far it got or how it ended, and <strong>Go there</strong>.</li><li><strong>When SF Lens isn't on screen</strong>: deploys, validations, downloads, Apex test runs and Bulk jobs run in Salesforce, so SF Lens keeps checking them even after you close the panel. AI answers keep going too. Turn on desktop notifications in the bell (Chrome asks once) to be told when one finishes. Click the notification to go back to it.</li><li><strong>AI answers</strong>: close the Ask AI dialog and the answer keeps being written. When it's ready, <strong>Go there</strong> opens it in the tool that asked, with that tool's buttons (such as putting a query in SOQL Studio).</li><li><strong>Claude's requests</strong>: when Claude asks to change something, the request waits in the bell as <strong>Claude asks: …</strong> until you approve or decline it. <strong>Go there</strong> brings its window back to the front.</li></ul>
+<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/tasks-menu.webp" aria-label="Enlarge: The bell: a request from Claude waiting for you, a test run still going, an AI answer that's ready and a data load with failed rows, each with Go there."><img src="/sflens/assets/img/shots/tasks-menu.webp" alt="The bell: a request from Claude waiting for you, a test run still going, an AI answer that's ready and a data load with failed rows, each with Go there." loading="lazy" decoding="async"></button><figcaption>The bell: a request from Claude waiting for you, a test run still going, an AI answer that's ready and a data load with failed rows, each with Go there.</figcaption></figure>
 <figure class="demo"><video controls preload="none" playsinline poster="/sflens/assets/video/tasks.jpg"><source src="/sflens/assets/video/tasks.mp4" type="video/mp4"></video><figcaption>Run tests, switch to another tool, then go back from the message when they finish</figcaption></figure>
-<p>Quick reads, such as a search or a query, only show up if you leave before they finish. If you wait for them, the tool already shows the result.</p>
+<p>Quick reads only show up if you leave before they finish: a search, a query, Run Apex, field usage, or an AI answer you wait for. If you stay, the tool already shows the result.</p>
+<p>Also tracked: Code Coverage test runs (their results open in Apex Console), Record Copy in Data Loader, and deleting old flow versions or paused flows.</p>
 <aside class="callout tip"><p><strong>Note:</strong> A task SF Lens runs itself (a data load, a rename, a picklist cleanup) stops if you close every SF Lens window before it ends. The bell then marks it <strong>SF Lens was closed before this finished</strong>, so you know to check it in Salesforce.</p></aside>
 <h2 id="good-to-know"><a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Good to know</h2>
 <ul><li>SF Lens can see and do only what your Salesforce user can.</li><li>Anything that changes the org asks you first. In production it asks again.</li><li><strong>Settings → Check SF Lens on this org</strong> lists what your access lets each tool read, and what it doesn't.</li></ul>
@@ -90,7 +91,7 @@
 </main>
 <footer class="footer">
   <div class="footer-in">
-    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.70.1</span></div>
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.71.0</span></div>
     <nav aria-label="Footer">
       <a href="/sflens/docs/">Docs</a>
       <a href="/sflens/install.html">Install</a>
@@ -108,6 +109,6 @@
   <p class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></p>
 </dialog>
 <div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
-<script src="/sflens/assets/js/site.js?v=2.70.1" defer></script>
+<script src="/sflens/assets/js/site.js?v=2.71.0" defer></script>
 </body>
 </html>

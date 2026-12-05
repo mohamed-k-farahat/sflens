@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.70.1">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.71.0">
 <script>(function(){try{var t=localStorage.getItem('sflens-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 </head>
 <body class="page-docs">
@@ -79,7 +79,7 @@
 <p>With <strong>Allow record data</strong> off (the default), SF Lens sends object and field names, code, formulas, error text and analysis results. It masks record IDs, email addresses and quoted values. Turn <strong>Allow record data</strong> on to also send sample values and debug log output when a feature needs them. Pollinations always gets masked data, whatever this setting says.</p>
 <aside class="callout careful"><p><strong>Careful:</strong> Check your company's policy before sending regulated or sensitive data, such as personal, financial or health information, to any AI service.</p></aside>
 <h2 id="long-answers-and-busy-providers"><a class="anchor" href="#long-answers-and-busy-providers" aria-hidden="true" tabindex="-1">#</a>Long answers and busy providers</h2>
-<ul><li>Close the dialog and the answer keeps going. Reopen it, or watch for the &quot;answer is ready&quot; note.</li><li>If an answer is cut off, SF Lens asks for the rest automatically. You can also click <strong>Get the rest</strong>.</li><li>With Claude, a big request offers <strong>Run in background</strong>. It has no time limit and costs half; the answer usually comes within minutes. Chrome asks once to show a notification when it's ready.</li><li>When a free provider is busy, another free provider takes over. ChatGPT is never swapped for a free provider without telling you.</li></ul>
+<ul><li>Close the dialog and the answer keeps going. It's in the <strong>bell</strong> at the top: when it's ready, a message says so, and <strong>Go there</strong> opens the answer in the tool that asked, with that tool's buttons. See <a href="/sflens/docs/the-panel.html#keep-track-of-long-tasks">Keep track of long tasks</a>.</li><li>If an answer is cut off, SF Lens asks for the rest automatically. You can also click <strong>Get the rest</strong>.</li><li>With Claude, a big request offers <strong>Run in background</strong>. It has no time limit and costs half; the answer usually comes within minutes. It waits in the bell, and Chrome asks once to show a notification when it's ready.</li><li>When a free provider is busy, another free provider takes over. ChatGPT is never swapped for a free provider without telling you.</li></ul>
 <h2 id="good-to-know"><a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Good to know</h2>
 <ul><li>The AI sees only what is in the request you send, which comes from what you can see in the org.</li><li>It never changes your org. Anything it drafts, you run or save yourself, with the usual production checks.</li><li>Requests go straight from your browser to the provider you picked. SF Lens has no servers and stores nothing outside your browser. See the <a href="/sflens/privacy.html">privacy policy</a>.</li><li>Want Claude to work in your org with tools instead of drafts? See <a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a>.</li></ul>
 <h2 id="related"><a class="anchor" href="#related" aria-hidden="true" tabindex="-1">#</a>Related</h2>
@@ -92,7 +92,7 @@
 </main>
 <footer class="footer">
   <div class="footer-in">
-    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.70.1</span></div>
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 2.71.0</span></div>
     <nav aria-label="Footer">
       <a href="/sflens/docs/">Docs</a>
       <a href="/sflens/install.html">Install</a>
@@ -110,6 +110,6 @@
   <p class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></p>
 </dialog>
 <div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
-<script src="/sflens/assets/js/site.js?v=2.70.1" defer></script>
+<script src="/sflens/assets/js/site.js?v=2.71.0" defer></script>
 </body>
 </html>
