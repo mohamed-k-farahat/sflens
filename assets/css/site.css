@@ -641,3 +641,42 @@ pre.code { position: relative; }
 .copy-code { position: absolute; top: 8px; right: 8px; font: 500 12px var(--body); color: #c9c7ec; background: rgb(255 255 255 / 8%); border: 1px solid rgb(255 255 255 / 14%); border-radius: 6px; padding: 3px 9px; cursor: pointer; opacity: 0; transition: opacity .15s; }
 pre.code:hover .copy-code, .copy-code:focus-visible { opacity: 1; }
 @media (hover: none) { .copy-code { opacity: 1; } }
+
+/* ---- pricing page ----------------------------------------------------------------------- */
+.plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; max-width: 1080px; margin: 0 auto 56px; align-items: start; }
+.plan { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-l); padding: 26px 26px 28px; display: flex; flex-direction: column; gap: 6px; }
+.plan-main { border: 2px solid var(--lens); box-shadow: var(--shadow-2); }
+.plan h2 { font-size: 22px; margin: 0; }
+.plan-price { margin: 8px 0 0; color: var(--ink-2); font-size: 16px; }
+.plan-price b { font: 800 40px/1.1 var(--display); color: var(--ink); margin-right: 4px; }
+.plan-alt { margin: 0; color: var(--ink-2); font-size: 15px; }
+.plan-for { margin: 6px 0 4px; color: var(--muted); font-size: 15px; }
+.plan ul { list-style: none; padding: 14px 0 0; margin: 4px 0 18px; border-top: 1px solid var(--line); }
+.plan li { padding: 5px 0 5px 24px; position: relative; font-size: 15.5px; }
+.plan li::before { content: ''; position: absolute; left: 2px; top: 11px; width: 10px; height: 6px; border-left: 2px solid var(--green); border-bottom: 2px solid var(--green); transform: rotate(-45deg); }
+.plan .btn { align-self: flex-start; margin-top: auto; }
+.plan-note { margin: 8px 0 0; color: var(--muted); font-size: 14px; }
+.beta-band { max-width: 760px; margin: 0 auto 36px; padding: 22px 26px; border: 1px solid var(--line); border-left: 4px solid var(--lens); border-radius: 14px; }
+.beta-band h2 { font-size: 22px; margin: 0 0 8px; }
+.beta-band p { margin: 8px 0 0; }
+/* during the beta (html[data-beta], set from data-beta-until) buying waits; after it, the beta notes go */
+html[data-beta] .after-beta, html:not([data-beta]) .in-beta { display: none !important; }
+.plans-h { font-size: 24px; margin: 36px 0 10px; }
+.plain-list { padding-left: 20px; margin: 0 0 1.2em; }
+.plain-list li { margin: 0 0 8px; color: var(--ink-2); }
+.plans + .narrow td:nth-child(n+2), .plans + .narrow th:nth-child(n+2) { text-align: center; width: 90px; }
+@media (max-width: 900px) { .plans { grid-template-columns: minmax(0, 1fr); max-width: 520px; } }
+
+/* Buy page */
+.buy-plans { display: grid; gap: 10px; margin: 8px 0 18px; }
+.buy-plan { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 12px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; cursor: pointer; }
+.buy-plan:has(input:checked) { border-color: var(--lens); box-shadow: 0 0 0 1px var(--lens); }
+.buy-plan small { color: var(--muted); }
+.buy-seats { display: flex; align-items: center; gap: 10px; }
+.buy-seats input { width: 90px; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); background: transparent; color: inherit; font: inherit; }
+.buy-note, .buy-small { color: var(--muted); font-size: 14px; }
+.buy-done { margin: 20px 0; padding: 16px 18px; border-radius: 12px; border: 1px solid var(--lens); }
+.buy-done h2 { margin: 0 0 6px; font-size: 20px; }
+.buy .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.buy [hidden] { display: none !important; }
+.buy-founder { padding: 12px 14px; border-radius: 10px; border: 1px solid var(--line); border-left: 4px solid var(--lens); }
