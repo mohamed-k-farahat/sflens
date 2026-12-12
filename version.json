@@ -1,15 +1,15 @@
 {
-  "version": "2.73.2",
-  "name": "0.0.02 Beta",
+  "version": "2.73.3",
+  "name": "0.0.03 Beta",
   "date": "2026-12-13",
   "kind": "Update",
   "highlights": [
-    "Code boxes: the hover card closes when the text changes",
-    "SOQL Studio suggests FROM after your fields",
-    "SF Lens Beta",
-    "Founders: 50% off for life"
+    "Code Map: clearer highlights",
+    "Code Map: less in the way",
+    "Component Studio: rich text in previews",
+    "Code boxes: the hover card closes when the text changes"
   ],
-  "download": "https://github.com/mohamed-k-farahat/sflens/releases/download/v2.73.2/SF-Lens-0.0.02-Beta.zip",
-  "notes": "https://mohamed-k-farahat.github.io/sflens/whats-new.html#v0-0-02-beta",
+  "download": "https://github.com/mohamed-k-farahat/sflens/releases/download/v2.73.3/SF-Lens-0.0.03-Beta.zip",
+  "notes": "https://mohamed-k-farahat.github.io/sflens/whats-new.html#v0-0-03-beta",
   "update": "https://mohamed-k-farahat.github.io/sflens/install.html#update"
 }
