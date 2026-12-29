@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.73.3">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.73.4">
 <script>(function(){var r=document.documentElement;try{var t=localStorage.getItem('sflens-site-theme');if(t)r.dataset.theme=t;}catch(e){}var b=r.dataset.betaUntil;if(b&&Date.now()<=Date.parse(b+'T23:59:59.999Z'))r.dataset.beta='';})();</script>
 </head>
 <body class="page-docs">
@@ -85,10 +85,10 @@
 <aside class="callout tip"><p><strong>Tip:</strong> No AI? Type a few words of the error in <strong>Filter by name, message or event…</strong>. Validation rules match on their error message, so the rule that blocked the save shows up.</p></aside>
 <h2 id="test-a-validation-rule-on-real-records"><a class="anchor" href="#test-a-validation-rule-on-real-records" aria-hidden="true" tabindex="-1">#</a>Test a validation rule on real records</h2>
 <p>Before you change or turn on a validation rule, find it under <strong>Validation rules</strong> and click <strong>Test on records</strong>. The Formula Helper opens and shows which of the 20 most recent records would be <strong>Blocked</strong> on their next save. Nothing is saved.</p>
-<h2 id="find-flows-on-other-objects-that-change-this-one"><a class="anchor" href="#find-flows-on-other-objects-that-change-this-one" aria-hidden="true" tabindex="-1">#</a>Find flows on other objects that change this one</h2>
-<p>Flows on other objects can also create, update or delete this object's records, such as an Opportunity flow that updates its Account. The save order doesn't show them.</p>
-<ol><li>Below the timeline, under <strong>Flows elsewhere that change</strong> this object's records, click <strong>Find them</strong>. SF Lens reads the org's flows once, showing its progress.</li><li>Click a flow to open it in Flows, with the steps that touch this object highlighted.</li></ol>
-<p>Each flow says how it changes the records and which object it runs on. If flows change later, SF Lens says how many and offers <strong>Read them</strong> to update the list.</p>
+<h2 id="find-the-other-flows-that-use-this-object"><a class="anchor" href="#find-the-other-flows-that-use-this-object" aria-hidden="true" tabindex="-1">#</a>Find the other flows that use this object</h2>
+<p>The save order shows the flows that run when a record is saved. Other flows can use the object too: an Opportunity flow that updates its Account, an autolaunched flow that Apex starts, or a subflow that one of the object's own flows starts.</p>
+<ol><li>Below the timeline (in <strong>Save order</strong> or <strong>Flows</strong>), under <strong>Other flows that use</strong> this object, click <strong>Find them</strong>. SF Lens reads the org's flows once, showing its progress.</li><li>Click a flow to open it in Flows, with the steps that touch this object highlighted.</li></ol>
+<p>Each flow says how it uses the records, which flow starts it and which object it runs on. Flows that only read the records are folded at the end of the list. If flows change later, SF Lens says how many and offers <strong>Read them</strong> to update the list.</p>
 <h2 id="good-to-know"><a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Good to know</h2>
 <ul><li>You need <strong>View Setup and Configuration</strong>. <strong>Test on records</strong> also needs <strong>Author Apex</strong>.</li><li>Automation only reads; nothing here changes the org. A part it couldn't read, usually for a missing permission, is named with the reason, never shown as empty.</li><li>Workflow, assignment, auto-response and escalation rules are read through the Metadata API. Process Builder is read process by process the first time, so a big org is slower once.</li><li>Entitlement processes, Omni-Channel routing and sharing recalculation can also run on save. SF Lens can't list them, and says so under the timeline.</li><li>Setup changes show within 10 minutes, or at once after <strong>Refresh session</strong> in the org details. Your object stays picked when you switch Salesforce tabs and come back.</li><li>The map and the diagram leave out switched-off items and Apex that a flow calls.</li></ul>
 <h2 id="related"><a class="anchor" href="#related" aria-hidden="true" tabindex="-1">#</a>Related</h2>
@@ -96,12 +96,12 @@
       <p class="docs-feedback">Something wrong or missing on this page? <a href="https://github.com/mohamed-k-farahat/sflens/issues/new?labels=docs&title=Docs%3A%20Automation&body=Page%3A%20https%3A%2F%2Fmohamed-k-farahat.github.io%2Fsflens%2Fdocs%2Fautomation.html%0A%0A**What's%20wrong%20or%20missing%3F**%0A%0A" rel="noopener">Suggest a fix</a></p>
       <nav class="docs-pager" aria-label="Previous and next"><a class="prev" href="/sflens/docs/picklist-cleanup.html"><span class="pg-dir"><svg class="pg-arrow" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Previous</span><span class="pg-title">Picklist Cleanup</span></a><a class="next" href="/sflens/docs/flows.html"><span class="pg-dir">Next<svg class="pg-arrow" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="pg-title">Flows</span></a></nav>
     </article>
-    <aside class="docs-toc" aria-label="On this page"><p>On this page</p><a href="#try-it">Try it</a><a href="#open-it">Open it</a><a href="#read-the-save-order">Read the save order</a><a href="#see-the-save-chain">See the save chain</a><a href="#see-whats-switched-off">See what's switched off</a><a href="#find-why-a-save-failed">Find why a save failed</a><a href="#test-a-validation-rule-on-real-records">Test a validation rule on real records</a><a href="#find-flows-on-other-objects-that-change-this-one">Find flows on other objects that change this one</a><a href="#good-to-know">Good to know</a><a href="#related">Related</a></aside>
+    <aside class="docs-toc" aria-label="On this page"><p>On this page</p><a href="#try-it">Try it</a><a href="#open-it">Open it</a><a href="#read-the-save-order">Read the save order</a><a href="#see-the-save-chain">See the save chain</a><a href="#see-whats-switched-off">See what's switched off</a><a href="#find-why-a-save-failed">Find why a save failed</a><a href="#test-a-validation-rule-on-real-records">Test a validation rule on real records</a><a href="#find-the-other-flows-that-use-this-object">Find the other flows that use this object</a><a href="#good-to-know">Good to know</a><a href="#related">Related</a></aside>
   </div>
 </main>
 <footer class="footer">
   <div class="footer-in">
-    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 0.0.03 Beta</span></div>
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 0.0.04 Beta</span></div>
     <nav aria-label="Footer">
       <a href="/sflens/docs/">Docs</a>
       <a href="/sflens/install.html">Install</a>
@@ -122,6 +122,6 @@
   <p class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></p>
 </dialog>
 <div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
-<script src="/sflens/assets/js/site.js?v=2.73.3" defer></script>
+<script src="/sflens/assets/js/site.js?v=2.73.4" defer></script>
 </body>
 </html>

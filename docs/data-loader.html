@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.73.3">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.73.4">
 <script>(function(){var r=document.documentElement;try{var t=localStorage.getItem('sflens-site-theme');if(t)r.dataset.theme=t;}catch(e){}var b=r.dataset.betaUntil;if(b&&Date.now()<=Date.parse(b+'T23:59:59.999Z'))r.dataset.beta='';})();</script>
 </head>
 <body class="page-docs">
@@ -57,7 +57,7 @@
 <ul><li>Click <strong>Data Loader</strong> under <strong>Records &amp; data</strong> in the sidebar, or press <kbd>Alt</kbd>+<kbd>3</kbd>.</li><li>In SOQL Studio, run a query and click <strong>Data Loader</strong> above the results to send those records here.</li><li>Press <kbd>Ctrl</kbd>+<kbd>K</kbd> and type &quot;Data Loader&quot;.</li></ul>
 <h2 id="update-records-from-a-file"><a class="anchor" href="#update-records-from-a-file" aria-hidden="true" tabindex="-1">#</a>Update records from a file</h2>
 <figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/dataloader.webp" aria-label="Enlarge: Step 1 of the Data Loader with Update picked"><img src="/sflens/assets/img/shots/dataloader.webp" alt="Step 1 of the Data Loader with Update picked" loading="lazy" decoding="async"></button><figcaption>Step 1 of the Data Loader with Update picked</figcaption></figure>
-<ol><li>Under <strong>What do you want to do?</strong>, pick <strong>Update</strong> and type the object, such as Account.</li><li>Under <strong>Add your data</strong>, drop an Excel (.xlsx), CSV, tab-separated or JSON file on the box, or click <strong>browse</strong>. For an Excel file with several sheets, pick one under <strong>Sheet</strong>. The first row must be column headers. If you leave the object empty, SF Lens works it out from the IDs in your file.</li><li>Check the <strong>Staging table</strong>. You can edit any cell or add a <strong>Row</strong>.</li><li>Under <strong>Map fields &amp; run</strong>, check that each column goes to the right Salesforce field. SF Lens maps them for you; fix any that are wrong, or click <strong>Match with AI</strong>.</li><li>SF Lens checks the data before it runs, for example that every row has an Id. Fix anything it lists.</li><li>Click <strong>Dry run</strong> to try it first (see below), then <strong>Run Data Loader</strong> and confirm.</li><li>Watch the progress, then download <strong>Results (.xlsx)</strong> or <strong>Failed rows (.csv)</strong>.</li></ol>
+<ol><li>Under <strong>What do you want to do?</strong>, pick <strong>Update</strong> and type the object, such as Account.</li><li>Under <strong>Add your data</strong>, drop an Excel (.xlsx), CSV, tab-separated or JSON file on the box, or click <strong>browse</strong>. For an Excel file with several sheets, pick one under <strong>Sheet</strong>. The first row must be column headers. If you leave the object empty, SF Lens works it out from the IDs in your file. Numbers can be written the way your Excel writes them: 1,250.50 or 1.250,50.</li><li>Check the <strong>Staging table</strong>. You can edit any cell or add a <strong>Row</strong>.</li><li>Under <strong>Map fields &amp; run</strong>, check that each column goes to the right Salesforce field. SF Lens maps them for you; fix any that are wrong, or click <strong>Match with AI</strong>.</li><li>SF Lens checks the data before it runs, for example that every row has an Id. Fix anything it lists.</li><li>Click <strong>Dry run</strong> to try it first (see below), then <strong>Run Data Loader</strong> and confirm.</li><li>Watch the progress, then download <strong>Results (.xlsx)</strong> or <strong>Failed rows (.csv)</strong>.</li></ol>
 <aside class="callout tip"><p><strong>Tip:</strong> Click <strong>Save mapping</strong> after step 4. The next time you load a file for the same object, SF Lens uses your mapping.</p></aside>
 <p>You don't need a file. Click <strong>Paste / Raw CSV</strong> to paste rows straight from Excel or Google Sheets and click <strong>Load into table</strong>, or click <strong>Use SOQL results</strong>: SF Lens opens SOQL Studio, where you run a query and click <strong>Data Loader</strong> above the results.</p>
 <h2 id="pick-the-right-operation"><a class="anchor" href="#pick-the-right-operation" aria-hidden="true" tabindex="-1">#</a>Pick the right operation</h2>
@@ -87,7 +87,7 @@
 </main>
 <footer class="footer">
   <div class="footer-in">
-    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 0.0.03 Beta</span></div>
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 0.0.04 Beta</span></div>
     <nav aria-label="Footer">
       <a href="/sflens/docs/">Docs</a>
       <a href="/sflens/install.html">Install</a>
@@ -108,6 +108,6 @@
   <p class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></p>
 </dialog>
 <div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
-<script src="/sflens/assets/js/site.js?v=2.73.3" defer></script>
+<script src="/sflens/assets/js/site.js?v=2.73.4" defer></script>
 </body>
 </html>

@@ -1,15 +1,39 @@
 {
-  "version": "2.73.3",
-  "name": "0.0.03 Beta",
-  "date": "2026-12-13",
+  "version": "2.73.4",
+  "name": "0.0.04 Beta",
+  "date": "2026-12-29",
   "kind": "Update",
   "highlights": [
-    "Code Map: clearer highlights",
-    "Code Map: less in the way",
-    "Component Studio: rich text in previews",
-    "Code boxes: the hover card closes when the text changes"
+    "Changes stay in the org you started them in",
+    "Your values are saved as you typed them",
+    "Data Loader",
+    "More complete answers"
   ],
-  "download": "https://github.com/mohamed-k-farahat/sflens/releases/download/v2.73.3/SF-Lens-0.0.03-Beta.zip",
-  "notes": "https://mohamed-k-farahat.github.io/sflens/whats-new.html#v0-0-03-beta",
-  "update": "https://mohamed-k-farahat.github.io/sflens/install.html#update"
+  "download": "https://github.com/mohamed-k-farahat/sflens/releases/download/v2.73.4/SF-Lens-0.0.04-Beta.zip",
+  "notes": "https://mohamed-k-farahat.github.io/sflens/whats-new.html#v0-0-04-beta",
+  "update": "https://mohamed-k-farahat.github.io/sflens/install.html#update",
+  "ai": {
+    "date": "2026-12-29",
+    "gemini": [
+      {
+        "id": "gemini-helium",
+        "label": "Gemini Helium (smartest)",
+        "thinking": "medium"
+      },
+      {
+        "id": "gemini-3.5-flash-lite",
+        "label": "Gemini 3.5 Flash-Lite (fastest)"
+      }
+    ],
+    "groq": [
+      {
+        "id": "openai/gpt-oss-120b",
+        "label": "GPT-OSS 120B (smartest)"
+      },
+      {
+        "id": "openai/gpt-oss-20b",
+        "label": "GPT-OSS 20B (fastest)"
+      }
+    ]
+  }
 }

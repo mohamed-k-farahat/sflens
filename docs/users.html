@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.73.3">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.73.4">
 <script>(function(){var r=document.documentElement;try{var t=localStorage.getItem('sflens-site-theme');if(t)r.dataset.theme=t;}catch(e){}var b=r.dataset.betaUntil;if(b&&Date.now()<=Date.parse(b+'T23:59:59.999Z'))r.dataset.beta='';})();</script>
 </head>
 <body class="page-docs">
@@ -60,7 +60,7 @@
 <ol><li>Open <strong>Find users</strong> and start typing a name, username, email, profile, role or user ID.</li><li>Or pick a filter instead: <strong>All</strong>, <strong>Active</strong>, <strong>Inactive</strong>, <strong>Frozen</strong> or <strong>Admins</strong> (people with Modify All Data, from their profile or a permission set). The <strong>All profiles</strong> list narrows it to one profile.</li><li>Click a user to open their card. <strong>Back to results</strong> returns to the list.</li></ol>
 <p>The card shows their status (Active, Inactive, Frozen, Password locked), their details, your org's custom user fields, their permission sets, and their public groups and queues. The star adds them to your favourites.</p>
 <h2 id="log-in-as-someone"><a class="anchor" href="#log-in-as-someone" aria-hidden="true" tabindex="-1">#</a>Log in as someone</h2>
-<ul><li><strong>Log in as Incognito</strong> opens Salesforce as that user in an Incognito window, so your own session stays open. Turn on <strong>Allow in Incognito</strong> for SF Lens on <code>chrome://extensions</code> first.</li><li>The small button next to it logs in as them in this browser instead. That replaces your session in this tab.</li></ul>
+<ul><li><strong>Log in as Incognito</strong> opens Salesforce as that user in an Incognito window, so your own session stays open. It opens the page you're on, so you see it as they do (Home if you're in Setup). SF Lens itself doesn't run in that window and needs no extra permission.</li><li>The small button next to it logs in as them in this browser instead. That replaces your session in this tab.</li></ul>
 <p>You can only log in as active users. If the user is frozen, SF Lens offers to unfreeze them first. For an Experience Cloud user, Login As opens their site; pick the site if they belong to more than one.</p>
 <h2 id="passwords-and-login-help"><a class="anchor" href="#passwords-and-login-help" aria-hidden="true" tabindex="-1">#</a>Passwords and login help</h2>
 <p>Under <strong>Password &amp; login</strong> on the user's card, <strong>Reset password</strong> makes Salesforce create a temporary password, and SF Lens shows it to you so you can pass it on. The user picks their own the next time they log in.</p>
@@ -94,7 +94,7 @@
 </main>
 <footer class="footer">
   <div class="footer-in">
-    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 0.0.03 Beta</span></div>
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 0.0.04 Beta</span></div>
     <nav aria-label="Footer">
       <a href="/sflens/docs/">Docs</a>
       <a href="/sflens/install.html">Install</a>
@@ -115,6 +115,6 @@
   <p class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></p>
 </dialog>
 <div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
-<script src="/sflens/assets/js/site.js?v=2.73.3" defer></script>
+<script src="/sflens/assets/js/site.js?v=2.73.4" defer></script>
 </body>
 </html>

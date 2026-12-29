@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.73.3">
+<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.73.4">
 <script>(function(){var r=document.documentElement;try{var t=localStorage.getItem('sflens-site-theme');if(t)r.dataset.theme=t;}catch(e){}var b=r.dataset.betaUntil;if(b&&Date.now()<=Date.parse(b+'T23:59:59.999Z'))r.dataset.beta='';})();</script>
 </head>
 <body class="page-docs">
@@ -56,6 +56,9 @@
 <h2 id="turn-it-on"><a class="anchor" href="#turn-it-on" aria-hidden="true" tabindex="-1">#</a>Turn it on</h2>
 <ol><li>Open <strong>Settings</strong> at the bottom of the sidebar and choose the <strong>AI</strong> tab.</li><li>Switch on <strong>Turn on the AI assistant</strong>.</li><li>Pick a <strong>Provider</strong> and, if it needs one, paste your key.</li><li>Chrome asks to let SF Lens reach that provider's site. Click <strong>Allow</strong>. SF Lens can't reach any AI site until you do, and it asks again if you pick another provider.</li></ol>
 <div class="table-wrap"><table><thead><tr><th>Provider</th><th>Key</th><th>Good to know</th></tr></thead><tbody><tr><td>Pollinations</td><td>No key</td><td>Works straight away. A public community service, so it can be slow or busy, and record data is always masked. One answer every 45 seconds</td></tr><tr><td>Groq</td><td>Free key</td><td>Very fast. A free key takes a minute, with no credit card. Groq doesn't train on your requests</td></tr><tr><td>Gemini</td><td>Free key</td><td>The best free quality, good with big objects. On the free tier, Google may use prompts to improve its products</td></tr><tr><td>Claude</td><td>Paid key</td><td>The most accurate. Uses your Anthropic key, about a cent per request</td></tr><tr><td>ChatGPT</td><td>Paid key</td><td>OpenAI's models with your own OpenAI API key, billed by OpenAI. Pick any chat model your key has</td></tr></tbody></table></div>
+<p>SF Lens keeps the models up to date by itself:</p>
+<ul><li><strong>Claude</strong>: once a day it asks Anthropic which models your key has, and uses the newest of the kind you picked (Opus, Sonnet, Haiku or Fable).</li><li><strong>ChatGPT</strong>: once a day it asks OpenAI. The recommended model moves on when a newer one is out; a model you picked yourself stays until OpenAI retires it.</li><li><strong>Gemini and Groq</strong>: the list comes from this website with the check for new versions, so it stays as it is when <strong>Tell me when a new version is out</strong> is off, until you update SF Lens.</li></ul>
+<p>The refresh button next to <strong>Model</strong> asks Claude or ChatGPT again right away.</p>
 <p>Each key field says where to get a key. Keys are kept only in this browser and never sync to your other computers.</p>
 <figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/claude-connector.webp" aria-label="Enlarge: Settings → AI: pick a provider. Pollinations works without a key"><img src="/sflens/assets/img/shots/claude-connector.webp" alt="Settings → AI: pick a provider. Pollinations works without a key" loading="lazy" decoding="async"></button><figcaption>Settings → AI: pick a provider. Pollinations works without a key</figcaption></figure>
 <h2 id="ask-ai-in-every-tool"><a class="anchor" href="#ask-ai-in-every-tool" aria-hidden="true" tabindex="-1">#</a>Ask AI in every tool</h2>
@@ -92,7 +95,7 @@
 </main>
 <footer class="footer">
   <div class="footer-in">
-    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 0.0.03 Beta</span></div>
+    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 0.0.04 Beta</span></div>
     <nav aria-label="Footer">
       <a href="/sflens/docs/">Docs</a>
       <a href="/sflens/install.html">Install</a>
@@ -113,6 +116,6 @@
   <p class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></p>
 </dialog>
 <div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
-<script src="/sflens/assets/js/site.js?v=2.73.3" defer></script>
+<script src="/sflens/assets/js/site.js?v=2.73.4" defer></script>
 </body>
 </html>
