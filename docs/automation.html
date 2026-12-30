@@ -1,127 +1,14 @@
 <!doctype html>
-<html lang="en" data-beta-until="2027-03-13">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Automation · SF Lens</title>
-<meta name="description" content="See everything that runs when a record of an object saves, from flows and triggers to workflow rules, Process Builder and roll-ups, in the order Salesforce runs them, and follow where each save leads, as a map or a diagram.">
-<link rel="canonical" href="https://mohamed-k-farahat.github.io/sflens/docs/automation.html">
-<meta property="og:title" content="Automation · SF Lens">
-<meta property="og:description" content="See everything that runs when a record of an object saves, from flows and triggers to workflow rules, Process Builder and roll-ups, in the order Salesforce runs them, and follow where each save leads, as a map or a diagram.">
-<meta property="og:image" content="https://mohamed-k-farahat.github.io/sflens/assets/img/og.png">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#5650e8">
-<link rel="icon" href="/sflens/assets/img/icon32.png" sizes="32x32">
-<link rel="alternate" type="application/atom+xml" title="SF Lens releases" href="https://github.com/mohamed-k-farahat/sflens/releases.atom">
-<link rel="apple-touch-icon" href="/sflens/assets/img/icon128.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.73.5">
-<script>(function(){var r=document.documentElement;try{var t=localStorage.getItem('sflens-site-theme');if(t)r.dataset.theme=t;}catch(e){}var b=r.dataset.betaUntil;if(b&&Date.now()<=Date.parse(b+'T23:59:59.999Z'))r.dataset.beta='';})();</script>
+<title>SF Lens has moved to sf-lens.com</title>
+<link rel="canonical" href="https://sf-lens.com/docs/automation">
+<script>location.replace("https://sf-lens.com/docs/automation" + location.search + location.hash);</script>
+<meta http-equiv="refresh" content="1; url=https://sf-lens.com/docs/automation">
 </head>
-<body class="page-docs">
-<a class="skip" href="#main">Skip to content</a>
-<header class="topbar">
-  <div class="topbar-in">
-    <a class="brand" href="/sflens/" aria-label="SF Lens home"><img src="/sflens/assets/img/icon48.png" alt="" width="28" height="28"><span>SF Lens</span></a>
-    <nav class="mainnav" aria-label="Main">
-      <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/" aria-current="page">Docs</a><a href="/sflens/pricing.html">Pricing</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
-    </nav>
-    <div class="topbar-actions">
-      <button class="search-open" type="button" aria-label="Search the site" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="search-open-text">Search</span><kbd>Ctrl K</kbd></button>
-      <button class="theme-toggle" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
-      <a class="btn btn-solid btn-sm" href="/sflens/install.html">Get SF Lens</a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span><span></span></button>
-    </div>
-  </div>
-  <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
-    <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/">Docs</a><a href="/sflens/pricing.html">Pricing</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
-  </nav>
-</header>
-<main id="main">
-<div class="docs">
-    <button class="docs-nav-toggle" type="button" aria-expanded="false">All docs</button>
-    <nav class="docs-nav" aria-label="Documentation">
-    <button class="docs-search search-open" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Search the docs</span><kbd>/</kbd></button>
-    <div class="docs-group"><p class="docs-group-name">Getting started</p><a href="/sflens/docs/">SF Lens documentation</a><a href="/sflens/docs/the-panel.html">The panel</a></div><div class="docs-group"><p class="docs-group-name">Guides</p><a href="/sflens/docs/guide-get-started-with-claude.html">Get started with Claude</a><a href="/sflens/docs/guide-user-cant-see-record.html">A user can't see or edit a record or field</a><a href="/sflens/docs/guide-why-save-fails.html">A save fails or a field changes by itself</a><a href="/sflens/docs/guide-update-many-records.html">Update or import many records safely</a><a href="/sflens/docs/guide-before-deleting-a-field.html">Check what uses a field, class or flow before you change or delete it</a><a href="/sflens/docs/guide-debug-an-error.html">Debug an error a user hit</a><a href="/sflens/docs/guide-sandbox-vs-production.html">Compare a sandbox with production and move a change</a></div><div class="docs-group"><p class="docs-group-name">Records &amp; data</p><a href="/sflens/docs/record-inspector.html">Record Inspector</a><a href="/sflens/docs/soql-studio.html">SOQL Studio</a><a href="/sflens/docs/data-loader.html">Data Loader</a><a href="/sflens/docs/picklist-cleanup.html">Picklist Cleanup</a></div><div class="docs-group"><p class="docs-group-name">Automation</p><a href="/sflens/docs/automation.html" aria-current="page">Automation</a><a href="/sflens/docs/flows.html">Flows</a><a href="/sflens/docs/event-monitor.html">Event Monitor</a></div><div class="docs-group"><p class="docs-group-name">Code &amp; debugging</p><a href="/sflens/docs/debug-logs.html">Debug Logs</a><a href="/sflens/docs/apex-console.html">Apex Console</a><a href="/sflens/docs/apex-map.html">Code Map</a><a href="/sflens/docs/component-studio.html">Component Studio</a><a href="/sflens/docs/rest-explorer.html">REST Explorer</a><a href="/sflens/docs/code-review.html">Code Review</a></div><div class="docs-group"><p class="docs-group-name">Setup &amp; metadata</p><a href="/sflens/docs/metadata-search.html">Metadata Search</a><a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a><a href="/sflens/docs/field-creator.html">Field Creator</a><a href="/sflens/docs/formula-helper.html">Formula Helper</a><a href="/sflens/docs/rename.html">Rename</a><a href="/sflens/docs/where-used.html">Where Used</a><a href="/sflens/docs/org-compare.html">Org Compare</a></div><div class="docs-group"><p class="docs-group-name">Users &amp; security</p><a href="/sflens/docs/users.html">Users</a><a href="/sflens/docs/access-debugger.html">Access Debugger</a></div><div class="docs-group"><p class="docs-group-name">Org</p><a href="/sflens/docs/org-health.html">Org Health</a><a href="/sflens/docs/company-information.html">Company Information</a></div><div class="docs-group"><p class="docs-group-name">More</p><a href="/sflens/docs/troubleshooting.html">Troubleshooting</a><a href="/sflens/docs/ai-assistant.html">AI assistant</a><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a><a href="/sflens/docs/settings.html">Settings</a><a href="/sflens/docs/shortcuts.html">Shortcuts and the command palette</a><a href="/sflens/docs/permissions-needed.html">Who can use what</a></div>
-  </nav>
-    <article class="docs-body">
-      <p class="docs-crumb">Automation</p>
-      <h1>Automation</h1>
-      <p class="docs-lede">See everything that runs when a record of an object saves, from flows and triggers to workflow rules, Process Builder and roll-ups, in the order Salesforce runs them, and follow where each save leads, as a map or a diagram.</p>
-      <p>When a save fails or a field changes by itself, the first question is what ran. Automation answers it for any object: everything that runs on save, in Salesforce's real order, with a way into each one. That includes older kinds people forget, such as workflow rules and Process Builder, and ones that are switched off.</p>
-<aside class="try-it" id="try-it"><p class="try-it-head">Try it</p><ol><li>Open an Opportunity record in Salesforce and press <kbd>Alt</kbd>+<kbd>4</kbd>.</li><li>Read the <strong>Save order</strong> timeline from top to bottom to see what runs, and in which order.</li><li>Click <strong>Inspect this flow</strong> on a flow, or <strong>View code</strong> on a trigger, to see what it does.</li></ol></aside>
-<h2 id="open-it"><a class="anchor" href="#open-it" aria-hidden="true" tabindex="-1">#</a>Open it</h2>
-<ul><li>Open a record in Salesforce, then click <strong>Automation</strong> in the <strong>Automation</strong> group of the sidebar, or press <kbd>Alt</kbd>+<kbd>4</kbd>. It loads that record's object.</li><li>Or type any object in the <strong>Object</strong> box, such as Opportunity.</li><li>In the Record Inspector, click <strong>Automation</strong> under the record, or press <kbd>Ctrl</kbd>+<kbd>K</kbd> and type &quot;Automation&quot;.</li></ul>
-<h2 id="read-the-save-order"><a class="anchor" href="#read-the-save-order" aria-hidden="true" tabindex="-1">#</a>Read the save order</h2>
-<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/automation.webp" aria-label="Enlarge: Automation for Account: the save order with before-save flows, triggers and validation rules"><img src="/sflens/assets/img/shots/automation.webp" alt="Automation for Account: the save order with before-save flows, triggers and validation rules" loading="lazy" decoding="async"></button><figcaption>Automation for Account: the save order with before-save flows, triggers and validation rules</figcaption></figure>
-<p>The <strong>Save order</strong> view is a timeline, with how many items run at each step. The five main steps always show, with &quot;nothing runs here&quot; when empty; the others only when the object has something there.</p>
-<div class="table-wrap"><table><thead><tr><th>Step</th><th>What runs</th></tr></thead><tbody><tr><td>Record is saved</td><td>The save starts</td></tr><tr><td>Before-save flows</td><td>Record-triggered flows that run before the save, with their trigger order</td></tr><tr><td>Before-delete flows</td><td>Flows that run before a record is deleted</td></tr><tr><td>Before Apex triggers</td><td>Triggers with their events, such as before insert or before update</td></tr><tr><td>Validation rules</td><td>Each rule with its error message and the field it shows on</td></tr><tr><td>Duplicate rules</td><td>The rules that can block or flag a duplicate</td></tr><tr><td>Written to the database</td><td>The record is saved, but not yet committed</td></tr><tr><td>After Apex triggers</td><td>Triggers that run after the save</td></tr><tr><td>Assignment rules</td><td>Leads and cases: who the record is assigned to (only the active rule runs)</td></tr><tr><td>Auto-response rules</td><td>Leads and cases: the email sent back</td></tr><tr><td>Workflow rules</td><td>Each rule with when it runs, its criteria and its actions</td></tr><tr><td>Escalation rules</td><td>Cases: when they escalate</td></tr><tr><td>Process Builder</td><td>Processes on this object</td></tr><tr><td>After-save flows</td><td>Record-triggered flows that run after the save</td></tr><tr><td>Roll-up summaries on parents</td><td>Totals on a master-detail parent that this save changes, so the parent is saved too</td></tr><tr><td>Committed</td><td>The changes are final. Emails, outbound messages and work scheduled for later run now</td></tr><tr><td>Approval processes</td><td>They run when someone submits a record, not on every save</td></tr></tbody></table></div>
-<p>A workflow rule that updates a field saves the record again, so the before and after triggers run once more. Its row says <strong>↻ re-runs triggers</strong>, and a note above the timeline says so too.</p>
-<p>Each item has buttons. <strong>Inspect this flow</strong> opens it in Flows. <strong>View code</strong> shows a trigger's Apex, <strong>View formula</strong> a validation rule's formula, and <strong>View details</strong> a workflow rule's criteria and actions (including those that run later), an assignment, auto-response or escalation rule's entries, or what a roll-up adds up. <strong>Open in Flow Builder</strong> or <strong>Open in Setup</strong> opens the item in Salesforce.</p>
-<p>The chips above the timeline show one kind at a time: <strong>Save order</strong>, <strong>Flows</strong>, <strong>Triggers</strong>, <strong>Validation</strong>, <strong>Workflow &amp; processes</strong>, <strong>Other rules</strong> and <strong>Apex that names it</strong> (classes whose code names this object). Large groups start folded; the header buttons expand or collapse them all.</p>
-<h2 id="see-the-save-chain"><a class="anchor" href="#see-the-save-chain" aria-hidden="true" tabindex="-1">#</a>See the save chain</h2>
-<p><strong>Map</strong> and <strong>Diagram</strong>, at the top right, follow the save further: into the Apex a trigger calls, and on to the other records that flows, roll-ups and Apex save. Automation remembers your choice; <strong>List</strong> brings the timeline back. Pick <strong>Inserted</strong>, <strong>Updated</strong> or <strong>Deleted</strong> to see only what runs for that kind of save.</p>
-<p>What leads where:</p>
-<ul><li><strong>A trigger</strong> leads to its Apex: the methods it calls, with their queries and saves, as in <a href="/sflens/docs/apex-map.html">Code Map</a>. A trigger that only hands over to a handler class leads straight to that class.</li><li><strong>A flow</strong> or <strong>Process Builder</strong> process that creates, updates or deletes records leads to that save, such as <strong>Insert Task</strong>.</li><li><strong>A roll-up</strong> leads to the save of the parent record, and <strong>a save in Apex</strong> to that save.</li></ul>
-<p>Each of those saves shows what runs for it in turn. A chain that comes back to a save already shown ends in ↻ instead of repeating it: click <strong>↻ Saves Account again: back to Update Account</strong> in the map, or the <strong>↻ Update Account</strong> tag in the diagram, to jump there. A step with many items that lead nowhere, such as a long list of validation rules, starts folded.</p>
-<h3 id="map"><a class="anchor" href="#map" aria-hidden="true" tabindex="-1">#</a>Map</h3>
-<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/automation-save-map.webp" aria-label="Enlarge: Updating an Account, opened: its trigger calls Apex that updates Contacts, and a Contact flow saves the Account again (↻)"><img src="/sflens/assets/img/shots/automation-save-map.webp" alt="Updating an Account, opened: its trigger calls Apex that updates Contacts, and a Contact flow saves the Account again (↻)" loading="lazy" decoding="async"></button><figcaption>Updating an Account, opened: its trigger calls Apex that updates Contacts, and a Contact flow saves the Account again (↻)</figcaption></figure>
-<p>The map is a list that starts with the save, such as <strong>Update Account</strong>, and its steps in Salesforce's order. Click an arrow, or the item's name, to open what it goes on to do. <strong>Open all</strong> opens every chain and <strong>Close all</strong> folds them back. <strong>Find in the map</strong> marks matches among the open lines; <kbd>Enter</kbd> goes to the next.</p>
-<p>Point at a line for its buttons: the ones above, plus <strong>Code Map</strong> for a trigger or class, <strong>line</strong> to open the code at that line, and <strong>All automation on</strong> another object.</p>
-<h3 id="diagram"><a class="anchor" href="#diagram" aria-hidden="true" tabindex="-1">#</a>Diagram</h3>
-<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/automation-save-chain.webp" aria-label="Enlarge: The same save as a diagram: the trigger's handler and a process update Contacts, and a Contact flow updates the Account again (↻ Update Account)"><img src="/sflens/assets/img/shots/automation-save-chain.webp" alt="The same save as a diagram: the trigger's handler and a process update Contacts, and a Contact flow updates the Account again (↻ Update Account)" loading="lazy" decoding="async"></button><figcaption>The same save as a diagram: the trigger's handler and a process update Contacts, and a Contact flow updates the Account again (↻ Update Account)</figcaption></figure>
-<p>The diagram draws the same chain as boxes and arrows, starting with the save and everything under each step.</p>
-<ul><li><strong>Levels</strong> sets how far to draw: <strong>1</strong> is the save alone, <strong>All</strong> follows every chain, up to 60 boxes (it says how many are left). A box's <strong>＋</strong> follows just that chain, and <strong>Show</strong> and <strong>Fold</strong> open and close a folded step.</li><li>Click a box for its details, or a row to see where that item leads, with a way into it. Its path lights up and the rest fades.</li><li><strong>Colour by a run</strong>, <strong>Find in the diagram</strong>, <strong>Full screen</strong> and <strong>Save</strong> (PNG, SVG or PDF) work as in Code Map: pick a save's debug log, and what ran gets its time while the rest fades.</li></ul>
-<p>To see which records a flow saves, SF Lens reads the flow once through the Metadata API and keeps it until the flow changes.</p>
-<figure class="demo"><video controls preload="none" playsinline poster="/sflens/assets/video/automation-map.jpg"><source src="/sflens/assets/video/automation-map.mp4" type="video/mp4"></video><figcaption>Following an Account update: open all, and the Contact save it sets off</figcaption></figure>
-<h2 id="see-whats-switched-off"><a class="anchor" href="#see-whats-switched-off" aria-hidden="true" tabindex="-1">#</a>See what's switched off</h2>
-<p>Switched-off flows, triggers and rules are hidden at first. Click <strong>Switched off</strong> to show them, faded and badged, in the step where they'd run. The chip counts include only what's on.</p>
-<h2 id="find-why-a-save-failed"><a class="anchor" href="#find-why-a-save-failed" aria-hidden="true" tabindex="-1">#</a>Find why a save failed</h2>
-<ol><li>Copy the error Salesforce showed, for example <code>FIELD_CUSTOM_VALIDATION_EXCEPTION: Enterprise accounts require…</code>.</li><li>Click <strong>Ask AI</strong> in the header, then <strong>Why did my save fail?</strong>.</li><li>Paste the error and click <strong>Diagnose</strong>.</li></ol>
-<p>SF Lens sends the error with this object's flows, triggers and validation rules to your AI provider, and the answer names what caused it. Set up a provider first: see <a href="/sflens/docs/ai-assistant.html">AI assistant</a>.</p>
-<aside class="callout tip"><p><strong>Tip:</strong> No AI? Type a few words of the error in <strong>Filter by name, message or event…</strong>. Validation rules match on their error message, so the rule that blocked the save shows up.</p></aside>
-<h2 id="test-a-validation-rule-on-real-records"><a class="anchor" href="#test-a-validation-rule-on-real-records" aria-hidden="true" tabindex="-1">#</a>Test a validation rule on real records</h2>
-<p>Before you change or turn on a validation rule, find it under <strong>Validation rules</strong> and click <strong>Test on records</strong>. The Formula Helper opens and shows which of the 20 most recent records would be <strong>Blocked</strong> on their next save. Nothing is saved.</p>
-<h2 id="find-the-other-flows-that-use-this-object"><a class="anchor" href="#find-the-other-flows-that-use-this-object" aria-hidden="true" tabindex="-1">#</a>Find the other flows that use this object</h2>
-<p>The save order shows the flows that run when a record is saved. Other flows can use the object too: an Opportunity flow that updates its Account, an autolaunched flow that Apex starts, or a subflow that one of the object's own flows starts.</p>
-<ol><li>Below the timeline (in <strong>Save order</strong> or <strong>Flows</strong>), under <strong>Other flows that use</strong> this object, click <strong>Find them</strong>. SF Lens reads the org's flows once, showing its progress.</li><li>Click a flow to open it in Flows, with the steps that touch this object highlighted.</li></ol>
-<p>Each flow says how it uses the records, which flow starts it and which object it runs on. Flows that only read the records are folded at the end of the list. If flows change later, SF Lens says how many and offers <strong>Read them</strong> to update the list.</p>
-<h2 id="good-to-know"><a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Good to know</h2>
-<ul><li>You need <strong>View Setup and Configuration</strong>. <strong>Test on records</strong> also needs <strong>Author Apex</strong>.</li><li>Automation only reads; nothing here changes the org. A part it couldn't read, usually for a missing permission, is named with the reason, never shown as empty.</li><li>Workflow, assignment, auto-response and escalation rules are read through the Metadata API. Process Builder is read process by process the first time, so a big org is slower once.</li><li>Entitlement processes, Omni-Channel routing and sharing recalculation can also run on save. SF Lens can't list them, and says so under the timeline.</li><li>Setup changes show within 10 minutes, or at once after <strong>Refresh session</strong> in the org details. Your object stays picked when you switch Salesforce tabs and come back.</li><li>The map and the diagram leave out switched-off items and Apex that a flow calls.</li></ul>
-<h2 id="related"><a class="anchor" href="#related" aria-hidden="true" tabindex="-1">#</a>Related</h2>
-<ul><li><a href="/sflens/docs/flows.html">Flows</a></li><li><a href="/sflens/docs/record-inspector.html">Record Inspector</a></li><li><a href="/sflens/docs/debug-logs.html">Debug logs</a></li><li><a href="/sflens/docs/where-used.html">Where Used</a></li><li><a href="/sflens/docs/ai-assistant.html">AI assistant</a></li></ul>
-      <p class="docs-feedback">Something wrong or missing on this page? <a href="https://github.com/mohamed-k-farahat/sflens/issues/new?labels=docs&title=Docs%3A%20Automation&body=Page%3A%20https%3A%2F%2Fmohamed-k-farahat.github.io%2Fsflens%2Fdocs%2Fautomation.html%0A%0A**What's%20wrong%20or%20missing%3F**%0A%0A" rel="noopener">Suggest a fix</a></p>
-      <nav class="docs-pager" aria-label="Previous and next"><a class="prev" href="/sflens/docs/picklist-cleanup.html"><span class="pg-dir"><svg class="pg-arrow" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Previous</span><span class="pg-title">Picklist Cleanup</span></a><a class="next" href="/sflens/docs/flows.html"><span class="pg-dir">Next<svg class="pg-arrow" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="pg-title">Flows</span></a></nav>
-    </article>
-    <aside class="docs-toc" aria-label="On this page"><p>On this page</p><a href="#try-it">Try it</a><a href="#open-it">Open it</a><a href="#read-the-save-order">Read the save order</a><a href="#see-the-save-chain">See the save chain</a><a href="#see-whats-switched-off">See what's switched off</a><a href="#find-why-a-save-failed">Find why a save failed</a><a href="#test-a-validation-rule-on-real-records">Test a validation rule on real records</a><a href="#find-the-other-flows-that-use-this-object">Find the other flows that use this object</a><a href="#good-to-know">Good to know</a><a href="#related">Related</a></aside>
-  </div>
-</main>
-<footer class="footer">
-  <div class="footer-in">
-    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 0.0.05 Beta</span></div>
-    <nav aria-label="Footer">
-      <a href="/sflens/docs/">Docs</a>
-      <a href="/sflens/install.html">Install</a>
-      <a href="/sflens/pricing.html">Pricing</a>
-      <a href="/sflens/whats-new.html">What's new</a>
-      <a href="/sflens/privacy.html">Privacy</a>
-      <a href="/sflens/terms.html">Terms</a>
-      <a href="/sflens/refunds.html">Refunds</a>
-      <a href="/sflens/faq.html">FAQ</a>
-      <a href="/sflens/report.html">Report a problem</a>
-    </nav>
-    <p class="footer-note">SF Lens is an independent tool. It isn’t made by or affiliated with Salesforce. Salesforce is a trademark of Salesforce, Inc.</p>
-  </div>
-</footer>
-<dialog class="search-dlg" aria-label="Search the site">
-  <div class="search-box"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" placeholder="Search the docs, install guide, questions and releases" aria-label="Search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list"><button class="search-close" type="button" aria-label="Close search">Esc</button></div>
-  <div id="search-results" class="search-results" role="listbox" aria-label="Results"></div>
-  <p class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></p>
-</dialog>
-<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
-<script src="/sflens/assets/js/site.js?v=2.73.5" defer></script>
+<body style="font:16px/1.6 system-ui,sans-serif;max-width:34rem;margin:20vh auto;padding:0 1.5rem">
+<p>SF Lens has moved to <a href="https://sf-lens.com/docs/automation">sf-lens.com</a>.</p>
 </body>
 </html>

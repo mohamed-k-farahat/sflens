@@ -1,121 +1,14 @@
 <!doctype html>
-<html lang="en" data-beta-until="2027-03-13">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI assistant · SF Lens</title>
-<meta name="description" content="Turn on the optional AI assistant to write SOQL, explain code and flows, and diagnose errors, always seeing what is sent first.">
-<link rel="canonical" href="https://mohamed-k-farahat.github.io/sflens/docs/ai-assistant.html">
-<meta property="og:title" content="AI assistant · SF Lens">
-<meta property="og:description" content="Turn on the optional AI assistant to write SOQL, explain code and flows, and diagnose errors, always seeing what is sent first.">
-<meta property="og:image" content="https://mohamed-k-farahat.github.io/sflens/assets/img/og.png">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#5650e8">
-<link rel="icon" href="/sflens/assets/img/icon32.png" sizes="32x32">
-<link rel="alternate" type="application/atom+xml" title="SF Lens releases" href="https://github.com/mohamed-k-farahat/sflens/releases.atom">
-<link rel="apple-touch-icon" href="/sflens/assets/img/icon128.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/sflens/assets/css/site.css?v=2.73.5">
-<script>(function(){var r=document.documentElement;try{var t=localStorage.getItem('sflens-site-theme');if(t)r.dataset.theme=t;}catch(e){}var b=r.dataset.betaUntil;if(b&&Date.now()<=Date.parse(b+'T23:59:59.999Z'))r.dataset.beta='';})();</script>
+<title>SF Lens has moved to sf-lens.com</title>
+<link rel="canonical" href="https://sf-lens.com/docs/ai-assistant">
+<script>location.replace("https://sf-lens.com/docs/ai-assistant" + location.search + location.hash);</script>
+<meta http-equiv="refresh" content="1; url=https://sf-lens.com/docs/ai-assistant">
 </head>
-<body class="page-docs">
-<a class="skip" href="#main">Skip to content</a>
-<header class="topbar">
-  <div class="topbar-in">
-    <a class="brand" href="/sflens/" aria-label="SF Lens home"><img src="/sflens/assets/img/icon48.png" alt="" width="28" height="28"><span>SF Lens</span></a>
-    <nav class="mainnav" aria-label="Main">
-      <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/" aria-current="page">Docs</a><a href="/sflens/pricing.html">Pricing</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
-    </nav>
-    <div class="topbar-actions">
-      <button class="search-open" type="button" aria-label="Search the site" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="search-open-text">Search</span><kbd>Ctrl K</kbd></button>
-      <button class="theme-toggle" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
-      <a class="btn btn-solid btn-sm" href="/sflens/install.html">Get SF Lens</a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span><span></span></button>
-    </div>
-  </div>
-  <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
-    <a href="/sflens/index.html#features">Features</a><a href="/sflens/docs/">Docs</a><a href="/sflens/pricing.html">Pricing</a><a href="/sflens/install.html">Install</a><a href="/sflens/whats-new.html">What's new</a><a href="/sflens/report.html">Report a problem</a>
-  </nav>
-</header>
-<main id="main">
-<div class="docs">
-    <button class="docs-nav-toggle" type="button" aria-expanded="false">All docs</button>
-    <nav class="docs-nav" aria-label="Documentation">
-    <button class="docs-search search-open" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Search the docs</span><kbd>/</kbd></button>
-    <div class="docs-group"><p class="docs-group-name">Getting started</p><a href="/sflens/docs/">SF Lens documentation</a><a href="/sflens/docs/the-panel.html">The panel</a></div><div class="docs-group"><p class="docs-group-name">Guides</p><a href="/sflens/docs/guide-get-started-with-claude.html">Get started with Claude</a><a href="/sflens/docs/guide-user-cant-see-record.html">A user can't see or edit a record or field</a><a href="/sflens/docs/guide-why-save-fails.html">A save fails or a field changes by itself</a><a href="/sflens/docs/guide-update-many-records.html">Update or import many records safely</a><a href="/sflens/docs/guide-before-deleting-a-field.html">Check what uses a field, class or flow before you change or delete it</a><a href="/sflens/docs/guide-debug-an-error.html">Debug an error a user hit</a><a href="/sflens/docs/guide-sandbox-vs-production.html">Compare a sandbox with production and move a change</a></div><div class="docs-group"><p class="docs-group-name">Records &amp; data</p><a href="/sflens/docs/record-inspector.html">Record Inspector</a><a href="/sflens/docs/soql-studio.html">SOQL Studio</a><a href="/sflens/docs/data-loader.html">Data Loader</a><a href="/sflens/docs/picklist-cleanup.html">Picklist Cleanup</a></div><div class="docs-group"><p class="docs-group-name">Automation</p><a href="/sflens/docs/automation.html">Automation</a><a href="/sflens/docs/flows.html">Flows</a><a href="/sflens/docs/event-monitor.html">Event Monitor</a></div><div class="docs-group"><p class="docs-group-name">Code &amp; debugging</p><a href="/sflens/docs/debug-logs.html">Debug Logs</a><a href="/sflens/docs/apex-console.html">Apex Console</a><a href="/sflens/docs/apex-map.html">Code Map</a><a href="/sflens/docs/component-studio.html">Component Studio</a><a href="/sflens/docs/rest-explorer.html">REST Explorer</a><a href="/sflens/docs/code-review.html">Code Review</a></div><div class="docs-group"><p class="docs-group-name">Setup &amp; metadata</p><a href="/sflens/docs/metadata-search.html">Metadata Search</a><a href="/sflens/docs/deploy-download.html">Deploy &amp; Download</a><a href="/sflens/docs/field-creator.html">Field Creator</a><a href="/sflens/docs/formula-helper.html">Formula Helper</a><a href="/sflens/docs/rename.html">Rename</a><a href="/sflens/docs/where-used.html">Where Used</a><a href="/sflens/docs/org-compare.html">Org Compare</a></div><div class="docs-group"><p class="docs-group-name">Users &amp; security</p><a href="/sflens/docs/users.html">Users</a><a href="/sflens/docs/access-debugger.html">Access Debugger</a></div><div class="docs-group"><p class="docs-group-name">Org</p><a href="/sflens/docs/org-health.html">Org Health</a><a href="/sflens/docs/company-information.html">Company Information</a></div><div class="docs-group"><p class="docs-group-name">More</p><a href="/sflens/docs/troubleshooting.html">Troubleshooting</a><a href="/sflens/docs/ai-assistant.html" aria-current="page">AI assistant</a><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a><a href="/sflens/docs/settings.html">Settings</a><a href="/sflens/docs/shortcuts.html">Shortcuts and the command palette</a><a href="/sflens/docs/permissions-needed.html">Who can use what</a></div>
-  </nav>
-    <article class="docs-body">
-      <p class="docs-crumb">More</p>
-      <h1>AI assistant</h1>
-      <p class="docs-lede">Turn on the optional AI assistant to write SOQL, explain code and flows, and diagnose errors, always seeing what is sent first.</p>
-      <p>The AI assistant writes SOQL and Apex from plain English, explains code, formulas, flows and access results, works out why a save or a flow failed, summarises debug logs, and matches Data Loader columns to fields. It's optional and off until you turn it on. It only drafts: nothing runs or saves on its own.</p>
-<aside class="try-it" id="try-it"><p class="try-it-head">Try it</p><ol><li>Open <strong>Settings</strong> at the bottom of the sidebar, choose the <strong>AI</strong> tab and switch on <strong>Turn on the AI assistant</strong>.</li><li>Under <strong>Provider</strong>, pick Pollinations. It works without a key.</li><li>In SOQL Studio, click <strong>Ask AI</strong> at the top right, then <strong>Write a query</strong>. Describe a query such as &quot;open opportunities closing this month&quot;, click <strong>Write SOQL</strong>, then <strong>Send to</strong> Pollinations.</li></ol></aside>
-<h2 id="turn-it-on"><a class="anchor" href="#turn-it-on" aria-hidden="true" tabindex="-1">#</a>Turn it on</h2>
-<ol><li>Open <strong>Settings</strong> at the bottom of the sidebar and choose the <strong>AI</strong> tab.</li><li>Switch on <strong>Turn on the AI assistant</strong>.</li><li>Pick a <strong>Provider</strong> and, if it needs one, paste your key.</li><li>Chrome asks to let SF Lens reach that provider's site. Click <strong>Allow</strong>. SF Lens can't reach any AI site until you do, and it asks again if you pick another provider.</li></ol>
-<div class="table-wrap"><table><thead><tr><th>Provider</th><th>Key</th><th>Good to know</th></tr></thead><tbody><tr><td>Pollinations</td><td>No key</td><td>Works straight away. A public community service, so it can be slow or busy, and record data is always masked. One answer every 45 seconds</td></tr><tr><td>Groq</td><td>Free key</td><td>Very fast. A free key takes a minute, with no credit card. Groq doesn't train on your requests</td></tr><tr><td>Gemini</td><td>Free key</td><td>The best free quality, good with big objects. On the free tier, Google may use prompts to improve its products</td></tr><tr><td>Claude</td><td>Paid key</td><td>The most accurate. Uses your Anthropic key, about a cent per request</td></tr><tr><td>ChatGPT</td><td>Paid key</td><td>OpenAI's models with your own OpenAI API key, billed by OpenAI. Pick any chat model your key has</td></tr></tbody></table></div>
-<p>SF Lens keeps the models up to date by itself:</p>
-<ul><li><strong>Claude</strong>: once a day it asks Anthropic which models your key has, and uses the newest of the kind you picked (Opus, Sonnet, Haiku or Fable).</li><li><strong>ChatGPT</strong>: once a day it asks OpenAI. The recommended model moves on when a newer one is out; a model you picked yourself stays until OpenAI retires it.</li><li><strong>Gemini and Groq</strong>: the list comes from this website with the check for new versions, so it stays as it is when <strong>Tell me when a new version is out</strong> is off, until you update SF Lens.</li></ul>
-<p>The refresh button next to <strong>Model</strong> asks Claude or ChatGPT again right away.</p>
-<p>Each key field says where to get a key. Keys are kept only in this browser and never sync to your other computers.</p>
-<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/claude-connector.webp" aria-label="Enlarge: Settings → AI: pick a provider. Pollinations works without a key"><img src="/sflens/assets/img/shots/claude-connector.webp" alt="Settings → AI: pick a provider. Pollinations works without a key" loading="lazy" decoding="async"></button><figcaption>Settings → AI: pick a provider. Pollinations works without a key</figcaption></figure>
-<h2 id="ask-ai-in-every-tool"><a class="anchor" href="#ask-ai-in-every-tool" aria-hidden="true" tabindex="-1">#</a>Ask AI in every tool</h2>
-<p>Every tool has an <strong>Ask AI</strong> button at the top right, with a few questions picked for that tool and a box for your own. In Picklist Cleanup you can ask where each odd value should go; in Org Health, what to fix first; in SOQL Studio, how to make a query faster.</p>
-<figure class="demo"><video controls preload="none" playsinline poster="/sflens/assets/video/ask-ai.jpg"><source src="/sflens/assets/video/ask-ai.mp4" type="video/mp4"></video><figcaption>Ask AI in Picklist Cleanup: pick a question, check what's sent, read the answer</figcaption></figure>
-<ol><li>Open a tool and load what you want help with, for example an object, a query or a log.</li><li>Click <strong>Ask AI</strong>, then a question, or type your own in the box and press <kbd>Enter</kbd>.</li><li>The usual dialog shows what will be sent: what the tool shows now, with Ids, emails and values masked. Click <strong>Send to</strong> the provider.</li></ol>
-<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/ask-ai-menu.webp" aria-label="Enlarge: Ask AI in Picklist Cleanup: two questions for this tool, and a box for your own"><img src="/sflens/assets/img/shots/ask-ai-menu.webp" alt="Ask AI in Picklist Cleanup: two questions for this tool, and a box for your own" loading="lazy" decoding="async"></button><figcaption>Ask AI in Picklist Cleanup: two questions for this tool, and a box for your own</figcaption></figure>
-<p>Some questions open the AI action the tool already has, such as <strong>Write a query</strong> in SOQL Studio, <strong>Write Apex</strong> in Apex Console or <strong>Write a formula</strong> in Formula Helper. Ask AI is the only way in, so each tool has one AI button. A few wait for your words first: pick one, then type in the box, for example <strong>Search in words</strong> in Metadata Search.</p>
-<p>When the answer has a query or Apex, its main button puts it in the editor (<strong>Put in SOQL Studio</strong>, <strong>Put in editor</strong>) for you to check and run. Other code gets <strong>Copy the code</strong>. Ask AI never runs or saves anything.</p>
-<figure class="shot"><button class="shot-zoom" type="button" data-zoom="/sflens/assets/img/shots/ask-ai-answer.webp" aria-label="Enlarge: The answer, with the exact values to move and what to check first"><img src="/sflens/assets/img/shots/ask-ai-answer.webp" alt="The answer, with the exact values to move and what to check first" loading="lazy" decoding="async"></button><figcaption>The answer, with the exact values to move and what to check first</figcaption></figure>
-<p>AI buttons are easy to spot: they have the violet sparkle. Buttons without it, such as <strong>Format</strong> or <strong>Examples</strong>, don't use AI.</p>
-<h2 id="where-youll-find-it"><a class="anchor" href="#where-youll-find-it" aria-hidden="true" tabindex="-1">#</a>Where you'll find it</h2>
-<p>Besides the questions, these AI actions sit next to the work they help with:</p>
-<div class="table-wrap"><table><thead><tr><th>Tool</th><th>Button</th><th>What it does</th></tr></thead><tbody><tr><td>SOQL Studio</td><td><strong>Ask AI → Write a query</strong></td><td>Turns a sentence such as &quot;open opportunities over 50k closing this month&quot; into a query</td></tr><tr><td>Apex Console</td><td><strong>Ask AI → Write Apex</strong></td><td>Drafts anonymous Apex from a sentence, for you to review</td></tr><tr><td>Formula Helper</td><td><strong>Ask AI → Write a formula</strong>, <strong>Explain this formula</strong></td><td>Writes a formula from a description, or explains the one you have</td></tr><tr><td>Flows</td><td><strong>Explain this flow</strong>, <strong>Review for problems</strong></td><td>Explains what a flow does, or reviews it for bugs, limits and best practices. It can also diagnose why a flow failed</td></tr><tr><td>Automation</td><td><strong>Ask AI → Why did my save fail?</strong></td><td>Works out why a save failed from the error you paste</td></tr><tr><td>Debug Logs</td><td><strong>Summarise with AI</strong></td><td>Summarises a debug log</td></tr><tr><td>Access Debugger</td><td><strong>Explain</strong></td><td>Explains an access result in plain words</td></tr><tr><td>Data Loader</td><td><strong>Match with AI</strong></td><td>Matches your file's columns to the object's fields</td></tr><tr><td>Code Map</td><td><strong>Write a test</strong></td><td>Drafts a test class for the class you have open</td></tr><tr><td>Code and formula views</td><td><strong>Explain</strong></td><td>Explains the code you're looking at</td></tr></tbody></table></div>
-<p>If the AI isn't set up yet, clicking a button takes you to the setup.</p>
-<h2 id="ask-and-review"><a class="anchor" href="#ask-and-review" aria-hidden="true" tabindex="-1">#</a>Ask and review</h2>
-<p>Every AI button opens the same dialog.</p>
-<ol><li>Open <strong>What will be sent to …</strong> to see exactly what goes to the provider. You can edit your request, add context or remove what isn't needed. The instructions for the AI (the system prompt) are there too.</li><li>Click <strong>Send to</strong> followed by the provider's name. Nothing leaves your browser until you do.</li><li>Read the answer, then use it: <strong>Put in editor</strong>, <strong>Use this formula</strong>, <strong>Apply mapping</strong> or <strong>Copy answer</strong>.</li></ol>
-<p>Queries and Apex go into the editor for you to check and run yourself.</p>
-<h2 id="what-gets-sent"><a class="anchor" href="#what-gets-sent" aria-hidden="true" tabindex="-1">#</a>What gets sent</h2>
-<p>With <strong>Allow record data</strong> off (the default), SF Lens sends object and field names, code, formulas, error text and analysis results. It masks record IDs, email addresses and quoted values. Turn <strong>Allow record data</strong> on to also send sample values and debug log output when a feature needs them. Pollinations always gets masked data, whatever this setting says.</p>
-<aside class="callout careful"><p><strong>Careful:</strong> Check your company's policy before sending regulated or sensitive data, such as personal, financial or health information, to any AI service.</p></aside>
-<h2 id="long-answers-and-busy-providers"><a class="anchor" href="#long-answers-and-busy-providers" aria-hidden="true" tabindex="-1">#</a>Long answers and busy providers</h2>
-<ul><li>Close the dialog and the answer keeps going. It's in the <strong>bell</strong> at the top: when it's ready, a message says so, and <strong>Go there</strong> opens the answer in the tool that asked, with that tool's buttons. See <a href="/sflens/docs/the-panel.html#keep-track-of-long-tasks">Keep track of long tasks</a>.</li><li>If an answer is cut off, SF Lens asks for the rest automatically. You can also click <strong>Get the rest</strong>.</li><li>With Claude, a big request offers <strong>Run in background</strong>. It has no time limit and costs half; the answer usually comes within minutes. It waits in the bell, and Chrome asks once to show a notification when it's ready.</li><li>When a free provider is busy, another free provider takes over. ChatGPT is never swapped for a free provider without telling you.</li></ul>
-<h2 id="good-to-know"><a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a>Good to know</h2>
-<ul><li>The AI sees only what is in the request you send, which comes from what you can see in the org.</li><li>It never changes your org. Anything it drafts, you run or save yourself, with the usual production checks.</li><li>If a request says SF Lens isn't allowed to reach a provider, click <strong>Allow</strong> in the dialog, then ask again. You can take the permission back in Chrome's extension settings.</li><li>Requests go straight from your browser to the provider you picked. SF Lens has no servers and stores nothing outside your browser. See the <a href="/sflens/privacy.html">privacy policy</a>.</li><li>Want Claude to work in your org with tools instead of drafts? See <a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a>.</li></ul>
-<h2 id="related"><a class="anchor" href="#related" aria-hidden="true" tabindex="-1">#</a>Related</h2>
-<ul><li><a href="/sflens/docs/claude-connector.html">Use SF Lens from Claude</a></li><li><a href="/sflens/docs/settings.html">Settings</a></li><li><a href="/sflens/docs/soql-studio.html">SOQL Studio</a></li><li><a href="/sflens/privacy.html">Privacy</a></li></ul>
-      <p class="docs-feedback">Something wrong or missing on this page? <a href="https://github.com/mohamed-k-farahat/sflens/issues/new?labels=docs&title=Docs%3A%20AI%20assistant&body=Page%3A%20https%3A%2F%2Fmohamed-k-farahat.github.io%2Fsflens%2Fdocs%2Fai-assistant.html%0A%0A**What's%20wrong%20or%20missing%3F**%0A%0A" rel="noopener">Suggest a fix</a></p>
-      <nav class="docs-pager" aria-label="Previous and next"><a class="prev" href="/sflens/docs/troubleshooting.html"><span class="pg-dir"><svg class="pg-arrow" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Previous</span><span class="pg-title">Troubleshooting</span></a><a class="next" href="/sflens/docs/claude-connector.html"><span class="pg-dir">Next<svg class="pg-arrow" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="pg-title">Use SF Lens from Claude</span></a></nav>
-    </article>
-    <aside class="docs-toc" aria-label="On this page"><p>On this page</p><a href="#try-it">Try it</a><a href="#turn-it-on">Turn it on</a><a href="#ask-ai-in-every-tool">Ask AI in every tool</a><a href="#where-youll-find-it">Where you'll find it</a><a href="#ask-and-review">Ask and review</a><a href="#what-gets-sent">What gets sent</a><a href="#long-answers-and-busy-providers">Long answers and busy providers</a><a href="#good-to-know">Good to know</a><a href="#related">Related</a></aside>
-  </div>
-</main>
-<footer class="footer">
-  <div class="footer-in">
-    <div class="footer-brand"><img src="/sflens/assets/img/icon48.png" alt="" width="24" height="24"><span>SF Lens 0.0.05 Beta</span></div>
-    <nav aria-label="Footer">
-      <a href="/sflens/docs/">Docs</a>
-      <a href="/sflens/install.html">Install</a>
-      <a href="/sflens/pricing.html">Pricing</a>
-      <a href="/sflens/whats-new.html">What's new</a>
-      <a href="/sflens/privacy.html">Privacy</a>
-      <a href="/sflens/terms.html">Terms</a>
-      <a href="/sflens/refunds.html">Refunds</a>
-      <a href="/sflens/faq.html">FAQ</a>
-      <a href="/sflens/report.html">Report a problem</a>
-    </nav>
-    <p class="footer-note">SF Lens is an independent tool. It isn’t made by or affiliated with Salesforce. Salesforce is a trademark of Salesforce, Inc.</p>
-  </div>
-</footer>
-<dialog class="search-dlg" aria-label="Search the site">
-  <div class="search-box"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" placeholder="Search the docs, install guide, questions and releases" aria-label="Search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list"><button class="search-close" type="button" aria-label="Close search">Esc</button></div>
-  <div id="search-results" class="search-results" role="listbox" aria-label="Results"></div>
-  <p class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></p>
-</dialog>
-<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><img alt=""></div>
-<script src="/sflens/assets/js/site.js?v=2.73.5" defer></script>
+<body style="font:16px/1.6 system-ui,sans-serif;max-width:34rem;margin:20vh auto;padding:0 1.5rem">
+<p>SF Lens has moved to <a href="https://sf-lens.com/docs/ai-assistant">sf-lens.com</a>.</p>
 </body>
 </html>

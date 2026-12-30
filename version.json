@@ -1,16 +1,16 @@
 {
-  "version": "2.73.5",
-  "name": "0.0.05 Beta",
-  "date": "2026-12-29",
+  "version": "2.73.6",
+  "name": "0.0.06 Beta",
+  "date": "2026-12-30",
   "kind": "Update",
   "highlights": [
-    "New welcome page",
-    "Uninstall survey",
-    "Changes stay in the org you started them in",
-    "Your values are saved as you typed them"
+    "Data Loader finds related records by their external ID",
+    "Incognito opens Lightning",
+    "A calmer panel",
+    "Welcome page fixes"
   ],
-  "download": "https://github.com/mohamed-k-farahat/sflens/releases/download/v2.73.5/SF-Lens-0.0.05-Beta.zip",
-  "notes": "https://mohamed-k-farahat.github.io/sflens/whats-new.html#v0-0-05-beta",
+  "download": "https://github.com/mohamed-k-farahat/sflens/releases/download/v2.73.6/SF-Lens-0.0.06-Beta.zip",
+  "notes": "https://mohamed-k-farahat.github.io/sflens/whats-new.html#v0-0-06-beta",
   "update": "https://mohamed-k-farahat.github.io/sflens/install.html#update",
   "ai": {
     "date": "2026-12-29",
