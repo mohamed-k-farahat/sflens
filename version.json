@@ -1,16 +1,16 @@
 {
-  "version": "2.74.1",
-  "name": "0.0.09 Beta",
+  "version": "2.74.2",
+  "name": "0.0.10 Beta",
   "date": "2026-12-30",
   "kind": "Update",
   "highlights": [
-    "Size all past deployments at once in Work Size",
-    "Work Size",
-    "Users & security is at the top",
-    "Welcome page"
+    "Pick a time period in Work Size",
+    "Related deployments grouped in Work Size",
+    "Fairer totals in Work Size",
+    "Fixed in the Code Map and Automation diagrams"
   ],
-  "download": "https://github.com/mohamed-k-farahat/sflens/releases/download/v2.74.1/SF-Lens-0.0.09-Beta.zip",
-  "notes": "https://mohamed-k-farahat.github.io/sflens/whats-new.html#v0-0-09-beta",
+  "download": "https://github.com/mohamed-k-farahat/sflens/releases/download/v2.74.2/SF-Lens-0.0.10-Beta.zip",
+  "notes": "https://mohamed-k-farahat.github.io/sflens/whats-new.html#v0-0-10-beta",
   "update": "https://mohamed-k-farahat.github.io/sflens/install.html#update",
   "ai": {
     "date": "2026-12-29",
