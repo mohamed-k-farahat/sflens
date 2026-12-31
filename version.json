@@ -1,16 +1,16 @@
 {
-  "version": "2.74.3",
-  "name": "0.0.11 Beta",
-  "date": "2026-12-30",
+  "version": "2.74.4",
+  "name": "0.0.12 Beta",
+  "date": "2026-12-31",
   "kind": "Update",
   "highlights": [
-    "Loading no longer jumps back to the start",
-    "Better grouping of related work in Work Size",
-    "Real dates in the Work Size total",
-    "Pick a time period in Work Size"
+    "Flow conditions with custom logic are checked",
+    "The SF Lens tab stays clear of the scrollbar",
+    "Tighter security in Component Studio's preview",
+    "SF Lens for Firefox"
   ],
-  "download": "https://github.com/mohamed-k-farahat/sflens/releases/download/v2.74.3/SF-Lens-0.0.11-Beta.zip",
-  "notes": "https://mohamed-k-farahat.github.io/sflens/whats-new.html#v0-0-11-beta",
+  "download": "https://github.com/mohamed-k-farahat/sflens/releases/download/v2.74.4/SF-Lens-0.0.12-Beta.zip",
+  "notes": "https://mohamed-k-farahat.github.io/sflens/whats-new.html#v0-0-12-beta",
   "update": "https://mohamed-k-farahat.github.io/sflens/install.html#update",
   "ai": {
     "date": "2026-12-29",
