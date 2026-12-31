@@ -1,0 +1,14 @@
+{
+  "name": "sf-lens",
+  "description": "SF Lens for Claude: work in your Salesforce org through the SF Lens Chrome extension.",
+  "owner": {
+    "name": "SF Lens"
+  },
+  "plugins": [
+    {
+      "name": "sf-lens",
+      "source": "./claude/plugin",
+      "description": "SF Lens tools (query, describe, records, automation, debug logs, access; changes need your approval) and the SF Lens skill."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "sf-lens",
+  "displayName": "SF Lens",
+  "version": "2.74.5",
+  "description": "Work in your Salesforce org through SF Lens, the Chrome extension: query, describe, records, automation, debug logs, access. Changes wait for your approval in SF Lens.",
+  "author": {
+    "name": "SF Lens"
+  },
+  "homepage": "https://sf-lens.com/",
+  "repository": "https://github.com/mohamed-k-farahat/sflens",
+  "license": "MIT",
+  "keywords": [
+    "salesforce",
+    "soql",
+    "apex",
+    "crm",
+    "admin"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "network": {
+    "hosts": [
+      "127.0.0.1"
+    ]
+  },
+  "userConfig": {
+    "extension_id": {
+      "type": "string",
+      "title": "SF Lens extension Id (zip copies only)",
+      "description": "Only if you installed SF Lens from the zip: paste the Id shown in SF Lens → Settings → AI → Connect to Claude. From the Chrome Web Store, leave this empty.",
+      "required": false,
+      "default": ""
+    }
+  },
+  "mcpServers": {
+    "sf-lens": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/server/index.mjs"
+      ],
+      "env": {
+        "SF_LENS_EXTENSION_ID": "${user_config.extension_id}"
+      }
+    }
+  }
+}

@@ -1,16 +1,16 @@
 {
-  "version": "2.74.4",
-  "name": "0.0.12 Beta",
+  "version": "2.74.5",
+  "name": "0.0.13 Beta",
   "date": "2026-12-31",
   "kind": "Update",
   "highlights": [
+    "Connecting Claude is easier",
+    "No Id to paste with the Chrome Web Store version",
     "Flow conditions with custom logic are checked",
-    "The SF Lens tab stays clear of the scrollbar",
-    "Tighter security in Component Studio's preview",
-    "SF Lens for Firefox"
+    "The SF Lens tab stays clear of the scrollbar"
   ],
-  "download": "https://github.com/mohamed-k-farahat/sflens/releases/download/v2.74.4/SF-Lens-0.0.12-Beta.zip",
-  "notes": "https://mohamed-k-farahat.github.io/sflens/whats-new.html#v0-0-12-beta",
+  "download": "https://github.com/mohamed-k-farahat/sflens/releases/download/v2.74.5/SF-Lens-0.0.13-Beta.zip",
+  "notes": "https://mohamed-k-farahat.github.io/sflens/whats-new.html#v0-0-13-beta",
   "update": "https://mohamed-k-farahat.github.io/sflens/install.html#update",
   "ai": {
     "date": "2026-12-29",
